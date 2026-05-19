@@ -1,0 +1,53 @@
+# ── Local secrets (never push) ────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env*.example
+
+*.pem
+*.p12
+*.key
+id_rsa
+id_ed25519
+secrets/
+**/secrets.local.*
+
+# Claude Code nested worktrees (local copies — keep out of public repo)
+.claude/worktrees/
+
+# ── Dev runtime ───────────────────────────────────────────────────────────────
+.dev-pids/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+**/.mypy_cache/
+**/.pytest_cache/
+**/*.egg-info/
+
+# ── Node / frontend build ─────────────────────────────────────────────────────
+**/node_modules/
+**/dist/
+**/.vite/
+**/tsconfig.tsbuildinfo
+
+# Umi / admin generated
+admin/.umi/
+admin/src/.umi-production/
+admin/src/.umi/
+
+# ── Java / Spring ─────────────────────────────────────────────────────────────
+**/target/
+**/*.class
+
+# ── IDE / OS ─────────────────────────────────────────────────────────────────-
+.idea/
+*.iml
+.DS_Store
+
+# ── Logs & caches ─────────────────────────────────────────────────────────────
+*.log
+.cache/
+admin/node_modules/.cache/

@@ -1,0 +1,19 @@
+{
+  "name": "course-pro-admin",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "max dev",
+    "build": "max build",
+    "start": "serve dist"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.3.0",
+    "@ant-design/pro-components": "^2.7.0",
+    "@umijs/max": "^4.3.0",
+    "antd": "^5.16.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

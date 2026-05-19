@@ -1,0 +1,122 @@
+services:
+
+  # ── Infrastructure ──────────────────────────────────────────────────────────
+
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: coursepro
+      POSTGRES_USER: coursepro
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-coursepro_dev}
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U coursepro -d coursepro"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    restart: unless-stopped
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  # ── Backend services ─────────────────────────────────────────────────────────
+
+  course-shop:
+    build:
+      context: ./course-shop/backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - docs_storage:/app/docs
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/coursepro
+      SPRING_DATASOURCE_USERNAME: coursepro
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD:-coursepro_dev}
+      JWT_PRIVATE_KEY: ${JWT_PRIVATE_KEY:-}
+      JWT_PUBLIC_KEY: ${JWT_PUBLIC_KEY:-}
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-sk_test_placeholder}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-whsec_placeholder}
+      APP_ADMIN_EMAILS: ${APP_ADMIN_EMAILS:-admin@example.com}
+      APP_CORS_ALLOWED_ORIGINS: "http://localhost:5173,http://localhost:8080,http://localhost:3001"
+      APP_HELPER_BASE_URL: http://course-helper:8000
+      APP_HELPER_INTERNAL_TOKEN: ${HELPER_INTERNAL_TOKEN:-}
+      APP_DOCS_BASE_PATH: /app/docs
+
+  course-helper:
+    build:
+      context: ./course-helper/backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+    volumes:
+      - docs_storage:/app/docs
+    environment:
+      DATABASE_URL: postgresql+asyncpg://coursepro:${DB_PASSWORD:-coursepro_dev}@postgres:5432/coursepro
+      QDRANT_URL: http://qdrant:6333
+      VECTOR_COLLECTION_NAME: education_kb
+      DOCS_BASE_PATH: /app/docs
+      SHOP_JWKS_URL: http://course-shop:8081/api/auth/jwks
+      COURSE_SHOP_BASE_URL: http://course-shop:8081
+      MODEL_PROVIDER: ${MODEL_PROVIDER:-anthropic}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-local}
+      LANGCHAIN_TRACING_V2: ${LANGCHAIN_TRACING_V2:-false}
+      LANGCHAIN_API_KEY: ${LANGCHAIN_API_KEY:-}
+      TZ: America/Toronto
+
+  # ── Frontend services ────────────────────────────────────────────────────────
+
+  public-site:
+    build:
+      context: ./course-shop/frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "5173:80"
+    depends_on:
+      - course-shop
+
+  admin:
+    build:
+      context: ./admin
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    depends_on:
+      - course-shop
+
+  widget:
+    build:
+      context: ./course-helper/frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "3001:80"
+    depends_on:
+      - course-helper
+
+volumes:
+  pg_data:
+  qdrant_data:
+  docs_storage:

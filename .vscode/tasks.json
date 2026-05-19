@@ -1,0 +1,56 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "一键启动：商城 + AI 助手（全栈）",
+      "type": "shell",
+      "command": "bash scripts/dev-all.sh",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Course Helper: 仅启动助手 (local_start)",
+      "type": "shell",
+      "command": "./local_start.sh",
+      "options": {
+        "cwd": "${workspaceFolder}/course-helper",
+        "env": {}
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "focus": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Course Helper: 验证端口 (8000 / 5174)",
+      "type": "shell",
+      "command": "npm run verify:dev",
+      "options": {
+        "cwd": "${workspaceFolder}/course-helper/frontend"
+      },
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

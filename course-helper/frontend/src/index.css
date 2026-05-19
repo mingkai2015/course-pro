@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-warm-50 text-gray-800 font-sans;
+  }
+
+  /* Markdown content styles */
+  .prose h1,
+  .prose h2,
+  .prose h3 {
+    @apply font-semibold text-gray-900 mt-3 mb-1.5;
+  }
+  .prose h1 { @apply text-lg; }
+  .prose h2 { @apply text-base; }
+  .prose h3 { @apply text-sm; }
+
+  .prose p {
+    @apply mb-2 leading-relaxed;
+  }
+
+  .prose ul, .prose ol {
+    @apply pl-5 mb-2 space-y-1;
+  }
+
+  .prose ul { list-style-type: disc; }
+  .prose ol { list-style-type: decimal; }
+
+  .prose li {
+    @apply leading-relaxed;
+  }
+
+  .prose code {
+    @apply bg-gray-100 text-brand-700 px-1.5 py-0.5 rounded text-sm;
+  }
+
+  .prose pre {
+    @apply bg-gray-900 text-gray-100 p-3 rounded-lg overflow-x-auto mb-2 text-sm;
+  }
+
+  .prose pre code {
+    @apply bg-transparent text-inherit p-0;
+  }
+
+  .prose strong {
+    @apply font-semibold text-gray-900;
+  }
+
+  .prose a {
+    @apply text-brand-600 underline hover:text-brand-700;
+  }
+
+  .prose table {
+    @apply w-full border-collapse mb-2 text-sm;
+  }
+
+  .prose th, .prose td {
+    @apply border border-gray-200 px-3 py-1.5 text-left;
+  }
+
+  .prose th {
+    @apply bg-gray-50 font-semibold;
+  }
+
+  .prose blockquote {
+    @apply border-l-4 border-brand-300 pl-3 italic text-gray-600 mb-2;
+  }
+}
+
+/* Hide scrollbar for quick chips */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
+
+/* Typing indicator */
+.typing-dot {
+  @apply inline-block w-2 h-2 bg-brand-400 rounded-full mx-0.5;
+}
+.typing-dot:nth-child(1) { animation-delay: -0.32s; }
+.typing-dot:nth-child(2) { animation-delay: -0.16s; }
