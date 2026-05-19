@@ -31,7 +31,7 @@ public class Campus {
     @Column(nullable = false, name = "sort_order")
     private int sortOrder;
 
-    // V14 新增结构化字段
+    // V14: structured address/contact fields
     @Column(length = 100)
     private String city;
 

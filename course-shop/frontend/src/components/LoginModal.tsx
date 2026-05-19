@@ -32,26 +32,27 @@ export function LoginModal({ isOpen, onClose }: LoginModalProps) {
         accessToken?: string;
         token?: string;
         user?: { email?: string };
+        role?: string;
       };
       const token = data.accessToken ?? data.token;
       if (!token) {
         throw new Error('No token in response');
       }
-      setAuth(token, data.user?.email ?? email);
+      setAuth(token, data.user?.email ?? email, data.role);
       onClose();
-      navigate('/');
+      navigate(data.role === 'INSTRUCTOR' || data.role === 'ADMIN' ? '/instructor' : '/');
     } catch (err: unknown) {
       const ax = err as {
         response?: { data?: { code?: string; details?: { fields?: { email?: string; password?: string } } } };
         message?: string;
       };
-      const data = ax.response?.data;
-      if (data?.code === 'VALIDATION_ERROR' && data?.details?.fields) {
-        setFieldErrors(data.details.fields);
-      } else if (data?.code === 'INVALID_CREDENTIALS' || data?.code === 'AUTH_INVALID_CREDENTIALS') {
-        setGeneralError('邮箱或密码错误');
+      const respData = ax.response?.data;
+      if (respData?.code === 'VALIDATION_ERROR' && respData?.details?.fields) {
+        setFieldErrors(respData.details.fields);
+      } else if (respData?.code === 'INVALID_CREDENTIALS' || respData?.code === 'AUTH_INVALID_CREDENTIALS') {
+        setGeneralError('Incorrect email or password');
       } else {
-        setGeneralError(ax.message ?? '登录失败');
+        setGeneralError(ax.message ?? 'Sign-in failed');
       }
     } finally {
       setIsLoading(false);
@@ -71,13 +72,13 @@ export function LoginModal({ isOpen, onClose }: LoginModalProps) {
         </button>
 
         <div className="text-center mb-8">
-          <h2 className="text-2xl font-bold text-stone-900">登录</h2>
-          <p className="text-mist text-sm mt-2">欢迎回来</p>
+          <h2 className="text-2xl font-bold text-stone-900">Sign in</h2>
+          <p className="text-mist text-sm mt-2">Welcome back</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-sm font-medium text-stone-700 mb-1.5">邮箱</label>
+            <label className="block text-sm font-medium text-stone-700 mb-1.5">Email</label>
             <input
               type="email"
               value={email}
@@ -95,7 +96,7 @@ export function LoginModal({ isOpen, onClose }: LoginModalProps) {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-stone-700 mb-1.5">密码</label>
+            <label className="block text-sm font-medium text-stone-700 mb-1.5">Password</label>
             <input
               type="password"
               value={password}
@@ -122,14 +123,14 @@ export function LoginModal({ isOpen, onClose }: LoginModalProps) {
             className="w-full py-3 bg-emerald-900 text-white rounded-xl font-medium hover:bg-emerald-800 disabled:opacity-50 transition flex items-center justify-center gap-2"
           >
             {isLoading ? <Loader2 className="h-4 w-4 animate-spin" /> : <LogIn className="h-4 w-4" />}
-            {isLoading ? '登录中...' : '登录'}
+            {isLoading ? 'Signing in…' : 'Sign in'}
           </button>
         </form>
 
         <p className="text-center text-sm text-mist mt-6">
-          还没有账户？
+          New here?
           <button onClick={() => { onClose(); navigate('/register'); }} className="text-emerald-700 font-medium hover:text-emerald-900 ml-1">
-            立即注册
+            Create an account
           </button>
         </p>
       </div>

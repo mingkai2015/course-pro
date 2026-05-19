@@ -2,9 +2,9 @@ import type { ReactNode } from 'react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { ConfigProvider, App as AntApp } from 'antd';
-import zhCN from 'antd/locale/zh_CN';
+import enUS from 'antd/locale/en_US';
 import dayjs from 'dayjs';
-import 'dayjs/locale/zh-cn';
+import 'dayjs/locale/en';
 import './index.css';
 import { Layout } from './components/Layout';
 import { CourseDetailPage } from './pages/CourseDetailPage';
@@ -24,7 +24,7 @@ import { TodayLessonsPage } from './pages/instructor/TodayLessonsPage';
 import { LeavesPage } from './pages/instructor/LeavesPage';
 import { useAuthStore } from './store/auth';
 
-dayjs.locale('zh-cn');
+dayjs.locale('en');
 
 const queryClient = new QueryClient();
 
@@ -47,7 +47,7 @@ function InstructorRoute({ children }: { children: ReactNode }) {
 export default function App() {
   return (
     <ConfigProvider
-      locale={zhCN}
+      locale={enUS}
       theme={{
         token: {
           borderRadius: 8,
@@ -64,7 +64,7 @@ export default function App() {
         <QueryClientProvider client={queryClient}>
           <BrowserRouter>
             <Routes>
-              {/* ─── 讲师工作台（独立布局，无公共导航） ─── */}
+              {/* Instructor portal: standalone shell (no storefront nav) */}
               <Route
                 path="/instructor"
                 element={

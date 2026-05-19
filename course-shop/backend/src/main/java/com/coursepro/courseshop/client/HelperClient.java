@@ -19,13 +19,13 @@ import java.util.Map;
 /**
  * HTTP client for the course-helper AI service.
  *
- * <p>健壮性保证：
+ * <p>Resilience behavior:
  * <ul>
- *   <li><b>@Retry</b>：瞬时网络抖动自动重试（最多 3 次，指数退避），
- *       由 Outbox 的 markFailure() 做更长周期的退避重试作为兜底</li>
- *   <li><b>@CircuitBreaker</b>：course-helper 持续不可用时快速熔断（50% 失败率），
- *       30s 后自动半开探测，保护 OutboxWorker 不被长时间阻塞</li>
- *   <li>异常向上抛出 —— 由 OutboxWorker 捕获并决定是否重新入队</li>
+ *   <li><b>@Retry</b>: automatic retries on transient network errors (up to 3, exponential backoff);
+ *       longer-interval backoff retries are handled by Outbox {@code markFailure()} as a safety net</li>
+ *   <li><b>@CircuitBreaker</b>: opens quickly when course-helper is persistently unavailable (50% failure rate),
+ *       half-opens after 30s to probe recovery, avoiding long blocking of OutboxWorker</li>
+ *   <li>Exceptions propagate so OutboxWorker can catch them and decide whether to requeue</li>
  * </ul>
  */
 @Slf4j
@@ -42,8 +42,8 @@ public class HelperClient {
         this.helperProperties = helperProperties;
         this.jwtTokenProvider = jwtTokenProvider;
         SimpleClientHttpRequestFactory factory = new SimpleClientHttpRequestFactory();
-        factory.setConnectTimeout(3_000);   // 3s 连接超时
-        factory.setReadTimeout(30_000);     // 30s 读取超时（indexAll 可能较慢）
+        factory.setConnectTimeout(3_000);   // 3s connect timeout
+        factory.setReadTimeout(30_000);     // 30s read timeout (indexAll can be slow)
         this.restClient = RestClient.builder()
                 .baseUrl(helperProperties.getBaseUrl())
                 .requestFactory(factory)
@@ -51,8 +51,8 @@ public class HelperClient {
     }
 
     /**
-     * 触发单文件索引。
-     * 失败时抛出异常，由 OutboxWorker 捕获并记录重试。
+     * Trigger indexing for a single file.
+     * On failure, throws so OutboxWorker can catch and schedule retries.
      */
     @Retry(name = RESILIENCE_ID)
     @CircuitBreaker(name = RESILIENCE_ID)
@@ -68,7 +68,7 @@ public class HelperClient {
     }
 
     /**
-     * 触发全量重建索引。
+     * Trigger a full index rebuild.
      */
     @Retry(name = RESILIENCE_ID)
     @CircuitBreaker(name = RESILIENCE_ID)
@@ -84,7 +84,7 @@ public class HelperClient {
     }
 
     /**
-     * 删除文档对应的所有向量。
+     * Delete all vectors associated with a document.
      */
     @Retry(name = RESILIENCE_ID)
     @CircuitBreaker(name = RESILIENCE_ID)

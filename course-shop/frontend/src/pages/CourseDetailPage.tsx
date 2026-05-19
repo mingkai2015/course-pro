@@ -28,12 +28,12 @@ import { courseSubjectTag } from '../lib/labels';
 const { Title, Text, Paragraph } = Typography;
 
 const SUBJECT_COLORS: Record<string, string> = {
-  数学: 'blue',
-  英语: 'purple',
-  科学: 'cyan',
-  历史: 'orange',
-  法语: 'geekblue',
-  计算机: 'green',
+  Math: 'blue',
+  English: 'purple',
+  Science: 'cyan',
+  History: 'orange',
+  French: 'geekblue',
+  'Computer Science': 'green',
 };
 
 export function CourseDetailPage() {
@@ -58,13 +58,13 @@ export function CourseDetailPage() {
   );
 
   if (!Number.isFinite(courseId)) {
-    return <Text type="secondary">课程编号无效</Text>;
+    return <Text type="secondary">Invalid course ID.</Text>;
   }
 
   if (isLoading || !data) {
     return (
       <div style={{ display: 'flex', justifyContent: 'center', padding: 80 }}>
-        <Spin size="large" tip="加载课程中…" />
+        <Spin size="large" tip="Loading course…" />
       </div>
     );
   }
@@ -100,7 +100,7 @@ export function CourseDetailPage() {
         {data.instructorName && (
           <Space>
             <UserOutlined style={{ color: '#94a3b8' }} />
-            <Text type="secondary">授课教师：{data.instructorName}</Text>
+            <Text type="secondary">Instructor: {data.instructorName}</Text>
           </Space>
         )}
       </div>
@@ -124,7 +124,7 @@ export function CourseDetailPage() {
         <Title level={5} style={{ marginBottom: 16 }}>
           <Space>
             <CalendarOutlined />
-            选择班级
+            Choose a section
           </Space>
         </Title>
 
@@ -167,7 +167,7 @@ export function CourseDetailPage() {
                         )}
                         <Space style={{ marginTop: 6 }}>
                           <Text type="secondary" style={{ fontSize: 12 }}>
-                            <TeamOutlined /> 小班教学
+                            <TeamOutlined /> Small class sizes
                           </Text>
                         </Space>
                       </div>
@@ -195,11 +195,11 @@ export function CourseDetailPage() {
       {/* Cohort selection */}
       {selectedProduct?.requiresLiveCohort && (
         <Card style={{ borderRadius: 12, marginBottom: 16 }} styles={{ body: { padding: 20 } }}>
-          <Title level={5} style={{ marginBottom: 12 }}>选择上课时间</Title>
+          <Title level={5} style={{ marginBottom: 12 }}>Choose a schedule</Title>
           <Select
             style={{ width: '100%' }}
             size="large"
-            placeholder="请选择上课时间"
+            placeholder="Select a schedule"
             value={cohortId}
             onChange={(v) => setCohortId(v)}
           >
@@ -211,9 +211,9 @@ export function CourseDetailPage() {
                   <Space>
                     <span>{c.name}</span>
                     {isFull ? (
-                      <Badge status="error" text="已满" />
+                      <Badge status="error" text="Full" />
                     ) : (
-                      <Text type="secondary" style={{ fontSize: 12 }}>剩余 {remaining} 名</Text>
+                      <Text type="secondary" style={{ fontSize: 12 }}>{remaining} spots left</Text>
                     )}
                   </Space>
                 </Select.Option>
@@ -234,14 +234,14 @@ export function CourseDetailPage() {
         onClick={goCheckout}
         style={{ height: 48, fontSize: 16 }}
       >
-        立即报名
+        Enroll now
       </Button>
 
       <Text
         type="secondary"
         style={{ display: 'block', textAlign: 'center', fontSize: 12, marginTop: 10 }}
       >
-        报名后，学费将从账户余额中扣除
+        Tuition will be debited from your wallet balance after you confirm enrollment.
       </Text>
     </div>
   );

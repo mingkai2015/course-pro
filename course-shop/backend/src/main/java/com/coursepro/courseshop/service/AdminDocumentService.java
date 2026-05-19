@@ -31,20 +31,20 @@ import java.util.List;
 import java.util.UUID;
 
 /**
- * 文档管理服务。
+ * Document admin service.
  *
- * <p>索引触发改用 Transactional Outbox 模式：
+ * <p>Indexing uses a transactional outbox pattern:
  * <pre>
- *   uploadDocuments()  ──事务──►  ai.document 记录
- *                                 outbox_event 记录（PENDING）
- *                       ←──提交──  原子落库
+ *   uploadDocuments()  ──tx──►  ai.document row
+ *                               outbox_event row (PENDING)
+ *                       &lt;──commit──  atomic persist
  *
- *   OutboxWorker @Scheduled  ──►  读 outbox_event（SKIP LOCKED）
- *                                 调 HelperClient.indexFile()
- *                                 失败 → 指数退避重试（最多 5 次）
+ *   OutboxWorker @Scheduled  ──►  read outbox_event (SKIP LOCKED)
+ *                                 call HelperClient.indexFile()
+ *                                 failure → exponential backoff (up to 5 attempts)
  * </pre>
  *
- * <p>相比之前的 {@code @Async}：app 重启或 helper 宕机时任务不丢失，失败自动重试。
+ * <p>Compared to {@code @Async}: tasks survive app/helper restarts; failures retry automatically.
  */
 @Slf4j
 @Service
@@ -66,12 +66,12 @@ public class AdminDocumentService {
     }
 
     /**
-     * 上传一批文件。每个文件：
+     * Upload a batch of files. For each file:
      * <ol>
-     *   <li>写文件到磁盘</li>
-     *   <li>在同一事务内写 ai.document + outbox_event（原子）</li>
+     *   <li>Write bytes to disk</li>
+     *   <li>In one transaction, persist ai.document + outbox_event (atomic)</li>
      * </ol>
-     * 文件落盘在事务外；若落盘失败，则不写 outbox，文档标记为 error。
+     * Disk write is outside the transaction; if it fails, no outbox row is written and the document is marked error.
      */
     public List<AdminDocumentListItem> uploadDocuments(MultipartFile[] files, String category) {
         String cat = StringUtils.hasText(category) ? category.trim() : "general";
@@ -84,20 +84,20 @@ public class AdminDocumentService {
             if (dotIdx >= 0) ext = originalName.substring(dotIdx);
             String storedFilename = UUID.randomUUID() + ext;
 
-            // Step 1: 写磁盘（事务外，避免长事务持锁）
+            // Step 1: write disk outside tx to avoid long locks
             try {
                 Path dir = Paths.get(docsProperties.getBasePath(), cat);
                 Files.createDirectories(dir);
                 file.transferTo(dir.resolve(storedFilename).toFile());
             } catch (IOException e) {
                 log.error("Failed to write file {} to disk: {}", storedFilename, e.getMessage());
-                // 落盘失败：写一条 error 记录但不入 outbox
+                // Disk write failed: persist error status but no outbox entry
                 AiDocument errorDoc = saveDocumentRecord(storedFilename, originalName, cat, file.getSize(), "error");
                 results.add(toListItem(errorDoc));
                 continue;
             }
 
-            // Step 2: 原子写 ai.document + outbox_event
+            // Step 2: atomic ai.document + outbox_event
             AiDocument doc = saveDocumentWithOutbox(storedFilename, originalName, cat, file.getSize());
             results.add(toListItem(doc));
         }
@@ -105,7 +105,7 @@ public class AdminDocumentService {
         return results;
     }
 
-    /** ai.document + outbox_event 原子提交（核心保证）*/
+    /** Atomic commit of ai.document + outbox_event (core guarantee). */
     @Transactional
     protected AiDocument saveDocumentWithOutbox(String filename, String originalName, String category, long fileSize) {
         AiDocument doc = saveDocumentRecord(filename, originalName, category, fileSize, "uploaded");
@@ -129,7 +129,7 @@ public class AdminDocumentService {
         AiDocument doc = aiDocumentRepository.findById(id)
                 .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND));
         aiDocumentRepository.delete(doc);
-        // 向量删除通过 Outbox 异步执行，与删除 DB 记录原子提交
+        // Vector delete runs asynchronously via Outbox, atomically with DB delete
         outboxEventRepository.save(OutboxEvent.vectorDelete(id));
     }
 

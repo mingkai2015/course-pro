@@ -22,10 +22,10 @@ export default function LoginPage() {
       if (result?.refreshToken) {
         localStorage.setItem(REFRESH_TOKEN_KEY, result.refreshToken);
       }
-      message.success('登录成功');
+      message.success('Signed in successfully.');
       history.push('/dashboard');
     } catch (err: any) {
-      message.error(err?.message ?? '登录失败，请检查邮箱和密码');
+      message.error(err?.message ?? 'Sign-in failed. Check your email and password.');
     }
   };
 
@@ -42,26 +42,26 @@ export default function LoginPage() {
       <Card style={{ width: 400, boxShadow: '0 4px 12px rgba(0,0,0,0.1)' }}>
         <div style={{ textAlign: 'center', marginBottom: 32 }}>
           <Title level={3} style={{ margin: 0 }}>
-            教培管理系统
+            Training Center Admin
           </Title>
-          <Typography.Text type="secondary">请使用管理员账号登录</Typography.Text>
+          <Typography.Text type="secondary">Sign in with an administrator account</Typography.Text>
         </div>
         <Form form={form} onFinish={handleSubmit} layout="vertical" size="large">
           <Form.Item
             name="email"
             rules={[
-              { required: true, message: '请输入邮箱' },
-              { type: 'email', message: '邮箱格式不正确' },
+              { required: true, message: 'Please enter your email' },
+              { type: 'email', message: 'Enter a valid email address' },
             ]}
           >
-            <Input prefix={<MailOutlined />} placeholder="管理员邮箱" />
+            <Input prefix={<MailOutlined />} placeholder="Administrator email" />
           </Form.Item>
-          <Form.Item name="password" rules={[{ required: true, message: '请输入密码' }]}>
-            <Input.Password prefix={<LockOutlined />} placeholder="密码" />
+          <Form.Item name="password" rules={[{ required: true, message: 'Please enter your password' }]}>
+            <Input.Password prefix={<LockOutlined />} placeholder="Password" />
           </Form.Item>
           <Form.Item style={{ marginBottom: 0 }}>
             <Button type="primary" htmlType="submit" block>
-              登录
+              Sign in
             </Button>
           </Form.Item>
         </Form>

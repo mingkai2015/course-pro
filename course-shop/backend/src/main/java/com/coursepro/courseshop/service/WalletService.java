@@ -112,7 +112,7 @@ public class WalletService {
                 .build();
 
         try {
-            // Idempotency-Key = "recharge-{orderId}"：网络超时重试时 Stripe 返回同一个 Session，不会创建第二笔支付
+            // Idempotency-Key = "recharge-{orderId}": on timeout retry, Stripe returns the same Session — no duplicate charge
             RequestOptions requestOptions = RequestOptions.builder()
                     .setIdempotencyKey("recharge-" + order.getId())
                     .build();
@@ -183,7 +183,7 @@ public class WalletService {
         }
 
         User user = order.getUser();
-        // SELECT FOR UPDATE — 与 PurchaseService 保持一致，防止充值与扣款并发导致余额计算错误
+        // SELECT FOR UPDATE — same as PurchaseService to avoid wrong balance under concurrent top-up and spend
         WalletAccount wallet = walletAccountRepository.findByUserIdForUpdate(user.getId())
                 .orElseThrow(() -> new BusinessException(ErrorCode.WALLET_NOT_FOUND));
 

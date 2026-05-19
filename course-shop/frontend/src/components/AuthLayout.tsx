@@ -26,16 +26,16 @@ export function AuthLayout({ title, subtitle, children, footer }: Props) {
             <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 ring-1 ring-white/15">
               <GraduationCap className="h-5 w-5" />
             </span>
-            <span className="text-lg font-semibold tracking-tight">卓越未来教育</span>
+            <span className="text-lg font-semibold tracking-tight">Future Excellence Academy</span>
           </Link>
           <p className="mt-12 max-w-sm text-lg font-medium leading-relaxed text-white/92">
-            专注高中数学、英语、科学课程辅导
+            High-school tutoring in math, English, and science
           </p>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/55">
-            紧扣安省教学大纲。账户余额用于缴纳课程学费，Stripe 安全支付。
+            Curriculum-aligned for Ontario learners. Wallet balance covers tuition. Secure payments with Stripe.
           </p>
         </div>
-        <p className="relative text-xs text-white/35">© {new Date().getFullYear()} 卓越未来教育</p>
+        <p className="relative text-xs text-white/35">© {new Date().getFullYear()} Future Excellence Academy</p>
       </aside>
 
       <div className="flex flex-col justify-center bg-gradient-to-b from-stone-50 to-stone-100/90 px-4 py-12 md:py-16 md:px-10 lg:px-14">
@@ -45,7 +45,7 @@ export function AuthLayout({ title, subtitle, children, footer }: Props) {
               <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-900 text-white">
                 <GraduationCap className="h-4 w-4" />
               </span>
-              <span className="font-semibold text-stone-900">卓越未来教育</span>
+              <span className="font-semibold text-stone-900">Future Excellence Academy</span>
             </Link>
           </div>
           <h1 className="text-[1.375rem] font-semibold tracking-tight text-stone-900 md:text-2xl">{title}</h1>

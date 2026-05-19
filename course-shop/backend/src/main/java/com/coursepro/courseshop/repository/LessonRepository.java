@@ -12,7 +12,7 @@ public interface LessonRepository extends JpaRepository<Lesson, Long> {
 
     List<Lesson> findByCohortIdOrderByLessonNumber(Long cohortId);
 
-    /** 某讲师今日所有课节（通过 cohort → course_product → course → instructor） */
+    /** All lessons today for an instructor (cohort → course_product → course → instructor). */
     @Query("""
         SELECT l FROM Lesson l
         JOIN FETCH l.cohort c
@@ -27,7 +27,7 @@ public interface LessonRepository extends JpaRepository<Lesson, Long> {
             @Param("userId") Long userId,
             @Param("date") LocalDate date);
 
-    /** 某讲师所有班期的课节（用于花名册入口） */
+    /** All cohort IDs that have lessons for this instructor (roster entry points). */
     @Query("""
         SELECT DISTINCT l.cohort.id FROM Lesson l
         JOIN l.cohort c

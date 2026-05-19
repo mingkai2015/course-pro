@@ -9,13 +9,13 @@ import java.time.Instant;
 import java.util.Map;
 
 /**
- * Transactional Outbox 事件。
+ * Transactional outbox event.
  *
- * <p>写入方在业务事务内同时写入此记录（原子提交），
- * {@code OutboxWorker} 定时轮询并投递给外部服务（course-helper）。
+ * <p>Writers insert this row in the same transaction as business data (atomic commit);
+ * {@code OutboxWorker} polls and dispatches to the external service (course-helper).
  *
- * <p>状态流转：PENDING → PROCESSING → DONE
- *                                    → FAILED（超过最大重试次数）
+ * <p>State flow: PENDING → PROCESSING → DONE
+ *                                    → FAILED (after max retries)
  */
 @Entity
 @Table(name = "outbox_event")
@@ -62,7 +62,7 @@ public class OutboxEvent {
     @Builder.Default
     private Instant updatedAt = Instant.now();
 
-    // ── 工厂方法 ─────────────────────────────────────────────────────────────
+    // ── Factory methods ─────────────────────────────────────────────────────
 
     public static OutboxEvent documentIndex(String filename, Long docId) {
         return OutboxEvent.builder()
@@ -85,14 +85,14 @@ public class OutboxEvent {
                 .build();
     }
 
-    // ── 状态转换 ──────────────────────────────────────────────────────────────
+    // ── State transitions ─────────────────────────────────────────────────────
 
     public void markDone() {
         this.status = "DONE";
         this.updatedAt = Instant.now();
     }
 
-    /** 记录失败，指数退避：1s, 2s, 4s, 8s, 16s（最多 MAX_ATTEMPTS 次后标 FAILED）*/
+    /** Record failure with exponential backoff: 1s, 2s, 4s, 8s, 16s; marks FAILED after {@link #MAX_ATTEMPTS}. */
     public void markFailure(String reason) {
         this.attempts++;
         this.errorMsg = reason;

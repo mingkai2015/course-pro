@@ -274,7 +274,7 @@ async def chat_stream(req: ChatRequest, request: Request):
             answer_text = "".join(full_answer)
             cleaned = _run_output_guards(answer_text)
             if cleaned != answer_text:
-                yield {"event": "token", "data": json.dumps({"token": "\n\n---\n⚠️ 回答已被安全系统调整"})}
+                yield {"event": "token", "data": json.dumps({"token": "\n\n---\nNote: answer adjusted by safety filters"})}
                 answer_text = cleaned
 
             store.add_message(session_id, "assistant", answer_text, persist=False)

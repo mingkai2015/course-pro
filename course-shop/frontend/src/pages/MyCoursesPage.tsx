@@ -1,8 +1,7 @@
 import { useState } from 'react';
+import dayjs, { type Dayjs } from 'dayjs';
 import { Link } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import dayjs, { type Dayjs } from 'dayjs';
-import isBetween from 'dayjs/plugin/isBetween';
 import {
   Tabs,
   Card,
@@ -37,17 +36,15 @@ import {
 import { api } from '../services/api';
 import type { Enrollment, LeaveRequest } from '../types/domain';
 
-dayjs.extend(isBetween);
-
 const { Title, Text } = Typography;
 const { TextArea } = Input;
 
-// ── 状态标签 ────────────────────────────────────────────────
+// --- Status badges ---
 function EnrollmentStatusTag({ status }: { status: Enrollment['status'] }) {
   const map = {
-    ACTIVE: { color: 'success', text: '进行中' },
-    CANCELLED: { color: 'default', text: '已取消' },
-    REFUNDED: { color: 'error', text: '已退款' },
+    ACTIVE: { color: 'success', text: 'Active' },
+    CANCELLED: { color: 'default', text: 'Cancelled' },
+    REFUNDED: { color: 'error', text: 'Refunded' },
   } as const;
   const { color, text } = map[status] ?? { color: 'default', text: status };
   return <Tag color={color}>{text}</Tag>;
@@ -55,15 +52,15 @@ function EnrollmentStatusTag({ status }: { status: Enrollment['status'] }) {
 
 function LeaveStatusTag({ status }: { status: LeaveRequest['status'] }) {
   const map = {
-    PENDING: { color: 'processing', text: '待审核' },
-    APPROVED: { color: 'success', text: '已批准' },
-    REJECTED: { color: 'error', text: '已拒绝' },
+    PENDING: { color: 'processing', text: 'Pending' },
+    APPROVED: { color: 'success', text: 'Approved' },
+    REJECTED: { color: 'error', text: 'Rejected' },
   } as const;
   const { color, text } = map[status] ?? { color: 'default', text: status };
   return <Tag color={color}>{text}</Tag>;
 }
 
-// ── 课程列表 Tab ─────────────────────────────────────────────
+// --- Enrollments tab ---
 function EnrollmentList({
   enrollments,
   onLeave,
@@ -73,9 +70,9 @@ function EnrollmentList({
 }) {
   if (enrollments.length === 0) {
     return (
-      <Empty description="暂无已报课程" image={Empty.PRESENTED_IMAGE_SIMPLE}>
+      <Empty description="You have no enrollments yet" image={Empty.PRESENTED_IMAGE_SIMPLE}>
         <Link to="/">
-          <Button type="primary">浏览课程</Button>
+          <Button type="primary">Browse courses</Button>
         </Link>
       </Empty>
     );
@@ -106,7 +103,7 @@ function EnrollmentList({
                     onClick={() => onLeave(e)}
                     style={{ marginLeft: 8, flexShrink: 0 }}
                   >
-                    申请请假
+                    Request leave
                   </Button>
                 )}
               </div>
@@ -130,16 +127,16 @@ function EnrollmentList({
               {e.totalLessons > 0 ? (
                 <div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 6 }}>
-                    <Text style={{ fontSize: 13 }}>课时进度</Text>
+                    <Text style={{ fontSize: 13 }}>Lessons</Text>
                     <Space size={16}>
                       <Statistic
                         value={e.attendedLessons}
                         suffix={`/ ${e.totalLessons}`}
                         valueStyle={{ fontSize: 13, color: '#1677ff' }}
-                        title={<Text style={{ fontSize: 11 }}>已上</Text>}
+                        title={<Text style={{ fontSize: 11 }}>Completed</Text>}
                       />
-                      <Tooltip title="剩余课时">
-                        <Tag color="blue">{e.remainingLessons} 课时剩余</Tag>
+                      <Tooltip title="Lessons remaining">
+                        <Tag color="blue">{e.remainingLessons} left</Tag>
                       </Tooltip>
                     </Space>
                   </div>
@@ -153,7 +150,7 @@ function EnrollmentList({
                 </div>
               ) : (
                 <Text type="secondary" style={{ fontSize: 12 }}>
-                  报名时间：{new Date(e.createdAt).toLocaleDateString('zh-CN')}
+                  Enrolled on {new Date(e.createdAt).toLocaleDateString('en-US')}
                 </Text>
               )}
             </Card>
@@ -164,9 +161,8 @@ function EnrollmentList({
   );
 }
 
-// ── 课程日历 Tab ─────────────────────────────────────────────
+// --- Calendar tab ---
 function CourseCalendar({ enrollments }: { enrollments: Enrollment[] }) {
-  // Build a map of date → courses active that day
   const dateMap = new Map<string, string[]>();
   for (const e of enrollments) {
     if (!e.cohortStartsAt || !e.cohortEndsAt) continue;
@@ -197,7 +193,7 @@ function CourseCalendar({ enrollments }: { enrollments: Enrollment[] }) {
         ))}
         {labels.length > 2 && (
           <li>
-            <Text type="secondary" style={{ fontSize: 10 }}>+{labels.length - 2} 更多</Text>
+            <Text type="secondary" style={{ fontSize: 10 }}>+{labels.length - 2} more</Text>
           </li>
         )}
       </ul>
@@ -207,8 +203,8 @@ function CourseCalendar({ enrollments }: { enrollments: Enrollment[] }) {
   if (enrollments.filter((e) => e.cohortStartsAt).length === 0) {
     return (
       <Alert
-        message="暂无课程日历数据"
-        description="只有面授班级（有具体开始/结束日期的课程）才会显示在日历上。自学课程不显示。"
+        message="No calendar data yet"
+        description="Only in-person cohorts with start and end dates appear here. Self-paced offerings are hidden."
         type="info"
         showIcon
         style={{ marginBottom: 16 }}
@@ -219,14 +215,14 @@ function CourseCalendar({ enrollments }: { enrollments: Enrollment[] }) {
   return (
     <Card style={{ borderRadius: 12 }}>
       <div style={{ marginBottom: 12 }}>
-        <Text type="secondary" style={{ fontSize: 13 }}>绿色标记为课程进行期间。点击日期可查看详情。</Text>
+        <Text type="secondary" style={{ fontSize: 13 }}>Highlighted days are when cohorts meet. Tap a date for details.</Text>
       </div>
       <Calendar cellRender={cellRender} />
     </Card>
   );
 }
 
-// ── 请假记录 Tab ─────────────────────────────────────────────
+// --- Leave history tab ---
 function LeaveTab({ enrollments }: { enrollments: Enrollment[] }) {
   const qc = useQueryClient();
   const [form] = Form.useForm();
@@ -260,7 +256,7 @@ function LeaveTab({ enrollments }: { enrollments: Enrollment[] }) {
 
   const columns = [
     {
-      title: '课程',
+      title: 'Course',
       dataIndex: 'courseTitle',
       key: 'courseTitle',
       render: (text: string, record: LeaveRequest) => (
@@ -271,33 +267,33 @@ function LeaveTab({ enrollments }: { enrollments: Enrollment[] }) {
       ),
     },
     {
-      title: '请假日期',
+      title: 'Leave date',
       dataIndex: 'leaveDate',
       key: 'leaveDate',
-      render: (d: string) => dayjs(d).format('YYYY年MM月DD日'),
+      render: (d: string) => dayjs(d).format('MMM D, YYYY'),
       width: 140,
     },
     {
-      title: '请假原因',
+      title: 'Reason',
       dataIndex: 'reason',
       key: 'reason',
       ellipsis: true,
     },
     {
-      title: '状态',
+      title: 'Status',
       dataIndex: 'status',
       key: 'status',
       width: 100,
       render: (s: LeaveRequest['status']) => <LeaveStatusTag status={s} />,
     },
     {
-      title: '教务备注',
+      title: 'Staff note',
       dataIndex: 'adminNote',
       key: 'adminNote',
       render: (note: string | null) => note ? <Text type="secondary">{note}</Text> : <Text type="secondary">—</Text>,
     },
     {
-      title: '申请时间',
+      title: 'Submitted',
       dataIndex: 'createdAt',
       key: 'createdAt',
       width: 120,
@@ -309,8 +305,8 @@ function LeaveTab({ enrollments }: { enrollments: Enrollment[] }) {
     <div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16 }}>
         <div>
-          <Title level={5} style={{ margin: 0 }}>请假申请记录</Title>
-          <Text type="secondary" style={{ fontSize: 13 }}>仅面授班级可申请请假，请提前至少1天提交</Text>
+          <Title level={5} style={{ margin: 0 }}>Leave requests</Title>
+          <Text type="secondary" style={{ fontSize: 13 }}>In-person cohorts only. Submit at least one day ahead.</Text>
         </div>
         <Button
           type="primary"
@@ -318,14 +314,14 @@ function LeaveTab({ enrollments }: { enrollments: Enrollment[] }) {
           onClick={() => setModalOpen(true)}
           disabled={activeEnrollments.length === 0}
         >
-          申请请假
+          Request leave
         </Button>
       </div>
 
       {activeEnrollments.length === 0 && (
         <Alert
-          message="暂无可请假的课程"
-          description="只有状态为「进行中」的面授班级才能申请请假。"
+          message="No cohorts eligible for leave"
+          description="Only active in-person cohorts can request leave."
           type="info"
           showIcon
           style={{ marginBottom: 16 }}
@@ -337,13 +333,13 @@ function LeaveTab({ enrollments }: { enrollments: Enrollment[] }) {
         columns={columns}
         rowKey="id"
         loading={isLoading}
-        locale={{ emptyText: <Empty description="暂无请假记录" image={Empty.PRESENTED_IMAGE_SIMPLE} /> }}
+        locale={{ emptyText: <Empty description="No leave requests yet" image={Empty.PRESENTED_IMAGE_SIMPLE} /> }}
         pagination={{ pageSize: 10, hideOnSinglePage: true }}
         scroll={{ x: 700 }}
       />
 
       <Modal
-        title="申请请假"
+        title="Request leave"
         open={modalOpen}
         onCancel={() => { setModalOpen(false); form.resetFields(); }}
         footer={null}
@@ -359,7 +355,7 @@ function LeaveTab({ enrollments }: { enrollments: Enrollment[] }) {
           })}
           initialValues={{ enrollmentId: selectedEnrollmentId ?? activeEnrollments[0]?.id }}
         >
-          <Form.Item label="选择课程" name="enrollmentId" rules={[{ required: true, message: '请选择课程' }]}>
+          <Form.Item label="Course" name="enrollmentId" rules={[{ required: true, message: 'Select a course' }]}>
             <Select
               options={activeEnrollments.map((e) => ({
                 value: e.id,
@@ -368,29 +364,29 @@ function LeaveTab({ enrollments }: { enrollments: Enrollment[] }) {
               onChange={(v) => setSelectedEnrollmentId(v)}
             />
           </Form.Item>
-          <Form.Item label="请假日期" name="leaveDate" rules={[{ required: true, message: '请选择日期' }]}>
+          <Form.Item label="Leave date" name="leaveDate" rules={[{ required: true, message: 'Pick a date' }]}>
             <DatePicker style={{ width: '100%' }} disabledDate={(d) => d.isBefore(dayjs(), 'day')} />
           </Form.Item>
           <Form.Item
-            label="请假原因"
+            label="Reason"
             name="reason"
-            rules={[{ required: true, message: '请填写请假原因' }, { min: 5, message: '至少5个字' }]}
+            rules={[{ required: true, message: 'Enter a reason' }, { min: 5, message: 'Use at least 5 characters' }]}
           >
-            <TextArea rows={3} placeholder="请说明请假原因（如：家庭事务、外出旅行等）" showCount maxLength={200} />
+            <TextArea rows={3} placeholder="Explain why you need leave (e.g. trip, illness)" showCount maxLength={200} />
           </Form.Item>
           <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
-            <Button onClick={() => { setModalOpen(false); form.resetFields(); }}>取消</Button>
+            <Button onClick={() => { setModalOpen(false); form.resetFields(); }}>Cancel</Button>
             <Button
               type="primary"
               htmlType="submit"
               loading={createLeave.isPending}
               icon={<SendOutlined />}
             >
-              提交申请
+              Submit
             </Button>
           </div>
           {createLeave.isError && (
-            <Alert message="提交失败，请稍后重试" type="error" showIcon style={{ marginTop: 8 }} />
+            <Alert message="Submit failed. Try again shortly." type="error" showIcon style={{ marginTop: 8 }} />
           )}
         </Form>
       </Modal>
@@ -398,7 +394,7 @@ function LeaveTab({ enrollments }: { enrollments: Enrollment[] }) {
   );
 }
 
-// ── 主页面 ───────────────────────────────────────────────────
+// --- Page shell ---
 export function MyCoursesPage() {
   const [leaveModalTarget, setLeaveModalTarget] = useState<Enrollment | null>(null);
   const qc = useQueryClient();
@@ -431,13 +427,13 @@ export function MyCoursesPage() {
   if (isLoading) {
     return (
       <div style={{ display: 'flex', justifyContent: 'center', padding: 60 }}>
-        <Spin size="large" tip="正在加载我的课程…" />
+        <Spin size="large" tip="Loading enrollments…" />
       </div>
     );
   }
 
   if (error) {
-    return <Alert message="加载失败，请刷新重试" type="error" showIcon />;
+    return <Alert message="Could not load this page. Refresh and try again." type="error" showIcon />;
   }
 
   const enrollments = data ?? [];
@@ -447,7 +443,7 @@ export function MyCoursesPage() {
       key: 'courses',
       label: (
         <span>
-          <BookOutlined /> 我的课程
+          <BookOutlined /> My enrollments
           {enrollments.length > 0 && (
             <Tag color="green" style={{ marginLeft: 6, fontSize: 11 }}>{enrollments.length}</Tag>
           )}
@@ -462,12 +458,12 @@ export function MyCoursesPage() {
     },
     {
       key: 'calendar',
-      label: <span><CalendarOutlined /> 课程日历</span>,
+      label: <span><CalendarOutlined /> Calendar</span>,
       children: <CourseCalendar enrollments={enrollments} />,
     },
     {
       key: 'leaves',
-      label: <span><ClockCircleOutlined /> 请假记录</span>,
+      label: <span><ClockCircleOutlined /> Leave history</span>,
       children: <LeaveTab enrollments={enrollments} />,
     },
   ];
@@ -475,15 +471,14 @@ export function MyCoursesPage() {
   return (
     <div>
       <div style={{ marginBottom: 24 }}>
-        <Title level={4} style={{ margin: 0 }}>我的课程</Title>
-        <Text type="secondary">查看已报名课程、课程日历、请假申请</Text>
+        <Title level={4} style={{ margin: 0 }}>My courses</Title>
+        <Text type="secondary">Enrollments, schedule, and leave requests</Text>
       </div>
 
       <Tabs items={tabItems} size="large" />
 
-      {/* Quick-leave modal triggered from course card */}
       <Modal
-        title={`申请请假 — ${leaveModalTarget?.courseTitle ?? ''}`}
+        title={`Leave request — ${leaveModalTarget?.courseTitle ?? ''}`}
         open={!!leaveModalTarget}
         onCancel={() => { setLeaveModalTarget(null); leaveForm.resetFields(); }}
         footer={null}
@@ -498,24 +493,24 @@ export function MyCoursesPage() {
             <Text type="secondary" style={{ display: 'block', marginBottom: 16 }}>
               {leaveModalTarget.cohortName}
             </Text>
-            <Form.Item label="请假日期" name="leaveDate" rules={[{ required: true, message: '请选择日期' }]}>
+            <Form.Item label="Leave date" name="leaveDate" rules={[{ required: true, message: 'Pick a date' }]}>
               <DatePicker style={{ width: '100%' }} disabledDate={(d) => d.isBefore(dayjs(), 'day')} />
             </Form.Item>
             <Form.Item
-              label="请假原因"
+              label="Reason"
               name="reason"
-              rules={[{ required: true, message: '请填写请假原因' }, { min: 5, message: '至少5个字' }]}
+              rules={[{ required: true, message: 'Enter a reason' }, { min: 5, message: 'Use at least 5 characters' }]}
             >
-              <Input.TextArea rows={3} placeholder="请说明请假原因" showCount maxLength={200} />
+              <Input.TextArea rows={3} placeholder="Briefly explain why you need leave" showCount maxLength={200} />
             </Form.Item>
             <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
-              <Button onClick={() => { setLeaveModalTarget(null); leaveForm.resetFields(); }}>取消</Button>
+              <Button onClick={() => { setLeaveModalTarget(null); leaveForm.resetFields(); }}>Cancel</Button>
               <Button type="primary" htmlType="submit" loading={createLeaveFromCard.isPending} icon={<SendOutlined />}>
-                提交申请
+                Submit
               </Button>
             </div>
             {createLeaveFromCard.isError && (
-              <Alert message="提交失败，请稍后重试" type="error" showIcon style={{ marginTop: 8 }} />
+              <Alert message="Submit failed. Try again shortly." type="error" showIcon style={{ marginTop: 8 }} />
             )}
           </Form>
         )}

@@ -1,11 +1,11 @@
 package com.coursepro.courseshop.dto.instructor;
 
-/** 班级花名册中的一名学员 */
+/** One student on the cohort roster. */
 public record RosterStudentDto(
         long enrollmentId,
         long userId,
         String email,
-        String attendanceStatus,   // 本课节: PRESENT | ABSENT | LATE | LEAVE_APPROVED | null(未标记)
+        String attendanceStatus,   // this lesson: PRESENT | ABSENT | LATE | LEAVE_APPROVED | null (unmarked)
         String attendanceNote,
         int totalLessons,
         int attendedLessons

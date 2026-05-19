@@ -72,7 +72,8 @@ public class AssistantService {
     }
 
     /**
-     * 聚合：资料 + 钱包（至多 100 条流水）+ 全部订单 + 全部报名。未开通钱包时余额按 0、流水为空。
+     * Aggregates profile + wallet (up to 100 ledger rows) + all orders + enrollments.
+     * If no wallet exists, balance is 0 and ledger is empty.
      */
     @Transactional(readOnly = true)
     public AssistantUserSnapshotView userSnapshot(long userId) {

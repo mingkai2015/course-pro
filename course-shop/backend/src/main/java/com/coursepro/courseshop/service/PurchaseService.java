@@ -87,7 +87,7 @@ public class PurchaseService {
 
     private PurchaseOrderResponse placeNewOrder(long userId, PurchaseOrderRequest request) {
         User user = userRepository.findById(userId).orElseThrow(() -> new BusinessException(ErrorCode.USER_NOT_FOUND));
-        // SELECT FOR UPDATE — 行级锁防止并发请求同时通过余额检查导致超扣
+        // SELECT FOR UPDATE — row lock prevents concurrent spend past balance after duplicate balance checks
         WalletAccount wallet = walletAccountRepository.findByUserIdForUpdate(userId)
                 .orElseThrow(() -> new BusinessException(ErrorCode.WALLET_NOT_FOUND));
 

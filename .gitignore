@@ -51,3 +51,6 @@ admin/src/.umi/
 *.log
 .cache/
 admin/node_modules/.cache/
+course-helper/backend/data/hf_cache/
+course-helper/backend/data/*.db
+

@@ -11,8 +11,8 @@ const { Sider, Content } = Layout;
 const { Title } = Typography;
 
 const navItems = [
-  { key: '/instructor', icon: <CalendarOutlined />, label: '今日课节' },
-  { key: '/instructor/leaves', icon: <FileTextOutlined />, label: '请假审批' },
+  { key: '/instructor', icon: <CalendarOutlined />, label: "Today's lessons" },
+  { key: '/instructor/leaves', icon: <FileTextOutlined />, label: 'Leave approvals' },
 ];
 
 export function InstructorLayout() {
@@ -29,7 +29,7 @@ export function InstructorLayout() {
     <Layout style={{ minHeight: '100vh' }}>
       <Sider width={220} theme="light" style={{ borderRight: '1px solid #f0f0f0' }}>
         <div style={{ padding: '20px 16px 12px', borderBottom: '1px solid #f0f0f0' }}>
-          <Title level={5} style={{ margin: 0, color: '#1677ff' }}>📚 讲师工作台</Title>
+          <Title level={5} style={{ margin: 0, color: '#1677ff' }}>📚 Instructor portal</Title>
           <div style={{ fontSize: 12, color: '#8c8c8c', marginTop: 4, wordBreak: 'break-all' }}>
             {email}
           </div>
@@ -56,7 +56,7 @@ export function InstructorLayout() {
             onClick={handleLogout}
             style={{ color: '#8c8c8c' }}
           >
-            退出登录
+            Sign out
           </Button>
         </div>
       </Sider>

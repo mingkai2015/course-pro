@@ -271,7 +271,7 @@ Commands:
 Recharge (wallet top-up) — local dev flow:
   Terminal 1:  ./scripts/local.sh up          # Spring Boot + Postgres
   Terminal 2:  ./scripts/local.sh stripe      # Stripe webhook forwarder
-  Browser:     http://localhost:5173/wallet    # Click 充值, use test card 4242 4242 4242 4242
+  Browser:     http://localhost:5173/wallet    # Top up with test card 4242 4242 4242 4242
 
 Stripe test cards:
   4242 4242 4242 4242  — Visa, always succeeds

@@ -10,9 +10,9 @@ from pydantic import BaseModel, Field
 # ---------- Chat ----------
 
 class ChatRequest(BaseModel):
-    message: str = Field(..., min_length=1, max_length=2000, description="用户消息")
-    session_id: str = Field(default="", description="会话 ID，留空则不使用历史")
-    auth_token: str = Field(default="", description="用户 JWT access token（可选）")
+    message: str = Field(..., min_length=1, max_length=2000, description="User message")
+    session_id: str = Field(default="", description="Session ID; leave empty to skip history")
+    auth_token: str = Field(default="", description="Optional user JWT access token")
 
 
 class SourceInfo(BaseModel):
@@ -60,17 +60,17 @@ class MessageTraceResponse(BaseModel):
 # ---------- Index ----------
 
 class IndexRequest(BaseModel):
-    reset: bool = Field(default=True, description="是否先清空旧索引")
+    reset: bool = Field(default=True, description="Whether to clear the old index first")
 
 
 class FileIndexRequest(BaseModel):
-    doc_ids: list[int] = Field(..., min_length=1, description="要重建索引的文档 ID 列表")
+    doc_ids: list[int] = Field(..., min_length=1, description="Document IDs to re-index")
 
 
 # ---------- Filesystem Operations ----------
 
 class MkdirRequest(BaseModel):
-    path: str = Field(..., min_length=1, description="相对于文档根目录的路径")
+    path: str = Field(..., min_length=1, description="Path relative to the documents root")
 
 
 class RenameRequest(BaseModel):

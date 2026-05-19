@@ -1,0 +1,135 @@
+#computer science courses
+
+## Course name
+computer science courses
+
+## Suitable for objects
+- High school students in grades 9-12
+- Students interested in programming
+- Plan to apply for computer science, engineering, mathematics and other related majors
+- Students who want to improve their background through competitions
+
+## Course Objectives
+
+1. **Programming Basics**: Master the basic syntax of at least one programming language
+2. **Problem Solving**: Develop computational thinking and algorithm design capabilities
+3. **Project Practice**: Complete personal programming projects and accumulate a portfolio
+4. **Competition Preparation**: Get ready for the North American Computing Competition
+5. **College Assistance**: Lay the foundation for AP Computer Science and college courses
+
+## Course Outline
+
+### Introduction to Programming (Grade 9)
+**ICS3U course content**
+- Basics of Computer Science
+  -Computer system composition
+  - Binary and data representation
+  - Algorithm basics
+- Basics of Programming (Python)
+  - Variables and data types
+  - Operators and expressions
+  - Input and output
+- control structure
+  - Conditional statements (if/else)
+  - Loop (for/while)
+  - Nested structure
+- function
+  - Function definition and calling
+  -Parameter passing
+  - return value
+- Basic data structure
+  - list
+  - string
+  - Getting Started with Dictionaries
+
+### Advanced Programming (Grade 10)
+**ICS4U course content**
+- Object-oriented programming
+  - Classes and Objects
+  - Encapsulation and abstraction
+  - Inheritance and polymorphism
+- Advanced data structures
+  - Stacks and Queues
+  - linked list
+  - Basics of trees and graphs
+- Algorithm basics
+  - Sorting algorithm (bubble, selection, insertion)
+  - Search algorithm (linear, bisection)
+  - Recursive basics
+- File operations
+  - Read and write text files
+  - Data analysis
+- Project development
+  - Teamwork
+  - Version control basics
+
+### AP Computer Science A (Grades 11-12)
+**Java Programming**
+- Java language basics
+  - Data types and variables
+  - operator
+  - control structure
+- Object-oriented programming
+  - class design
+  - Inheritance hierarchy
+  - Polymorphism and interfaces
+- data structure
+  -ArrayList
+  - 2D array
+  - Sort and search
+- Algorithm analysis
+  - Time complexity
+  - Space complexity
+- recursion
+  - Recursive thinking
+  - Recursive application
+- Simulation and design
+  - AP-style programming questions
+  - Case analysis
+
+### Competition coaching courses
+**Beaver Computing Challenge (BCC)**
+- Competition introduction and question type analysis
+- Logical reasoning questions
+- Basic programming thinking
+- Graphic and pattern recognition
+- Simple algorithm application
+- Practice with past papers
+
+**Canadian Computing Competition (CCC)**
+- Competition levels and requirements
+- Basic algorithm
+  - Basic mathematical operations
+  - String processing
+  - Array operations
+- Advanced algorithms
+  - Sort and search
+  - Greedy algorithm
+  - Introduction to dynamic programming
+  - Basics of graph theory
+- Competition real question training
+- Programming skills and optimization
+
+### Additional content
+**Python application direction**
+- Introduction to data analysis (Pandas, NumPy)
+- Web crawler basics
+- Simple game development (Pygame)
+
+**Computer Science Extension**
+- Computer history and development
+- Introduction to artificial intelligence
+- Network security basics
+- Career development and industry introduction
+
+## Teaching methods
+
+1. **Code First**: Hands-on programming from the first lesson
+2. **Project Driven**: Learn concepts by completing projects
+3. **Step-by-step explanation**: Complex problems are broken down into simple steps
+4. **Comparative Learning**: Compare the similarities and differences between different languages
+5. **Algorithm Visualization**: Use tools to display the algorithm process
+6. **Competition real questions**: Practice a lot of past competition questions
+7. **Code Review**: Review each other’s code and develop good habits
+8. **Portfolio Construction**: Save outstanding projects as materials for further studies
+9. **Personalized Tutoring**: Adjust teaching content according to student progress

@@ -13,10 +13,10 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Outbox 事务操作提取到独立 Bean，避免 Spring AOP 自调用问题。
+ * Outbox transactional operations in a dedicated bean to avoid Spring AOP self-invocation.
  *
- * <p>OutboxWorker（@Scheduled）直接调用本类的方法，
- * 每次调用都通过 Spring 代理，@Transactional 可正确生效。
+ * <p>OutboxWorker ({@code @Scheduled}) invokes methods on this class directly,
+ * so each call goes through the Spring proxy and {@code @Transactional} works.
  */
 @Slf4j
 @Component
@@ -27,8 +27,8 @@ public class OutboxEventProcessor {
     private final HelperClient helperClient;
 
     /**
-     * 在独立事务内抓取一批待处理事件（SKIP LOCKED）。
-     * 事务提交后锁释放，fetchBatch 的事务尽量短。
+     * Load a batch of pending events (SKIP LOCKED) in its own transaction.
+     * Locks are released after commit; keep the fetch transaction short.
      */
     @Transactional
     public List<OutboxEvent> fetchBatch(int batchSize) {
@@ -36,12 +36,12 @@ public class OutboxEventProcessor {
     }
 
     /**
-     * 在独立事务内处理单条事件，成功则 markDone，失败则 markFailure（指数退避）。
-     * 各事件互不影响。
+     * Process a single event in its own transaction: {@code markDone} on success,
+     * {@code markFailure} (exponential backoff) on failure. Events are isolated.
      */
     @Transactional
     public void processSingle(OutboxEvent event) {
-        // 重新加载，避免跨事务使用游离对象
+        // Reload to avoid using a detached entity across transactions
         OutboxEvent e = outboxEventRepository.findById(event.getId()).orElse(null);
         if (e == null || !"PENDING".equals(e.getStatus())) return;
 

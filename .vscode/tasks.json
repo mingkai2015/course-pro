@@ -2,7 +2,7 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "一键启动：商城 + AI 助手（全栈）",
+      "label": "Start full stack (shop + helper)",
       "type": "shell",
       "command": "bash scripts/dev-all.sh",
       "options": {
@@ -20,7 +20,7 @@
       "problemMatcher": []
     },
     {
-      "label": "Course Helper: 仅启动助手 (local_start)",
+      "label": "Course Helper: start only (local_start)",
       "type": "shell",
       "command": "./local_start.sh",
       "options": {
@@ -39,7 +39,7 @@
       "problemMatcher": []
     },
     {
-      "label": "Course Helper: 验证端口 (8000 / 5174)",
+      "label": "Course Helper: verify ports (8000 / 5174)",
       "type": "shell",
       "command": "npm run verify:dev",
       "options": {

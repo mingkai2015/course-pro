@@ -22,21 +22,21 @@ SUPPORTED_EXTENSIONS = {".md", ".txt", ".pdf", ".docx"}
 CATEGORY_PREFIX_RE = re.compile(r"^\d{2}-(.+)$")
 
 DOC_TYPE_MAP = {
-    "机构品牌": "brand",
-    "校区信息": "campus",
-    "课程体系": "course",
-    "师资信息": "teacher",
-    "价格缴费": "price",
-    "报名流程": "enrollment",
-    "教学管理": "management",
-    "家校沟通": "communication",
-    "安省教育": "education",
-    "成功案例": "case",
-    "常见问题": "faq",
-    "运营活动": "activity",
-    "技术平台": "platform",
-    "安全合规": "compliance",
-    "行业研究": "research",
+    "brand": "brand",
+    "campuses": "campus",
+    "curriculum": "course",
+    "faculty": "teacher",
+    "pricing": "price",
+    "enrollment": "enrollment",
+    "teaching-ops": "management",
+    "parent-comms": "communication",
+    "ontario-education": "education",
+    "success-stories": "case",
+    "faq": "faq",
+    "events": "activity",
+    "platform": "platform",
+    "compliance": "compliance",
+    "industry-research": "research",
 }
 
 CAMPUS_KEYWORDS = {
@@ -47,7 +47,7 @@ CAMPUS_KEYWORDS = {
 }
 
 GRADE_RE = re.compile(r"Grade\s*(\d+)[-–](\d+)", re.IGNORECASE)
-SINGLE_GRADE_RE = re.compile(r"(\d{1,2})\s*年级", re.IGNORECASE)
+SINGLE_GRADE_RE = re.compile(r"(?:Grade\s*)?(\d{1,2})(?:\s*grade)?", re.IGNORECASE)
 
 
 # ---------------------------------------------------------------------------

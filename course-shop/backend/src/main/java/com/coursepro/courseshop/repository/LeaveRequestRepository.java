@@ -28,7 +28,7 @@ public interface LeaveRequestRepository extends JpaRepository<LeaveRequest, Long
             @Param("enrollmentId") long enrollmentId,
             @Param("userId") long userId);
 
-    /** 讲师查看自己班期内的所有请假（通过 enrollment → cohort → product → course → instructor.user） */
+    /** Instructor: all leave requests in own cohorts (enrollment → cohort → product → course → instructor.user). */
     @Query("""
             SELECT lr FROM LeaveRequest lr
             JOIN FETCH lr.enrollment e
@@ -41,7 +41,7 @@ public interface LeaveRequestRepository extends JpaRepository<LeaveRequest, Long
             """)
     List<LeaveRequest> findAllByInstructorUserId(@Param("instructorUserId") long instructorUserId);
 
-    /** 按状态过滤 */
+    /** Filter by status. */
     @Query("""
             SELECT lr FROM LeaveRequest lr
             JOIN FETCH lr.enrollment e

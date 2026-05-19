@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Flyway V6__seed_helper_docs.sql from course-helper/文档 (excl. 06,11,12,13).
+"""Generate Flyway V6__seed_helper_docs.sql from course-helper/docs (excl. enrollment, faq, events, platform).
 
 Only knowledge_page rows with content_module COURSE_CATALOG are mirrored into course (+ course_product) by V8 / V9."""
 from __future__ import annotations
@@ -9,7 +9,7 @@ import re
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-DOCS = REPO / "course-helper" / "文档"
+DOCS = REPO / "course-helper" / "docs"
 OUT = (
     Path(__file__).resolve().parents[1]
     / "backend"
@@ -21,20 +21,20 @@ OUT = (
     / "V6__seed_helper_docs.sql"
 )
 
-SKIP_TOP_DIRS = {"06-报名流程", "11-常见问题", "12-运营活动", "13-技术平台"}
+SKIP_TOP_DIRS = {"06-enrollment", "11-faq", "12-events", "13-platform"}
 
 MODULE_BY_TOP = {
-    "01-机构品牌": "INSTITUTION_BRAND",
-    "02-校区信息": "__CAMPUS__",
-    "03-课程体系": "COURSE_CATALOG",
-    "04-师资信息": "__FACULTY__",
-    "05-价格缴费": "PRICING_PAYMENT",
-    "07-教学管理": "TEACHING_OPS",
-    "08-家校沟通": "HOME_SCHOOL_COMMS",
-    "09-安省教育": "ONTARIO_EDU",
-    "10-成功案例": "SUCCESS_STORIES",
-    "14-安全合规": "SAFETY_COMPLIANCE",
-    "15-行业研究": "INDUSTRY_RESEARCH",
+    "01-brand": "INSTITUTION_BRAND",
+    "02-campuses": "__CAMPUS__",
+    "03-curriculum": "COURSE_CATALOG",
+    "04-faculty": "__FACULTY__",
+    "05-pricing": "PRICING_PAYMENT",
+    "07-teaching-ops": "TEACHING_OPS",
+    "08-parent-comms": "HOME_SCHOOL_COMMS",
+    "09-ontario-education": "ONTARIO_EDU",
+    "10-success-stories": "SUCCESS_STORIES",
+    "14-compliance": "SAFETY_COMPLIANCE",
+    "15-industry-research": "INDUSTRY_RESEARCH",
 }
 
 
@@ -61,7 +61,7 @@ def slug_from_rel(rel: Path) -> str:
     for p in parts:
         base = p.removesuffix(".md")
         base = re.sub(r"^[\d.\s]+", "", base)
-        chunk = re.sub(r"[^\w\u4e00-\u9fff]+", "-", base).strip("-").lower()
+        chunk = re.sub(r"[^\w]+", "-", base).strip("-").lower()
         if chunk:
             chunks.append(chunk)
     slug = "-".join(chunks)
@@ -71,16 +71,18 @@ def slug_from_rel(rel: Path) -> str:
 
 
 def campus_slug_from_name(stem: str) -> str:
-    s = re.sub(r"(总校区|校区)$", "", stem).strip()
-    return re.sub(r"[^\w\u4e00-\u9fff]+", "-", s).strip("-").lower() or "campus"
+    s = re.sub(r"(?i)(-main-campus|-campus)$", "", stem).strip()
+    return re.sub(r"[^\w]+", "-", s).strip("-").lower() or "campus"
 
 
-def faculty_name_from_filename(stem: str) -> str:
-    # "01-张明远-数学" -> 张明远
+def faculty_name_from_filename(stem: str, raw: str) -> str:
+    title = title_from_md(raw, stem)
+    if title and not title[0].isdigit():
+        return title.split("—")[0].split("-")[0].strip()
     m = re.match(r"^\d+-(.+?)(?:-.+)?$", stem)
     if m:
-        return m.group(1).strip()
-    return stem
+        return m.group(1).replace("-", " ").title().strip()
+    return stem.replace("-", " ").title()
 
 
 def main() -> None:
@@ -116,8 +118,8 @@ def main() -> None:
             continue
 
         if module == "__FACULTY__":
-            if "教师档案" in rel.parts:
-                instructors.append((faculty_name_from_filename(path.stem), raw, fac_sort))
+            if "instructor-profiles" in rel.parts:
+                instructors.append((faculty_name_from_filename(path.stem, raw), raw, fac_sort))
                 fac_sort += 1
             else:
                 slug = slug_from_rel(rel)

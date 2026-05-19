@@ -20,7 +20,7 @@ export default function DashboardPage() {
   useEffect(() => {
     getStats()
       .then((data) => setStats(data ?? {}))
-      .catch(() => message.error('获取统计数据失败'))
+      .catch(() => message.error('Failed to load dashboard statistics'))
       .finally(() => setLoading(false));
   }, []);
 
@@ -35,15 +35,15 @@ export default function DashboardPage() {
   return (
     <div style={{ padding: 24 }}>
       <Title level={4} style={{ marginBottom: 24 }}>
-        数据概览
+        Overview
       </Title>
 
-      {/* 第一行：AI 指标 */}
+      {/* Row 1: AI metrics */}
       <Row gutter={[16, 16]} style={{ marginBottom: 16 }}>
         <Col span={6}>
           <Card hoverable>
             <Statistic
-              title="今日对话"
+              title="Conversations today"
               value={stats.todayConversations ?? 0}
               prefix={<RobotOutlined style={{ color: '#1677ff' }} />}
             />
@@ -52,7 +52,7 @@ export default function DashboardPage() {
         <Col span={6}>
           <Card hoverable>
             <Statistic
-              title="总对话数"
+              title="Total conversations"
               value={stats.totalConversations ?? 0}
               prefix={<CommentOutlined style={{ color: '#722ed1' }} />}
             />
@@ -61,7 +61,7 @@ export default function DashboardPage() {
         <Col span={6}>
           <Card hoverable>
             <Statistic
-              title="今日消息"
+              title="Messages today"
               value={stats.todayMessages ?? 0}
               prefix={<MessageOutlined style={{ color: '#13c2c2' }} />}
             />
@@ -70,7 +70,7 @@ export default function DashboardPage() {
         <Col span={6}>
           <Card hoverable>
             <Statistic
-              title="文档数"
+              title="Documents"
               value={stats.totalDocuments ?? 0}
               prefix={<FileTextOutlined style={{ color: '#52c41a' }} />}
             />
@@ -78,12 +78,12 @@ export default function DashboardPage() {
         </Col>
       </Row>
 
-      {/* 第二行：业务指标 */}
+      {/* Row 2: Business metrics */}
       <Row gutter={[16, 16]}>
         <Col span={8}>
           <Card hoverable>
             <Statistic
-              title="用户总数"
+              title="Total users"
               value={stats.totalUsers ?? 0}
               prefix={<TeamOutlined style={{ color: '#fa8c16' }} />}
             />
@@ -92,7 +92,7 @@ export default function DashboardPage() {
         <Col span={8}>
           <Card hoverable>
             <Statistic
-              title="今日订单数"
+              title="Orders today"
               value={stats.todayOrders ?? 0}
               prefix={<ShoppingCartOutlined style={{ color: '#f5222d' }} />}
             />
@@ -101,7 +101,7 @@ export default function DashboardPage() {
         <Col span={8}>
           <Card hoverable>
             <Statistic
-              title="今日 GMV"
+              title="GMV today"
               value={stats.todayGmv != null ? (stats.todayGmv / 100).toFixed(2) : '0.00'}
               prefix={<DollarOutlined style={{ color: '#eb2f96' }} />}
               suffix="CAD"

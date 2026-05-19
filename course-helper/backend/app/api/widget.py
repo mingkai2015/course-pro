@@ -9,12 +9,12 @@ from app.schemas import WidgetConfigResponse
 router = APIRouter(prefix="/api/widget", tags=["widget"])
 
 QUICK_QUESTIONS = [
-    {"emoji": "\U0001f4da", "text": "有哪些课程？"},
-    {"emoji": "\U0001f3eb", "text": "校区在哪里？"},
-    {"emoji": "\u270f\ufe0f", "text": "怎么报名试听课？"},
-    {"emoji": "\U0001f4b0", "text": "课程费用是多少？"},
-    {"emoji": "\U0001f393", "text": "OSSD毕业需要多少学分？"},
-    {"emoji": "\U0001f3c6", "text": "有什么竞赛课程？"},
+    {"emoji": "\U0001f4da", "text": "What courses do you offer?"},
+    {"emoji": "\U0001f3eb", "text": "Where are your campuses?"},
+    {"emoji": "\u270f\ufe0f", "text": "How do I sign up for a trial class?"},
+    {"emoji": "\U0001f4b0", "text": "How much do classes cost?"},
+    {"emoji": "\U0001f393", "text": "How many credits do I need for an OSSD diploma?"},
+    {"emoji": "\U0001f3c6", "text": "What competition prep do you have?"},
 ]
 
 
@@ -33,8 +33,8 @@ async def widget_config(request: Request, response: Response):
     response.headers["X-Frame-Options"] = "ALLOWALL"
 
     return WidgetConfigResponse(
-        title="卓越未来教育",
-        subtitle="Excel Future Education · AI 智能助手",
-        welcome_message="你好！我是卓越未来智能客服 👋\n我可以帮您了解课程信息、校区详情、报名流程等。",
+        title="Excel Future Education",
+        subtitle="Excel Future Education · AI assistant",
+        welcome_message="Hi—I'm the Excel Future Education assistant 👋\nI can help with courses, campus info, enrollment, and more.",
         quick_questions=QUICK_QUESTIONS,
     )

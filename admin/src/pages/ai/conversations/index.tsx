@@ -18,31 +18,31 @@ export default function ConversationsPage() {
       search: false,
     },
     {
-      title: '首条消息',
+      title: 'First message',
       dataIndex: 'firstMessage',
       ellipsis: true,
       search: false,
     },
     {
-      title: '消息数',
+      title: 'Messages',
       dataIndex: 'messageCount',
       width: 80,
       search: false,
     },
     {
-      title: '创建时间',
+      title: 'Created',
       dataIndex: 'createdAt',
       valueType: 'dateTime',
       search: false,
     },
     {
-      title: '最后活跃',
+      title: 'Last active',
       dataIndex: 'lastActiveAt',
       valueType: 'dateTime',
       search: false,
     },
     {
-      title: '操作',
+      title: 'Actions',
       valueType: 'option',
       width: 80,
       render: (_, record) => [
@@ -50,7 +50,7 @@ export default function ConversationsPage() {
           key="view"
           onClick={() => history.push(`/ai/conversations/${record.id}`)}
         >
-          查看
+          View
         </a>,
       ],
     },
@@ -71,7 +71,7 @@ export default function ConversationsPage() {
         };
       }}
       search={false}
-      headerTitle="对话记录"
+      headerTitle="Conversations"
     />
   );
 }

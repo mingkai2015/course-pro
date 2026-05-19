@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# 一键启动：商城 Postgres（Docker）+ Spring(8081) + 商城前端(5173) + Helper(8000/5174)
-# 用法（仓库根目录 course-pro）:
+# Start shop Postgres (Docker) + Spring :8081 + shop frontend :5173 + Helper :8000/:5174
+# From repo root:
 #   ./scripts/dev-all.sh
-# 环境变量:
-#   DEV_ALL_SKIP_DB=1     已自述有 Postgres 在 5433 时跳过 docker
-#   DEV_ALL_SKIP_HELPER=1 不启动 Course Helper
-# 停止: 本终端 Ctrl+C（会尝试结束子进程）；Helper 另可用 course-helper/./local_start.sh --stop
+# Env:
+#   DEV_ALL_SKIP_DB=1     skip Docker Postgres if you already have one on :5433
+#   DEV_ALL_SKIP_HELPER=1 do not start course-helper
+# Stop: Ctrl+C in this terminal; or course-helper/./local_start.sh --stop for helper only
 
 set -euo pipefail
 
@@ -37,7 +37,7 @@ cleanup_all() {
 trap cleanup_all EXIT INT TERM
 
 if [[ ! -f "$HELPER/.env" ]] && [[ -f "$HELPER/.env.example" ]] && [[ "${DEV_ALL_SKIP_HELPER:-0}" != "1" ]]; then
-  echo "[dev-all] 未找到 course-helper/.env，从 .env.example 复制（请稍后填入模型 API Key）"
+  echo "[dev-all] course-helper/.env missing — copied from .env.example (add model API keys)"
   cp "$HELPER/.env.example" "$HELPER/.env"
 fi
 
@@ -45,12 +45,12 @@ if [[ "${DEV_ALL_SKIP_DB:-0}" != "1" ]]; then
   echo "[dev-all] Postgres (docker) ..."
   (cd "$SHOP" && ./scripts/local.sh db)
 else
-  echo "[dev-all] DEV_ALL_SKIP_DB=1 — 跳过 Docker Postgres"
+  echo "[dev-all] DEV_ALL_SKIP_DB=1 — skipping Docker Postgres"
 fi
 
 if [[ "${DEV_ALL_SKIP_HELPER:-0}" != "1" ]]; then
   if [[ ! -d "$HELPER/backend/.venv" ]]; then
-    echo "[dev-all] Helper 初始化 venv / npm ..."
+    echo "[dev-all] Initializing helper venv / npm ..."
     (cd "$HELPER" && ./local_start.sh --init)
   fi
   echo "[dev-all] Course Helper (background) ..."
@@ -61,7 +61,7 @@ echo "[dev-all] Spring Boot :8081 ..."
 (cd "$SHOP/backend" && mvn -q spring-boot:run) &
 echo $! > "$PID_ROOT/shop-backend.pid"
 
-echo "[dev-all] 商城前端 :5173 ..."
+echo "[dev-all] Shop frontend :5173 ..."
 if [[ ! -d "$SHOP/frontend/node_modules" ]]; then
   (cd "$SHOP/frontend" && npm install)
 fi
@@ -70,12 +70,12 @@ echo $! > "$PID_ROOT/shop-frontend.pid"
 
 echo ""
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
-echo "  商城:   http://localhost:5173"
-echo "  助手:   http://localhost:5174/widget"
+echo "  Store:  http://localhost:5173"
+echo "  Widget: http://localhost:5174/widget"
 echo "  API:    http://localhost:8081"
 echo "  Helper: http://localhost:8000/api/health"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
-echo "  本窗口 Ctrl+C 将停止上述进程（含 Helper）"
+echo "  Ctrl+C stops all processes (including helper)"
 echo ""
 
 wait

@@ -15,11 +15,11 @@ function moduleTitle(code: string, labelFromApi: string | undefined): string {
   if (labelFromApi) return labelFromApi;
   return (
     {
-      CAMPUS: '校区分布',
-      FACULTY: '师资团队',
-      INSTITUTION_BRAND: '关于学校',
-      HOME_SCHOOL_COMMS: '学员服务',
-      ONTARIO_EDU: '升学与资源',
+      CAMPUS: 'Campuses',
+      FACULTY: 'Faculty',
+      INSTITUTION_BRAND: 'About the school',
+      HOME_SCHOOL_COMMS: 'Student services',
+      ONTARIO_EDU: 'Pathways & resources',
     }[code] ?? code
   );
 }
@@ -61,19 +61,19 @@ export function ContentModulePage() {
   });
 
   if (!code) {
-    return <Text type="secondary">未指定模块。</Text>;
+    return <Text type="secondary">Missing module.</Text>;
   }
 
   if (code === 'CAMPUS') {
     if (campusesQ.isLoading) {
       return (
         <div style={{ display: 'flex', justifyContent: 'center', padding: 80 }}>
-          <Spin size="large" tip="加载中…" />
+          <Spin size="large" tip="Loading…" />
         </div>
       );
     }
     if (campusesQ.error) {
-      return <Alert message="校区列表加载失败。" type="error" showIcon />;
+      return <Alert message="Could not load campuses." type="error" showIcon />;
     }
     const list = campusesQ.data ?? [];
     return (
@@ -83,7 +83,7 @@ export function ContentModulePage() {
           <Title level={4} style={{ margin: 0 }}>{title}</Title>
         </Space>
         {list.length === 0 ? (
-          <Text type="secondary">暂无校区数据。</Text>
+          <Text type="secondary">No campus listings yet.</Text>
         ) : (
           <Row gutter={[16, 16]}>
             {list.map((c) => (
@@ -112,12 +112,12 @@ export function ContentModulePage() {
     if (instructorsQ.isLoading || facultyPagesQ.isLoading) {
       return (
         <div style={{ display: 'flex', justifyContent: 'center', padding: 80 }}>
-          <Spin size="large" tip="加载中…" />
+          <Spin size="large" tip="Loading…" />
         </div>
       );
     }
     if (instructorsQ.error || facultyPagesQ.error) {
-      return <Alert message="师资内容加载失败。" type="error" showIcon />;
+      return <Alert message="Could not load faculty content." type="error" showIcon />;
     }
     const instructors = instructorsQ.data ?? [];
     const pages = facultyPagesQ.data ?? [];
@@ -130,7 +130,7 @@ export function ContentModulePage() {
 
         {instructors.length > 0 && (
           <div style={{ marginBottom: 24 }}>
-            <Text type="secondary" style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: 1 }}>师资</Text>
+            <Text type="secondary" style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: 1 }}>Faculty</Text>
             <Row gutter={[16, 12]} style={{ marginTop: 12 }}>
               {instructors.map((i) => (
                 <Col key={i.id} xs={24} sm={12}>
@@ -166,7 +166,7 @@ export function ContentModulePage() {
 
         {pages.length > 0 && (
           <div>
-            <Text type="secondary" style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: 1 }}>文章</Text>
+            <Text type="secondary" style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: 1 }}>Articles</Text>
             <List
               style={{ marginTop: 12 }}
               dataSource={pages}
@@ -190,12 +190,12 @@ export function ContentModulePage() {
   if (pagesQ.isLoading) {
     return (
       <div style={{ display: 'flex', justifyContent: 'center', padding: 80 }}>
-        <Spin size="large" tip="加载中…" />
+        <Spin size="large" tip="Loading…" />
       </div>
     );
   }
   if (pagesQ.error) {
-    return <Alert message={`该模块不存在或暂无已发布内容（代码：${code}）`} type="warning" showIcon />;
+    return <Alert message={`This module is missing or empty (code: ${code}).`} type="warning" showIcon />;
   }
 
   const pageList = pagesQ.data ?? [];
@@ -203,7 +203,7 @@ export function ContentModulePage() {
     <div>
       <Title level={4} style={{ marginBottom: 20 }}>{title}</Title>
       {pageList.length === 0 ? (
-        <Text type="secondary">此模块下暂无文章。</Text>
+        <Text type="secondary">No published articles under this hub yet.</Text>
       ) : (
         <List
           dataSource={pageList}

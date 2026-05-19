@@ -113,7 +113,7 @@ export function useWidgetChat(getAuthToken?: () => string | null | undefined) {
           setMessages((prev) => {
             const next = prev.map((m) =>
               m.id === assistantId
-                ? { ...m, content: "抱歉，发生了错误，请稍后重试。", isStreaming: false, timestamp: Date.now() }
+                ? { ...m, content: "Sorry, something went wrong. Please try again.", isStreaming: false, timestamp: Date.now() }
                 : m,
             );
             finalMessages = next;
@@ -125,10 +125,10 @@ export function useWidgetChat(getAuthToken?: () => string | null | undefined) {
       console.warn("[widget] /api/chat/stream failed", err);
       const hint = err instanceof Error ? err.message : String(err);
       const isHttp = /^\d{3}:/.test(hint) || /^\d{3}$/.test(hint);
-      const host = typeof window !== "undefined" ? window.location.hostname : "本机";
+      const host = typeof window !== "undefined" ? window.location.hostname : "localhost";
       const content = isHttp
-        ? `助手服务异常：${hint}\n请确认 Course Helper 后端已在 ${host}:8000 运行（与当前页同一主机名），并已配置 CORS。`
-        : `无法连接助手服务（${hint}）。请确认已在 ${host}:8000 启动后端；若用手机访问，勿仅用 localhost；可在 course-helper 目录执行 ./local_start.sh。`;
+        ? `Assistant service error: ${hint}\nEnsure the helper backend is running on ${host}:8000  (same host as this page) with CORS enabled.`
+        : `Cannot reach the assistant (${hint}). Ensure it is running on ${host}:8000 ; run ./local_start.sh from course-helper if needed.`;
       setMessages((prev) => {
         const next = prev.map((m) =>
           m.id === assistantId

@@ -18,9 +18,9 @@ logger = logging.getLogger(__name__)
 def _format_docs(docs: list[Document]) -> str:
     parts: list[str] = []
     for i, doc in enumerate(docs, 1):
-        source = doc.metadata.get("source", "未知来源")
+        source = doc.metadata.get("source", "unknown source")
         header = doc.metadata.get("header_path", "")
-        prefix = f"[来源 {i}: {source}"
+        prefix = f"[Source {i}: {source}"
         if header:
             prefix += f" > {header}"
         prefix += "]"
@@ -30,11 +30,11 @@ def _format_docs(docs: list[Document]) -> str:
 
 def _format_chat_history(history: list[dict]) -> str:
     if not history:
-        return "（无历史对话）"
+        return "(No conversation history.)"
     lines: list[str] = []
     for msg in history[-6:]:  # keep last 6 turns
-        role = "用户" if msg["role"] == "user" else "助手"
-        lines.append(f"{role}：{msg['content']}")
+        role = "User" if msg["role"] == "user" else "Assistant"
+        lines.append(f"{role}: {msg['content']}")
     return "\n".join(lines)
 
 

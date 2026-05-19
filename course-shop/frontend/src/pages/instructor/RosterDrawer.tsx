@@ -42,10 +42,10 @@ interface Props {
 }
 
 const statusOptions = [
-  { value: 'PRESENT', label: '出勤', color: 'green' },
-  { value: 'ABSENT', label: '缺勤', color: 'red' },
-  { value: 'LATE', label: '迟到', color: 'orange' },
-  { value: 'LEAVE_APPROVED', label: '请假', color: 'blue' },
+  { value: 'PRESENT', label: 'Present', color: 'green' },
+  { value: 'ABSENT', label: 'Absent', color: 'red' },
+  { value: 'LATE', label: 'Late', color: 'orange' },
+  { value: 'LEAVE_APPROVED', label: 'Excused absence', color: 'blue' },
 ];
 
 export function RosterDrawer({ lesson, open, onClose }: Props) {
@@ -78,7 +78,7 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
   const handleSaveOne = async (enrollmentId: number) => {
     const edit = edits[enrollmentId];
     if (!edit?.status) {
-      messageApi.warning('请先选择出勤状态');
+      messageApi.warning('Choose an attendance status first');
       return;
     }
     try {
@@ -92,9 +92,9 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
         delete next[enrollmentId];
         return next;
       });
-      messageApi.success('已保存');
+      messageApi.success('Saved');
     } catch {
-      messageApi.error('保存失败，请重试');
+      messageApi.error('Save failed—try again');
     }
   };
 
@@ -107,7 +107,7 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
     }));
     const toSave = rows.filter((r) => r.status);
     if (!toSave.length) {
-      messageApi.warning('没有需要保存的记录');
+      messageApi.warning('Nothing new to save');
       return;
     }
     try {
@@ -117,22 +117,22 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
       });
       queryClient.invalidateQueries({ queryKey: ['instructor', 'today-lessons'] });
       setEdits({});
-      messageApi.success(`已保存 ${toSave.length} 条记录`);
+      messageApi.success(`Saved ${toSave.length} rows`);
     } catch {
-      messageApi.error('批量保存失败');
+      messageApi.error('Batch save failed');
     }
   };
 
   const columns = [
     {
-      title: '学员',
+      title: 'Student',
       dataIndex: 'email',
       render: (email: string, record: RosterStudent) => (
         <div>
           <Text>{email}</Text>
           <br />
           <Text type="secondary" style={{ fontSize: 12 }}>
-            出勤 {record.attendedLessons}/{record.totalLessons} 课
+            Attended {record.attendedLessons}/{record.totalLessons} lessons
           </Text>
           <Progress
             percent={
@@ -149,7 +149,7 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
       ),
     },
     {
-      title: '状态',
+      title: 'Status',
       dataIndex: 'attendanceStatus',
       width: 140,
       render: (_: unknown, record: RosterStudent) => {
@@ -158,7 +158,7 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
           <Select
             style={{ width: '100%' }}
             value={current || undefined}
-            placeholder="选择状态"
+            placeholder="Status"
             options={statusOptions.map((o) => ({ value: o.value, label: o.label }))}
             onChange={(val) =>
               setEdits((prev) => ({
@@ -174,7 +174,7 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
       },
     },
     {
-      title: '备注',
+      title: 'Note',
       dataIndex: 'attendanceNote',
       width: 160,
       render: (_: unknown, record: RosterStudent) => {
@@ -182,7 +182,7 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
         return (
           <Input
             value={current}
-            placeholder="选填备注"
+            placeholder="Optional note"
             onChange={(e) =>
               setEdits((prev) => ({
                 ...prev,
@@ -228,7 +228,7 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
           </div>
           <div>
             <Text type="secondary" style={{ fontSize: 13 }}>
-              {lesson.cohortName} · 第{lesson.lessonNumber}课花名册
+              {lesson.cohortName} · Lesson {lesson.lessonNumber} roster
             </Text>
           </div>
         </div>
@@ -243,7 +243,7 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
           onClick={handleSaveAll}
           loading={markMutation.isPending}
         >
-          全部保存
+          Save all
         </Button>
       }
     >
@@ -255,13 +255,13 @@ export function RosterDrawer({ lesson, open, onClose }: Props) {
         </div>
       ) : !roster?.length ? (
         <div style={{ textAlign: 'center', padding: 40, color: '#8c8c8c' }}>
-          该班期暂无报名学员
+          No enrolled students in this cohort
         </div>
       ) : (
         <>
           <div style={{ marginBottom: 12 }}>
             <Text type="secondary">
-              共 {roster.length} 位学员，已打卡 {markedCount} 位
+              {roster.length} students · {markedCount} marked present/absent for this lesson
             </Text>
           </div>
           <Table

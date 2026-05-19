@@ -7,7 +7,7 @@ function helperOrigin(): string {
   if (fromEnv) {
     return fromEnv.replace(/\/$/, '');
   }
-  /** Dev：与当前页同主机名，避免电脑用局域网 IP 打开商城时 iframe 仍指向 localhost 导致手机/跨机失败 */
+  /** In dev, follow the shop host so tablets on the LAN can reach helper on the same IP */
   if (import.meta.env.DEV && typeof window !== 'undefined') {
     const { protocol, hostname } = window.location;
     return `${protocol}//${hostname}:5174`;
@@ -16,9 +16,9 @@ function helperOrigin(): string {
 }
 
 /**
- * course-helper 的 /widget 嵌入：与 WidgetChat 约定 postMessage
- * - 父 → 子: { type: 'shop-auth-token', token: string }
- * - 子 → 父: { type: 'widget-close' }、{ type: 'widget-ready' }
+ * Embeds course-helper `/widget`; postMessage handshake with WidgetChat.
+ * Parent → iframe: `{ type: 'shop-auth-token', token: string }`
+ * iframe → parent: `{ type: 'widget-close' }`, `{ type: 'widget-ready' }`
  */
 export function HelperWidget() {
   const origin = helperOrigin();
@@ -74,22 +74,22 @@ export function HelperWidget() {
             'md:bottom-24 md:right-6 md:h-[min(560px,calc(100dvh-120px))] md:w-[380px] md:max-h-[85vh] md:rounded-2xl',
           ].join(' ')}
           role="dialog"
-          aria-label="AI 助手"
+          aria-label="AI assistant"
         >
           <div className="flex h-11 shrink-0 items-center justify-between border-b border-stone-200 bg-white/95 px-3 backdrop-blur-sm">
-            <span className="text-sm font-semibold text-stone-900">AI 助手</span>
+            <span className="text-sm font-semibold text-stone-900">AI assistant</span>
             <button
               type="button"
               onClick={() => setOpen(false)}
               className="rounded-lg p-1.5 text-stone-500 hover:bg-stone-100 hover:text-stone-800"
-              aria-label="关闭助手"
+              aria-label="Close assistant"
             >
               <X className="h-5 w-5" />
             </button>
           </div>
           <iframe
             ref={iframeRef}
-            title="卓越未来智能客服"
+            title="Future Excellence smart support"
             src={`${origin}/widget`}
             onLoad={onIframeLoad}
             className="min-h-0 w-full flex-1 border-0 bg-[#fdfcf9]"
@@ -109,7 +109,7 @@ export function HelperWidget() {
           open ? 'max-md:hidden' : '',
         ].join(' ')}
         aria-expanded={open}
-        aria-label={open ? '收起 AI 助手' : '打开 AI 助手'}
+        aria-label={open ? 'Close AI assistant' : 'Open AI assistant'}
       >
         {open ? <X className="h-7 w-7" strokeWidth={2} /> : <MessageCircle className="h-7 w-7" strokeWidth={2} />}
       </button>

@@ -10,9 +10,9 @@ import java.util.List;
 public interface OutboxEventRepository extends JpaRepository<OutboxEvent, Long> {
 
     /**
-     * 取出最多 {@code limit} 条待处理事件，SKIP LOCKED 保证多实例安全（各实例抢不同行）。
-     * FOR UPDATE SKIP LOCKED 已内嵌于 SQL，无需 @Lock 注解（native query 不支持）。
-     * 调用方必须在 @Transactional 内。
+     * Fetch up to {@code batchSize} pending events; SKIP LOCKED is safe for multiple instances (different rows per worker).
+     * {@code FOR UPDATE SKIP LOCKED} is embedded in SQL; no {@code @Lock} (not supported on native queries).
+     * Must be called inside {@code @Transactional}.
      */
     @Query(value = """
             SELECT * FROM outbox_event

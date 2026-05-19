@@ -1,8 +1,8 @@
--- 大学科分类（与 course_category 独立）：用于前台学科筛选与展示
+-- Broad subject area (independent of course_category): used for storefront subject filter and display
 ALTER TABLE course
     ADD COLUMN major_subject VARCHAR(32);
 
--- 与 V8 中按 category_id 划分的体系一致；演示课 Software(1) 归为计算机
+-- Matches category_id mapping from V8; demo Software(1) maps to computer science
 UPDATE course
 SET major_subject = CASE category_id
                         WHEN 2 THEN 'MATH'

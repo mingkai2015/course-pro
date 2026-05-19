@@ -22,7 +22,7 @@ function useIsMobile() {
 
 function formatTime(ts: number) {
   const d = new Date(ts);
-  return d.toLocaleTimeString("zh-CN", { hour: "2-digit", minute: "2-digit" });
+  return d.toLocaleTimeString("en-CA", { hour: "2-digit", minute: "2-digit" });
 }
 
 function shouldShowTimestamp(
@@ -35,7 +35,7 @@ function shouldShowTimestamp(
 
 /* ── ThinkingIndicator ───────────────────────────────── */
 
-const STAGES = ["正在思考中", "正在查找相关资料", "正在整理回答，请稍候"];
+const STAGES = ["Thinking", "Searching", "Preparing answer"];
 
 function ThinkingIndicator() {
   const [stage, setStage] = useState(0);
@@ -155,7 +155,7 @@ function WidgetInput({
             el.style.height = "auto";
             el.style.height = Math.min(el.scrollHeight, 80) + "px";
           }}
-          placeholder="输入您的问题…"
+          placeholder="Type your question…"
           rows={1}
           disabled={disabled}
           className="flex-1 resize-none bg-transparent outline-none text-sm text-gray-800 placeholder-gray-400 max-h-[80px] py-0.5 leading-relaxed"
@@ -230,7 +230,7 @@ export default function WidgetChat() {
   const [hasUnread, setHasUnread] = useState(false);
   const bottomRef = useRef<HTMLDivElement>(null);
 
-  /** 嵌入商城等 iframe 时由外层提供标题栏，内层不重复展示顶栏 */
+  /** When embedded in an iframe, the parent page supplies the header. */
   const [embedded] = useState(() => {
     try {
       return window.self !== window.top;
@@ -294,7 +294,7 @@ export default function WidgetChat() {
               &times;
             </button>
             <p className="text-sm text-gray-700 leading-snug">
-              有课程问题？我来帮你解答 👋
+              Questions about courses? Ask me anything.
             </p>
           </div>
         )}
@@ -325,18 +325,18 @@ export default function WidgetChat() {
   return (
     <>
       <div className={`${panelClass} flex flex-col bg-warm-50`}>
-        {/* 独立打开 /widget 时保留顶栏；嵌入 iframe 时由父页面提供标题栏 */}
+        {/* Standalone /widget shows header; iframe embed uses parent header */}
         {!embedded && (
           <div className="flex items-center justify-between px-3 py-2.5 bg-white/95 backdrop-blur-md border-b border-warm-200 flex-shrink-0">
             <div className="flex items-center gap-2.5">
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center shadow-sm">
-                <span className="text-white text-xs font-bold">卓</span>
+                <span className="text-white text-xs font-bold">EF</span>
               </div>
               <div>
-                <span className="text-sm font-semibold text-gray-800 block leading-tight">卓越未来智能客服</span>
+                <span className="text-sm font-semibold text-gray-800 block leading-tight">Excel Future Assistant</span>
                 <span className="text-[10px] text-green-500 flex items-center gap-1">
                   <span className="w-1.5 h-1.5 bg-green-500 rounded-full inline-block" />
-                  在线
+                  Online
                 </span>
               </div>
             </div>
@@ -346,7 +346,7 @@ export default function WidgetChat() {
                   type="button"
                   onClick={newConversation}
                   className="text-[11px] text-gray-400 hover:text-gray-600 px-2 py-1 rounded hover:bg-gray-100 transition-colors"
-                  title="开始新对话"
+                  title="New chat"
                 >
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.5}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182" />
@@ -357,7 +357,7 @@ export default function WidgetChat() {
                 type="button"
                 onClick={closeChat}
                 className="text-gray-400 hover:text-gray-600 p-1.5 rounded hover:bg-gray-100 transition-colors"
-                title="关闭"
+                title="Close"
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -377,8 +377,8 @@ export default function WidgetChat() {
               </div>
               <div className="flex flex-col min-w-0 max-w-[82%]">
                 <div className="rounded-2xl rounded-bl-md px-3.5 py-2 text-sm leading-relaxed bg-white text-gray-800 shadow-sm border border-warm-200">
-                  <p>你好！我是卓越未来智能客服 👋</p>
-                  <p className="mt-1 text-gray-500 text-xs">我可以帮您了解课程信息、校区详情、报名流程等。有任何问题都可以问我！</p>
+                  <p>Hi! I&apos;m the Excel Future assistant.</p>
+                  <p className="mt-1 text-gray-500 text-xs">Ask about courses, campuses, enrollment, and policies.</p>
                 </div>
                 {!hasHistory && (
                   <div className="flex flex-wrap gap-2 mt-2">
@@ -439,7 +439,7 @@ export default function WidgetChat() {
                 onClick={newConversation}
                 className="text-[11px] text-gray-400 hover:text-brand-600 transition-colors"
               >
-                新对话
+                New chat
               </button>
             )}
             <button
@@ -450,7 +450,7 @@ export default function WidgetChat() {
               <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={1.5}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
               </svg>
-              联系课程顾问
+              Contact an advisor
             </button>
           </div>
         </div>

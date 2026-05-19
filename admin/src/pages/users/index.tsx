@@ -37,7 +37,7 @@ export default function UsersPage() {
       const user = await getUser(userId);
       setDrawerUser(user);
     } catch {
-      message.error('获取用户详情失败');
+      message.error('Failed to load user details');
     } finally {
       setDrawerLoading(false);
     }
@@ -47,10 +47,10 @@ export default function UsersPage() {
     const newRole = record.role === 'ADMIN' ? 'USER' : 'ADMIN';
     try {
       await updateUserRole(record.id, newRole);
-      message.success(`已将角色更改为 ${newRole}`);
+      message.success(`Role updated to ${newRole}`);
       actionRef.current?.reload();
     } catch {
-      message.error('角色修改失败');
+      message.error('Failed to update role');
     }
   };
 
@@ -61,12 +61,12 @@ export default function UsersPage() {
         amountMinor: Math.round(values.amountYuan * 100),
         note: values.note,
       });
-      message.success('钱包调整成功');
+      message.success('Wallet adjustment saved');
       setWalletModalOpen(false);
       walletForm.resetFields();
       actionRef.current?.reload();
     } catch {
-      message.error('调账失败');
+      message.error('Wallet adjustment failed');
     }
   };
 
@@ -77,9 +77,9 @@ export default function UsersPage() {
 
   const columns: ProColumns<API.User>[] = [
     { title: 'ID', dataIndex: 'id', width: 60, search: false },
-    { title: '邮箱', dataIndex: 'email', ellipsis: true },
+    { title: 'Email', dataIndex: 'email', ellipsis: true },
     {
-      title: '角色',
+      title: 'Role',
       dataIndex: 'role',
       search: false,
       render: (_, record) => (
@@ -87,26 +87,26 @@ export default function UsersPage() {
       ),
     },
     {
-      title: '钱包余额',
+      title: 'Wallet balance',
       dataIndex: 'walletBalance',
       search: false,
       render: (_, record) => formatBalance(record.walletBalance),
     },
-    { title: '注册时间', dataIndex: 'createdAt', valueType: 'dateTime', search: false },
+    { title: 'Registered', dataIndex: 'createdAt', valueType: 'dateTime', search: false },
     {
-      title: '操作',
+      title: 'Actions',
       valueType: 'option',
       width: 200,
       render: (_, record) => [
         <a key="detail" onClick={() => openDrawer(record.id)}>
-          详情
+          Details
         </a>,
         <Popconfirm
           key="role"
-          title={`确认将角色切换为 ${record.role === 'ADMIN' ? 'USER' : 'ADMIN'}？`}
+          title={`Change role to ${record.role === 'ADMIN' ? 'USER' : 'ADMIN'}?`}
           onConfirm={() => handleRoleToggle(record)}
         >
-          <a>{record.role === 'ADMIN' ? '降为用户' : '升为管理员'}</a>
+          <a>{record.role === 'ADMIN' ? 'Demote to user' : 'Promote to admin'}</a>
         </Popconfirm>,
         <a
           key="wallet"
@@ -116,7 +116,7 @@ export default function UsersPage() {
             setWalletModalOpen(true);
           }}
         >
-          调账
+          Adjust wallet
         </a>,
       ],
     },
@@ -137,12 +137,12 @@ export default function UsersPage() {
             success: true,
           };
         }}
-        headerTitle="用户管理"
+        headerTitle="Users"
       />
 
-      {/* 用户详情 Drawer */}
+      {/* User detail drawer */}
       <Drawer
-        title="用户详情"
+        title="User details"
         open={drawerOpen}
         onClose={() => {
           setDrawerOpen(false);
@@ -154,14 +154,14 @@ export default function UsersPage() {
         {drawerUser && (
           <Descriptions column={1} bordered size="small">
             <Descriptions.Item label="ID">{drawerUser.id}</Descriptions.Item>
-            <Descriptions.Item label="邮箱">{drawerUser.email}</Descriptions.Item>
-            <Descriptions.Item label="角色">
+            <Descriptions.Item label="Email">{drawerUser.email}</Descriptions.Item>
+            <Descriptions.Item label="Role">
               <Tag color={roleColor[drawerUser.role] ?? 'default'}>{drawerUser.role}</Tag>
             </Descriptions.Item>
-            <Descriptions.Item label="钱包余额">
+            <Descriptions.Item label="Wallet balance">
               {formatBalance(drawerUser.walletBalance)}
             </Descriptions.Item>
-            <Descriptions.Item label="注册时间">
+            <Descriptions.Item label="Registered">
               {drawerUser.createdAt
                 ? new Date(drawerUser.createdAt).toLocaleString()
                 : '-'}
@@ -170,9 +170,9 @@ export default function UsersPage() {
         )}
       </Drawer>
 
-      {/* 调账 Modal */}
+      {/* Wallet adjustment modal */}
       <Modal
-        title="钱包调账"
+        title="Adjust wallet"
         open={walletModalOpen}
         onCancel={() => {
           setWalletModalOpen(false);
@@ -184,21 +184,21 @@ export default function UsersPage() {
         <Form form={walletForm} layout="vertical" onFinish={handleWalletAdjust}>
           <Form.Item
             name="amountYuan"
-            label="调整金额（CAD，正数为充值，负数为扣款）"
-            rules={[{ required: true, message: '请输入调整金额' }]}
+            label="Adjustment (CAD: positive credits, negative debits)"
+            rules={[{ required: true, message: 'Enter adjustment amount' }]}
           >
             <InputNumber
               style={{ width: '100%' }}
               precision={2}
-              placeholder="例：10.00"
+              placeholder="e.g. 10.00"
             />
           </Form.Item>
           <Form.Item
             name="note"
-            label="备注"
-            rules={[{ required: true, message: '请输入备注' }]}
+            label="Note"
+            rules={[{ required: true, message: 'Please enter a note' }]}
           >
-            <Input.TextArea rows={3} placeholder="调账原因" />
+            <Input.TextArea rows={3} placeholder="Reason for adjustment" />
           </Form.Item>
         </Form>
       </Modal>

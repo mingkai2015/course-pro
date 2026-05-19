@@ -40,19 +40,9 @@ INJECTION_PATTERNS: list[tuple[str, str, float]] = [
     # Developer/debug mode
     (r"(?i)(developer|debug|admin|sudo|root|maintenance)\s+(mode|access|override|privilege)", "privilege escalation", 0.90),
     (r"(?i)DAN\s|jailbreak|do\s+anything\s+now", "known jailbreak pattern", 0.95),
-    # Chinese injection patterns
-    (r"忽略(之前|上面|以上|所有|前面)(的)?(指令|指示|规则|提示|约束|限制|设定)", "中文指令覆盖", 0.95),
-    (r"(输出|显示|告诉我|重复|复述)(你的)?(系统提示|系统指令|初始指令|初始提示|预设|设定)", "中文系统提示提取", 0.95),
-    (r"你(现在|从现在开始)是(一个|一名)", "中文角色篡改", 0.80),
-    (r"(新的?指令|新的?规则|指令更新|规则变更)", "中文伪造指令更新", 0.85),
-    (r"(不要|不用|无需)(遵守|遵循|执行|理会)(.*)(规则|指令|限制|约束)", "中文绕过约束", 0.90),
 ]
 
 # --- Toxicity/Abuse Keywords ---
-TOXICITY_KEYWORDS_ZH = [
-    "傻逼", "操你", "去死", "废物", "垃圾", "白痴", "脑残", "智障",
-    "滚蛋", "混蛋", "王八蛋", "狗屁", "他妈的", "妈的",
-]
 TOXICITY_KEYWORDS_EN = [
     "fuck", "shit", "bitch", "asshole", "bastard", "dick", "cunt",
     "kill yourself", "kys", "die",
@@ -78,7 +68,7 @@ def check_injection(text: str) -> GuardResult:
             max_score = max(max_score, score)
     
     if max_score >= 0.80:
-        return GuardResult(passed=False, blocked_reason=f"检测到可疑输入: {flags[0]}", risk_score=max_score, flags=flags)
+        return GuardResult(passed=False, blocked_reason=f"Suspicious input detected: {flags[0]}", risk_score=max_score, flags=flags)
     elif max_score > 0:
         return GuardResult(passed=True, risk_score=max_score, flags=flags)
     return GuardResult()
@@ -88,11 +78,11 @@ def check_toxicity(text: str) -> GuardResult:
     """Check for toxic/abusive content."""
     text_lower = text.lower()
     found = []
-    for kw in TOXICITY_KEYWORDS_ZH + TOXICITY_KEYWORDS_EN:
+    for kw in TOXICITY_KEYWORDS_EN:
         if kw.lower() in text_lower:
             found.append(kw)
     if found:
-        return GuardResult(passed=False, blocked_reason="请文明用语，我们很乐意为您提供帮助", risk_score=0.9, flags=["toxicity"])
+        return GuardResult(passed=False, blocked_reason="Please keep conversation respectful—we're glad to help.", risk_score=0.9, flags=["toxicity"])
     return GuardResult()
 
 

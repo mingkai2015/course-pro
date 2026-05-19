@@ -40,13 +40,13 @@ public class Cohort {
     @Column(name = "total_lessons", nullable = false)
     private int totalLessons;
 
-    // V14 新增: 班期所属校区、上课星期、教室
+    // V14: cohort campus, weekday, room
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "campus_id")
     private Campus campus;
 
     @Column(name = "weekday")
-    private Short weekday;   // 1=周一 ... 7=周日
+    private Short weekday;   // 1 = Monday ... 7 = Sunday
 
     @Column(length = 50)
     private String room;

@@ -1,6 +1,5 @@
 import { useRef } from 'react';
 import { ActionType, ProColumns, ProTable } from '@ant-design/pro-components';
-import { ProFormDigit } from '@ant-design/pro-components';
 import { Tag } from 'antd';
 import { getCohorts } from '@/services/api';
 
@@ -9,35 +8,35 @@ export default function CohortsPage() {
 
   const columns: ProColumns<API.Cohort>[] = [
     { title: 'ID', dataIndex: 'id', width: 60, search: false },
-    { title: '班期名称', dataIndex: 'name', ellipsis: true },
-    { title: '关联课程产品', dataIndex: 'productName', search: false },
+    { title: 'Cohort', dataIndex: 'name', ellipsis: true },
+    { title: 'Product', dataIndex: 'productName', search: false },
     {
-      title: '按产品ID筛选',
+      title: 'Filter by product ID',
       dataIndex: 'productId',
       hideInTable: true,
       valueType: 'digit',
     },
     {
-      title: '开始时间',
+      title: 'Starts',
       dataIndex: 'startsAt',
       search: false,
       valueType: 'dateTime',
     },
     {
-      title: '结束时间',
+      title: 'Ends',
       dataIndex: 'endsAt',
       search: false,
       valueType: 'dateTime',
     },
     {
-      title: '席位',
+      title: 'Seats',
       search: false,
       render: (_, record) => (
         <span>
           {record.seatSold ?? 0} / {record.seatTotal ?? '-'}
           {record.seatTotal != null && record.seatSold != null && record.seatSold >= record.seatTotal && (
             <Tag color="red" style={{ marginLeft: 8 }}>
-              已满
+              Full
             </Tag>
           )}
         </span>
@@ -59,7 +58,7 @@ export default function CohortsPage() {
           success: true,
         };
       }}
-      headerTitle="班期管理"
+      headerTitle="Cohorts"
       search={{
         labelWidth: 'auto',
       }}

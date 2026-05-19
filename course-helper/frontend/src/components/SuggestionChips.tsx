@@ -16,7 +16,7 @@ export default function SuggestionChips({ suggestions, onSelect }: Props) {
     <div className="flex flex-col gap-2 pb-1">
       {suggestions.length > 0 && (
         <div className="flex gap-2 overflow-x-auto scrollbar-hide">
-          <span className="flex-shrink-0 text-xs text-gray-400 leading-7">追问</span>
+          <span className="flex-shrink-0 text-xs text-gray-400 leading-7">Follow-up</span>
           {suggestions.map((q) => (
             <button
               key={q}
@@ -29,7 +29,7 @@ export default function SuggestionChips({ suggestions, onSelect }: Props) {
         </div>
       )}
       <div className="flex gap-2 overflow-x-auto scrollbar-hide">
-        <span className="flex-shrink-0 text-xs text-gray-400 leading-7">常见</span>
+        <span className="flex-shrink-0 text-xs text-gray-400 leading-7">Common</span>
         {quickExtras.map((q) => (
           <button
             key={q}

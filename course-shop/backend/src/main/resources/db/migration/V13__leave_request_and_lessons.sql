@@ -1,12 +1,12 @@
--- V13: 课程课时追踪 + 请假记录
+-- V13: lesson-hour tracking + leave requests
 
--- 1. 在 cohort 上记录总课时数
+-- 1. Total lessons on cohort
 ALTER TABLE cohort ADD COLUMN total_lessons INTEGER NOT NULL DEFAULT 0;
 
--- 2. 在 enrollment 上记录已上课时（签到/消耗）
+-- 2. Lessons attended on enrollment (check-in / consumption)
 ALTER TABLE enrollment ADD COLUMN attended_lessons INTEGER NOT NULL DEFAULT 0;
 
--- 3. 请假申请表
+-- 3. Leave request table
 CREATE TABLE leave_request (
     id           BIGSERIAL PRIMARY KEY,
     enrollment_id BIGINT NOT NULL REFERENCES enrollment(id) ON DELETE CASCADE,

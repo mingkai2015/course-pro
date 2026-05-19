@@ -23,7 +23,7 @@ export function LoginPage() {
       navigate(role === 'INSTRUCTOR' ? '/instructor' : '/');
     } catch {
       form.setFields([
-        { name: 'password', errors: ['邮箱或密码不正确，请重试'] },
+        { name: 'password', errors: ['Incorrect email or password. Please try again.'] },
       ]);
     }
   };
@@ -54,9 +54,9 @@ export function LoginPage() {
           >
             <BankOutlined style={{ color: '#fff', fontSize: 24 }} />
           </div>
-          <Title level={3} style={{ margin: 0 }}>学员登录</Title>
-          <Text type="secondary" style={{ textAlign: 'center', display: 'block', maxWidth: 300 }}>
-            登录后可浏览面授培训班、办理报名并使用学费账户抵扣
+          <Title level={3} style={{ margin: 0 }}>Student login</Title>
+          <Text type="secondary" style={{ textAlign: 'center', display: 'block', maxWidth: 340 }}>
+            Sign in to browse in-person cohorts, enroll, and pay with your prepaid tuition wallet.
           </Text>
         </Space>
 
@@ -70,43 +70,43 @@ export function LoginPage() {
           >
             <Form.Item
               name="email"
-              label="邮箱（登录账号）"
+              label="Email (sign-in ID)"
               rules={[
-                { required: true, message: '请输入邮箱' },
-                { type: 'email', message: '请输入有效的邮箱地址' },
+                { required: true, message: 'Please enter your email' },
+                { type: 'email', message: 'Enter a valid email address' },
               ]}
             >
               <Input
-                prefix={<UserOutlined style={{ color: '#94a3b8' }} />}
-                placeholder="请输入注册邮箱"
+                prefix={<UserOutlined style={{ color: '#94a3af' }} />}
+                placeholder="you@school.com"
                 autoComplete="email"
               />
             </Form.Item>
 
             <Form.Item
               name="password"
-              label="密码"
-              rules={[{ required: true, message: '请输入密码' }]}
+              label="Password"
+              rules={[{ required: true, message: 'Please enter your password' }]}
             >
               <Input.Password
-                prefix={<LockOutlined style={{ color: '#94a3b8' }} />}
-                placeholder="请输入密码"
+                prefix={<LockOutlined style={{ color: '#94a3af' }} />}
+                placeholder="Password"
                 autoComplete="current-password"
               />
             </Form.Item>
 
             <Form.Item style={{ marginBottom: 0 }}>
               <Button type="primary" htmlType="submit" block>
-                进入学员中心
+                Go to student home
               </Button>
             </Form.Item>
           </Form>
         </Card>
 
         <div style={{ textAlign: 'center', marginTop: 16 }}>
-          <Text type="secondary">还没有账户？</Text>
+          <Text type="secondary">No account yet?</Text>
           <Link to="/register" style={{ marginLeft: 4, fontWeight: 500 }}>
-            创建账户
+            Create one
           </Link>
         </div>
 
@@ -114,7 +114,7 @@ export function LoginPage() {
           type="secondary"
           style={{ textAlign: 'center', fontSize: 12, marginTop: 20 }}
         >
-          本平台仅供本校授权学员及家长使用；请勿在公共设备保存登录状态。
+          For authorized students and parents only. Avoid staying signed in on shared devices.
         </Paragraph>
       </div>
     </div>

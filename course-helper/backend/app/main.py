@@ -55,7 +55,7 @@ async def lifespan(app: FastAPI):
 
 def create_app() -> FastAPI:
     app = FastAPI(
-        title="卓越未来教育智能客服",
+        title="Excel Future Education Assistant API",
         description="Excel Future Education AI Customer Service",
         version="1.0.0",
         lifespan=lifespan,

@@ -100,7 +100,7 @@ export function useChat() {
           setMessages((prev) => {
             const next = prev.map((m) =>
               m.id === assistantId
-                ? { ...m, content: "抱歉，发生了一个错误，请稍后重试。", isStreaming: false }
+                ? { ...m, content: "Sorry, something went wrong. Please try again.", isStreaming: false }
                 : m,
             );
             finalMessages = next;
@@ -112,10 +112,10 @@ export function useChat() {
       console.warn("[chat] /api/chat/stream failed", err);
       const hint = err instanceof Error ? err.message : String(err);
       const isHttp = /^\d{3}:/.test(hint) || /^\d{3}$/.test(hint);
-      const host = typeof window !== "undefined" ? window.location.hostname : "本机";
+      const host = typeof window !== "undefined" ? window.location.hostname : "localhost";
       const content = isHttp
-        ? `助手服务异常：${hint}\n请确认后端已在 ${host}:8000 运行。`
-        : `无法连接助手服务（${hint}）。请确认已在 ${host}:8000 启动后端，并执行 ./local_start.sh 或 npm run dev。`;
+        ? `Assistant service error: ${hint}\nEnsure the backend is running on ${host}:8000.`
+        : `Cannot reach the assistant (${hint}). Ensure it is running on ${host}:8000 ; use ./local_start.sh or npm run dev.`;
       setMessages((prev) => {
         const next = prev.map((m) =>
           m.id === assistantId

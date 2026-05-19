@@ -38,36 +38,30 @@ logger = logging.getLogger(__name__)
 # ── Simple-query fast-path classifier ──────────────────────────
 
 _GREETING_RE = re.compile(
-    r"^(你好|您好|hi|hello|hey|嗨|早上好|下午好|晚上好|哈喽|谢谢|感谢|thanks?"
-    r"|thank\s*you|bye|再见|拜拜|ok|好的|嗯|知道了|明白)[!！。.?？~～\s]*$",
+    r"^(hi|hello|hey|thanks?|thank\s*you|thx|bye|goodbye|ok|okay|got it)[!.,?~\s]*$",
     re.IGNORECASE,
 )
 
 _SIMPLE_PATTERNS = [
-    re.compile(r"(校区|地址|位置|在哪|电话|联系方式|营业时间|上班时间|交通|停车|怎么去|怎么走)"),
-    re.compile(r"^(你是谁|你能做什么|你叫什么|介绍一下|什么是卓越)"),
-    re.compile(r"^(有没有|有哪些)(校区|分校)"),
-    re.compile(r"(微信|公众号|客服电话|联系客服)"),
+    re.compile(r"(campus|address|location|hours|phone|contact|parking|directions)", re.I),
+    re.compile(r"^(who are you|what can you do|what is excel)", re.I),
+    re.compile(r"^(do you have|which).*(campus|location)", re.I),
+    re.compile(r"(wechat|customer service|support line)", re.I),
 ]
 
-_COMPLEX_KEYWORDS = {"对比", "比较", "推荐", "哪个好", "区别", "还是", "和.*比", "如何选择", "规划"}
+_COMPLEX_KEYWORDS = {"compare", "recommend", "which is better", "difference", "versus", "vs", "how to choose", "plan"}
 
-# 需走多智能体 + Course-Shop 个人工具的问题（不可走纯 RAG 快路径）
+# Problems that require multi-agent + Course-Shop personal tools (no pure-RAG shortcut)
 _PERSONAL_SHOP_PATTERNS = [
-    re.compile(r"(余额|钱包|充值|零钱|账户里|账户.*钱)"),
-    re.compile(r"(我的订单|订单记录|买东西|消费记录)"),
-    # 含「报了哪些/什么课」等，避免短句走 RAG 快路径误判为「无法查个人记录」
-    re.compile(
-        r"(我的课|我的课程|在读课程|在读.*课|报名记录|"
-        r"报了什么课|报了哪些|报了哪几门|报了什么.*课|报了哪些.*课|"
-        r"我报.*课程|我报了.*课|我有哪些课|名下.*课|课表)"
-    ),
-    re.compile(r"(所有信息|全部信息|账户一览|个人信息|我的资料|我的账户.*汇总|可查到的.*信息)"),
+    re.compile(r"(wallet|balance|top.?up|account.*money)", re.I),
+    re.compile(r"(my order|order history|purchase history)", re.I),
+    re.compile(r"(my course|enrolled|enrollment|class schedule|timetable)", re.I),
+    re.compile(r"(my profile|personal info|account summary)", re.I),
 ]
 
 
 def needs_shop_personal_tools(question: str) -> bool:
-    """True → 必须走 LangGraph（含 get_my_wallet_summary 等），不能走 simple fast-path。"""
+    """If True: must use LangGraph (incl. get_my_wallet_summary, etc.), not simple fast-path."""
     q = question.strip()
     return any(p.search(q) for p in _PERSONAL_SHOP_PATTERNS)
 
@@ -209,15 +203,16 @@ def _extract_trace_from_messages(messages: list) -> list[dict]:
 
 
 _SUGGEST_PROMPT = """\
-你是一个教育机构的AI客服。根据下面的用户提问和助手回答，生成2-3个用户最可能继续追问的短问题。
-要求：
-- 每个问题一行，不要编号
-- 问题要简短自然（10-20字）
-- 与当前对话主题紧密相关，引导用户深入了解
-- 不要重复用户已经问过的内容
+You are AI support staff for an education company. Given the user's question and assistant answer,
+produce 2-3 short follow-up questions they might ask next.
+Requirements:
+- One question per line, no numbering
+- Short natural phrasing (~10-20 Chinese characters if the dialogue is Chinese)
+- Closely tied to the topic so the user can go deeper
+- Do not repeat what the user already asked
 
-用户提问：{question}
-助手回答：{answer}
+User question: {question}
+Assistant answer: {answer}
 """
 
 
@@ -346,7 +341,7 @@ class EducationRAGChain:
 
         if self.settings.agent_mode:
             # ── Fast-path for simple questions (P1) ─────────────
-            # 涉及钱包/订单/报名等个人数据：必须走智能体 + Shop 工具，禁止纯 RAG 快路径
+            # Wallet / orders / enrollments: agent + Shop tools; no retrieval-only shortcut
             if (
                 self.settings.simple_query_fast_path
                 and not needs_shop_personal_tools(question)
@@ -417,7 +412,7 @@ class EducationRAGChain:
                 last_ai = msg
                 break
 
-        raw = last_ai.content if last_ai else "抱歉，我暂时无法回答这个问题。"
+        raw = last_ai.content if last_ai else "Sorry, I can't answer that right now."
         answer = _extract_text(raw)
         agent = result.get("next", "unknown")
 

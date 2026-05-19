@@ -28,7 +28,7 @@ public class Instructor {
     @Column(name = "avatar_url", length = 500)
     private String avatarUrl;
 
-    // V14 新增结构化字段
+    // V14: structured profile fields
     @Column(length = 100)
     private String title;
 
@@ -47,7 +47,7 @@ public class Instructor {
     @Builder.Default
     private boolean isActive = true;
 
-    // 关联登录账号（讲师也是系统用户）
+    // Linked login account (instructors are also users)
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "user_id")
     private User user;

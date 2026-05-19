@@ -40,7 +40,7 @@ public class KnowledgePageService {
 
         long campusCount = campusRepository.count();
         if (campusCount > 0) {
-            items.add(new ContentModuleItemResponse("CAMPUS", "校区信息", "CAMPUSES", campusCount));
+            items.add(new ContentModuleItemResponse("CAMPUS", "Campus information", "CAMPUSES", campusCount));
         }
 
         long instructorCount = instructorRepository.count();
@@ -48,7 +48,7 @@ public class KnowledgePageService {
                 PUBLISHED_VISIBILITIES, KnowledgeContentModule.FACULTY);
         if (instructorCount > 0 || facultyArticleCount > 0) {
             items.add(new ContentModuleItemResponse(
-                    "FACULTY", "师资信息", "FACULTY", instructorCount + facultyArticleCount));
+                    "FACULTY", "Faculty", "FACULTY", instructorCount + facultyArticleCount));
         }
 
         for (KnowledgeContentModule m : KnowledgeContentModule.values()) {
@@ -66,15 +66,15 @@ public class KnowledgePageService {
 
     private static String moduleLabel(KnowledgeContentModule m) {
         return switch (m) {
-            case INSTITUTION_BRAND -> "机构品牌";
-            case COURSE_CATALOG -> "课程体系";
-            case PRICING_PAYMENT -> "价格与缴费";
-            case TEACHING_OPS -> "教学管理";
-            case HOME_SCHOOL_COMMS -> "家校沟通";
-            case ONTARIO_EDU -> "安省教育";
-            case SUCCESS_STORIES -> "成功案例";
-            case SAFETY_COMPLIANCE -> "安全合规";
-            case INDUSTRY_RESEARCH -> "行业研究";
+            case INSTITUTION_BRAND -> "Institution brand";
+            case COURSE_CATALOG -> "Course catalog";
+            case PRICING_PAYMENT -> "Pricing & payment";
+            case TEACHING_OPS -> "Teaching operations";
+            case HOME_SCHOOL_COMMS -> "Home-school communication";
+            case ONTARIO_EDU -> "Ontario education";
+            case SUCCESS_STORIES -> "Success stories";
+            case SAFETY_COMPLIANCE -> "Safety & compliance";
+            case INDUSTRY_RESEARCH -> "Industry research";
             case GENERAL, FACULTY -> m.name();
         };
     }

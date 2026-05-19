@@ -46,7 +46,7 @@ public class AssistantController {
         return assistantService.listEnrollments(userId);
     }
 
-    /** 账号资料 + 钱包（扩展流水）+ 订单 + 报名 一站式（供 AI 助手） */
+    /** Profile + wallet (extended ledger) + orders + enrollments in one response (for AI assistant). */
     @GetMapping("/me/snapshot")
     public AssistantUserSnapshotView meSnapshot(Authentication authentication) {
         long userId = SecurityUtils.requireUserId(authentication);

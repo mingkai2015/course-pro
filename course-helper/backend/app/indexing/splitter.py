@@ -17,7 +17,7 @@ from app.config import Settings
 logger = logging.getLogger(__name__)
 
 FAQ_Q_RE = re.compile(
-    r"^(?:#{1,4}\s*)?(?:Q[:：]?\s*|问[:：]\s*|\d+[.、）)]\s*)(.+)",
+    r"^(?:#{1,4}\s*)?(?:Q:?\s*|\d+[.)]\s*)(.+)",
     re.MULTILINE,
 )
 
@@ -25,7 +25,7 @@ FAQ_Q_RE = re.compile(
 def _split_faq_document(doc: Document) -> list[Document]:
     """
     Split FAQ-style documents into one chunk per Q&A pair.
-    Detects patterns like "Q: ...", "问：...", "### Q1. ...".
+    Detects headings such as ``Q: ...``, ``### Q1. ...``, numbered questions, etc.
     """
     text = doc.page_content
     positions = [m.start() for m in FAQ_Q_RE.finditer(text)]

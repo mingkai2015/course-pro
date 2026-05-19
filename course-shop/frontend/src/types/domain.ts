@@ -5,9 +5,9 @@ export type CourseSummary = {
   difficulty: string | null;
   durationHours: number | null;
   categoryName: string | null;
-  /** 与后端 MajorSubject 一致，如 MATH */
+  /** Matches backend MajorSubject, e.g. MATH */
   majorSubject: string | null;
-  /** 展示标签，如「数学」 */
+  /** Display label from API when present */
   majorSubjectLabel: string | null;
 };
 

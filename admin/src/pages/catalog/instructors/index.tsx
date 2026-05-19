@@ -16,7 +16,7 @@ export default function InstructorsPage() {
     setLoading(true);
     getInstructors()
       .then((result) => setData(Array.isArray(result) ? result : []))
-      .catch(() => message.error('获取讲师列表失败'))
+      .catch(() => message.error('Failed to load instructors'))
       .finally(() => setLoading(false));
   };
 
@@ -27,7 +27,7 @@ export default function InstructorsPage() {
   const columns: ProColumns<API.Instructor>[] = [
     { title: 'ID', dataIndex: 'id', width: 60 },
     {
-      title: '头像',
+      title: 'Avatar',
       dataIndex: 'avatarUrl',
       width: 70,
       render: (_, record) =>
@@ -37,10 +37,10 @@ export default function InstructorsPage() {
           <Avatar icon={<UserOutlined />} />
         ),
     },
-    { title: '讲师名称', dataIndex: 'name' },
-    { title: '简介', dataIndex: 'bio', ellipsis: true },
+    { title: 'Name', dataIndex: 'name' },
+    { title: 'Bio', dataIndex: 'bio', ellipsis: true },
     {
-      title: '操作',
+      title: 'Actions',
       valueType: 'option',
       width: 140,
       render: (_, record) => [
@@ -51,22 +51,22 @@ export default function InstructorsPage() {
             setModalOpen(true);
           }}
         >
-          编辑
+          Edit
         </a>,
         <Popconfirm
           key="delete"
-          title="确认删除该讲师？"
+          title="Delete this instructor?"
           onConfirm={async () => {
             try {
               await deleteInstructor(record.id);
-              message.success('删除成功');
+              message.success('Deleted');
               fetchData();
             } catch {
-              message.error('删除失败');
+              message.error('Delete failed');
             }
           }}
         >
-          <a style={{ color: '#ff4d4f' }}>删除</a>
+          <a style={{ color: '#ff4d4f' }}>Delete</a>
         </Popconfirm>,
       ],
     },
@@ -91,14 +91,14 @@ export default function InstructorsPage() {
               setModalOpen(true);
             }}
           >
-            新建讲师
+            New instructor
           </Button>,
         ]}
-        headerTitle="讲师管理"
+        headerTitle="Instructors"
       />
 
       <ModalForm
-        title={editingInstructor ? '编辑讲师' : '新建讲师'}
+        title={editingInstructor ? 'Edit instructor' : 'New instructor'}
         open={modalOpen}
         initialValues={editingInstructor ?? {}}
         onOpenChange={(open) => {
@@ -109,22 +109,22 @@ export default function InstructorsPage() {
           try {
             if (editingInstructor) {
               await updateInstructor(editingInstructor.id, values);
-              message.success('更新成功');
+              message.success('Updated');
             } else {
               await createInstructor(values);
-              message.success('创建成功');
+              message.success('Created');
             }
             fetchData();
             return true;
           } catch {
-            message.error('操作失败');
+            message.error('Request failed');
             return false;
           }
         }}
       >
-        <ProFormText name="name" label="讲师名称" rules={[{ required: true }]} />
-        <ProFormTextArea name="bio" label="简介" />
-        <ProFormText name="avatarUrl" label="头像 URL" />
+        <ProFormText name="name" label="Name" rules={[{ required: true }]} />
+        <ProFormTextArea name="bio" label="Bio" />
+        <ProFormText name="avatarUrl" label="Avatar URL" />
       </ModalForm>
     </>
   );

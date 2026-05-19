@@ -15,13 +15,13 @@ export function ContentHubPage() {
   if (isLoading) {
     return (
       <div style={{ display: 'flex', justifyContent: 'center', padding: 80 }}>
-        <Spin size="large" tip="加载中…" />
+        <Spin size="large" tip="Loading…" />
       </div>
     );
   }
 
   if (error) {
-    return <Alert message="内容目录加载失败，请稍后重试。" type="error" showIcon />;
+    return <Alert message="Could not load the content hub. Try again later." type="error" showIcon />;
   }
 
   const items = data ?? [];
@@ -31,13 +31,13 @@ export function ContentHubPage() {
       <Space align="center" style={{ marginBottom: 24 }}>
         <AppstoreOutlined style={{ fontSize: 20, color: '#1677ff' }} />
         <div>
-          <Title level={4} style={{ margin: 0 }}>站点内容</Title>
-          <Text type="secondary">按模块浏览介绍页、校区与师资</Text>
+          <Title level={4} style={{ margin: 0 }}>Site content</Title>
+          <Text type="secondary">Browse hubs by module—pages, campuses, and faculty</Text>
         </div>
       </Space>
 
       {items.length === 0 ? (
-        <Text type="secondary">暂无可展示的模块。</Text>
+        <Text type="secondary">Nothing to display yet.</Text>
       ) : (
         <Row gutter={[16, 16]}>
           {items.map((m) => (
@@ -52,10 +52,10 @@ export function ContentHubPage() {
                     <div>
                       <Text strong style={{ fontSize: 15 }}>{m.label}</Text>
                       <Text type="secondary" style={{ display: 'block', fontSize: 12, marginTop: 2 }}>
-                        {m.kind === 'CAMPUSES' && '校区'}
-                        {m.kind === 'FACULTY' && '师资与文章'}
-                        {m.kind === 'PAGES' && '文章'}
-                        &nbsp;·&nbsp;{m.count} 条
+                        {m.kind === 'CAMPUSES' && 'Campuses'}
+                        {m.kind === 'FACULTY' && 'Faculty & articles'}
+                        {m.kind === 'PAGES' && 'Articles'}
+                        &nbsp;·&nbsp;{m.count} {m.count === 1 ? 'entry' : 'entries'}
                       </Text>
                     </div>
                     <RightOutlined style={{ color: '#94a3b8' }} />

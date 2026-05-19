@@ -51,7 +51,7 @@ export function Layout() {
           {
             key: 'instructor',
             icon: <ToolOutlined />,
-            label: <Link to="/instructor">讲师工作台</Link>,
+            label: <Link to="/instructor">Instructor portal</Link>,
           },
           { type: 'divider' as const },
         ]
@@ -59,23 +59,18 @@ export function Layout() {
     {
       key: 'my-courses',
       icon: <BookOutlined />,
-      label: <Link to="/my-courses">我的课程</Link>,
+      label: <Link to="/my-courses">My courses</Link>,
     },
     {
       key: 'wallet',
       icon: <WalletOutlined />,
-      label: <Link to="/wallet">学费账户</Link>,
+      label: <Link to="/wallet">Wallet</Link>,
     },
     { type: 'divider' as const },
     {
       key: 'logout',
       icon: <LogoutOutlined />,
-      label: '退出登录',
-      danger: true,
-      onClick: () => {
-        clear();
-        navigate('/');
-      },
+      label: 'Sign out',
     },
   ];
 
@@ -116,8 +111,8 @@ export function Layout() {
             <BankOutlined style={{ color: '#fff', fontSize: 18 }} />
           </div>
           <div style={{ lineHeight: 1.2 }}>
-            <div style={{ fontWeight: 700, color: '#0f172a', fontSize: 15 }}>卓越未来教育</div>
-            <div style={{ fontSize: 11, color: '#94a3b8' }}>Excel Future Education</div>
+            <div style={{ fontWeight: 700, color: '#0f172a', fontSize: 15 }}>Future Excellence Academy</div>
+            <div style={{ fontSize: 11, color: '#94a3b8' }}>Ontario supplementary school</div>
           </div>
         </Link>
 
@@ -147,7 +142,7 @@ export function Layout() {
                 onClick={() => navigate('/wallet')}
                 style={{ color: '#1677ff', fontWeight: 500 }}
               >
-                {wallet ? formatCad(wallet.balanceMinor) : '账户'}
+                {wallet ? formatCad(wallet.balanceMinor) : 'Wallet'}
               </Button>
               <Dropdown menu={{ items: userMenuItems }} placement="bottomRight">
                 <Avatar
@@ -159,7 +154,7 @@ export function Layout() {
             </>
           ) : (
             <Button type="primary" onClick={() => setLoginModalOpen(true)}>
-              登录
+              Sign in
             </Button>
           )}
 
@@ -176,7 +171,7 @@ export function Layout() {
 
       {/* Mobile Drawer */}
       <Drawer
-        title="导航菜单"
+        title="Menu"
         placement="right"
         open={drawerOpen}
         onClose={() => setDrawerOpen(false)}
@@ -190,24 +185,24 @@ export function Layout() {
             ...(token
               ? [
                   { type: 'divider' as const },
-                  { key: 'my-courses', icon: <BookOutlined />, label: <Link to="/my-courses">我的课程</Link> },
-                  { key: 'wallet-m', icon: <WalletOutlined />, label: <Link to="/wallet">学费账户</Link> },
+                  { key: 'my-courses', icon: <BookOutlined />, label: <Link to="/my-courses">My courses</Link> },
+                  { key: 'wallet-m', icon: <WalletOutlined />, label: <Link to="/wallet">Wallet</Link> },
                   {
                     key: 'logout-m',
                     icon: <LogoutOutlined />,
                     danger: true,
-                    label: '退出登录',
+                    label: 'Sign out',
                     onClick: () => { clear(); navigate('/'); setDrawerOpen(false); },
                   },
                 ]
-              : [{ key: 'login-m', icon: <UserOutlined />, label: '登录', onClick: () => { setLoginModalOpen(true); setDrawerOpen(false); } }]),
+              : [{ key: 'login-m', icon: <UserOutlined />, label: 'Sign in', onClick: () => { setLoginModalOpen(true); setDrawerOpen(false); } }]),
           ]}
           onClick={() => setDrawerOpen(false)}
           style={{ border: 'none' }}
         />
         {token && wallet && (
           <div style={{ margin: '16px', padding: '12px', background: '#e6f4ff', borderRadius: 8, border: '1px solid #91caff' }}>
-            <Text type="secondary" style={{ fontSize: 12 }}>账户余额</Text>
+            <Text type="secondary" style={{ fontSize: 12 }}>Balance</Text>
             <div style={{ fontSize: 18, fontWeight: 700, color: '#1677ff' }}>{formatCad(wallet.balanceMinor)}</div>
           </div>
         )}

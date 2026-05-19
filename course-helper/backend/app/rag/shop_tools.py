@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import logging
-from typing import Any
 
 from langchain_core.tools import tool
 
@@ -29,15 +28,15 @@ def create_shop_tools(
         """
         settings = get_settings()
         if not settings.personal_tools_enabled:
-            return "个人工具已临时禁用，请稍后再试。"
+            return "Personal account tools are temporarily disabled. Please try again later."
 
         feature_flags = get_feature_flags()
         if not feature_flags.get("personal_tools_enabled", True):
-            return "个人工具已临时禁用，请稍后再试。"
+            return "Personal account tools are temporarily disabled. Please try again later."
 
         token = get_auth_token()
         if not token:
-            return "请先登录后再查询钱包信息。"
+            return "Please sign in before checking wallet information."
 
         conversation_id = get_conversation_id()
         shop_client = get_shop_client_sync()
@@ -47,15 +46,15 @@ def create_shop_tools(
             error = result.get("error", "unknown") if result else "unknown"
 
             if error == "rate_limit":
-                return "查询过于频繁，请稍后再试。"
+                return "Too many requests—please wait a moment and try again."
             elif error == "unauthorized":
-                return "登录已过期，请重新登录后再查询。"
+                return "Your session has expired—please sign in again."
             elif error == "not_found":
-                return "未找到钱包账户。"
+                return "No wallet account was found."
             elif error == "unavailable":
-                return "暂时无法查询钱包信息，请稍后再试。"
+                return "Unable to fetch wallet info right now. Please try again later."
             else:
-                return f"暂时无法查询钱包信息，请稍后再试。"
+                return "Unable to fetch wallet info right now. Please try again later."
 
         currency = result.get("currency", "CAD")
         balance = result.get("balanceMinor", 0)
@@ -72,11 +71,11 @@ def create_shop_tools(
             created = entry.get("createdAt", "")[:10]  # Just the date part
             ledger_lines.append(f"  - {created}: {entry_type} {amount / 100:.2f} {currency}")
 
-        ledger_text = "\n".join(ledger_lines) if ledger_lines else "暂无交易记录"
+        ledger_text = "\n".join(ledger_lines) if ledger_lines else "No transactions yet."
 
         return (
-            f"您的钱包余额：{balance_formatted} {currency}\n\n"
-            f"最近交易记录：\n{ledger_text}"
+            f"Your wallet balance: {balance_formatted} {currency}\n\n"
+            f"Recent activity:\n{ledger_text}"
         )
 
     @tool
@@ -87,15 +86,15 @@ def create_shop_tools(
         """
         settings = get_settings()
         if not settings.personal_tools_enabled:
-            return "个人工具已临时禁用，请稍后再试。"
+            return "Personal account tools are temporarily disabled. Please try again later."
 
         feature_flags = get_feature_flags()
         if not feature_flags.get("personal_tools_enabled", True):
-            return "个人工具已临时禁用，请稍后再试。"
+            return "Personal account tools are temporarily disabled. Please try again later."
 
         token = get_auth_token()
         if not token:
-            return "请先登录后再查询报名信息。"
+            return "Please sign in before viewing enrollment records."
 
         conversation_id = get_conversation_id()
         shop_client = get_shop_client_sync()
@@ -105,37 +104,37 @@ def create_shop_tools(
             error = result.get("error", "unknown") if result else "unknown"
 
             if error == "rate_limit":
-                return "查询过于频繁，请稍后再试。"
+                return "Too many requests—please wait a moment and try again."
             elif error == "unauthorized":
-                return "登录已过期，请重新登录后再查询。"
+                return "Your session has expired—please sign in again."
             elif error == "unavailable":
-                return "暂时无法查询报名信息，请稍后再试。"
+                return "Unable to fetch enrollments right now. Please try again later."
             else:
-                return f"暂时无法查询报名信息，请稍后再试。"
+                return "Unable to fetch enrollments right now. Please try again later."
 
         enrollments = result.get("enrollments", [])
 
         if not enrollments:
-            return "您还没有任何课程报名。"
+            return "You don't have any course enrollments yet."
 
         lines = []
         for e in enrollments:
             course_title = e.get("courseTitle", "")
-            product_title = e.get("productTitle", "未知课程")
+            product_title = e.get("productTitle", "course")
             cohort_name = e.get("cohortName")
-            status = e.get("status", "未知")
+            status = e.get("status", "unknown")
             created_at = e.get("createdAt", "")[:10]
 
             # Show course name + product type; fall back to product title if no course name
             if course_title and course_title != product_title:
-                display_title = f"{course_title}（{product_title}）"
+                display_title = f"{course_title} ({product_title})"
             else:
                 display_title = product_title
 
             cohort_text = f" [{cohort_name}]" if cohort_name else ""
-            lines.append(f"- {display_title}{cohort_text}\n  状态: {status} | 报名时间: {created_at}")
+            lines.append(f"- {display_title}{cohort_text}\n  Status: {status} | Enrolled: {created_at}")
 
-        return "您的课程报名：\n\n" + "\n\n".join(lines)
+        return "Your enrollments:\n\n" + "\n\n".join(lines)
 
     @tool
     def get_my_orders() -> str:
@@ -145,15 +144,15 @@ def create_shop_tools(
         """
         settings = get_settings()
         if not settings.personal_tools_enabled:
-            return "个人工具已临时禁用，请稍后再试。"
+            return "Personal account tools are temporarily disabled. Please try again later."
 
         feature_flags = get_feature_flags()
         if not feature_flags.get("personal_tools_enabled", True):
-            return "个人工具已临时禁用，请稍后再试。"
+            return "Personal account tools are temporarily disabled. Please try again later."
 
         token = get_auth_token()
         if not token:
-            return "请先登录后再查询订单信息。"
+            return "Please sign in before viewing orders."
 
         conversation_id = get_conversation_id()
         shop_client = get_shop_client_sync()
@@ -163,38 +162,38 @@ def create_shop_tools(
             error = result.get("error", "unknown") if result else "unknown"
 
             if error == "rate_limit":
-                return "查询过于频繁，请稍后再试。"
+                return "Too many requests—please wait a moment and try again."
             elif error == "unauthorized":
-                return "登录已过期，请重新登录后再查询。"
+                return "Your session has expired—please sign in again."
             elif error == "unavailable":
-                return "暂时无法查询订单信息，请稍后再试。"
+                return "Unable to fetch orders right now. Please try again later."
             else:
-                return f"暂时无法查询订单信息，请稍后再试。"
+                return "Unable to fetch orders right now. Please try again later."
 
         orders = result.get("orders", [])
 
         if not orders:
-            return "您还没有任何订单。"
+            return "You don't have any orders yet."
 
         lines = []
         for o in orders[:10]:  # Limit to 10 most recent
             order_id = o.get("id", "?")
-            status = o.get("status", "未知")
+            status = o.get("status", "unknown")
             currency = o.get("currency", "CAD")
             total = o.get("totalMinor", 0)
             created_at = o.get("createdAt", "")[:10]
             lines_summary = []
             for line in o.get("lines", []):
-                lines_summary.append(line.get("productTitle", "商品"))
+                lines_summary.append(line.get("productTitle", "product"))
 
             total_formatted = f"{total / 100:.2f}"
             lines.append(
-                f"- 订单 #{order_id}\n"
-                f"  金额: {total_formatted} {currency} | 状态: {status} | 时间: {created_at}\n"
-                f"  商品: {', '.join(lines_summary)}"
+                f"- Order #{order_id}\n"
+                f"  Total: {total_formatted} {currency} | Status: {status} | Date: {created_at}\n"
+                f"  Items: {', '.join(lines_summary)}"
             )
 
-        return "您的订单：\n\n" + "\n\n".join(lines)
+        return "Your orders:\n\n" + "\n\n".join(lines)
 
     @tool
     def get_public_course_summary() -> str:
@@ -206,15 +205,15 @@ def create_shop_tools(
         result = shop_client.get_catalog_courses_sync()
 
         if result is None or "error" in result:
-            return "暂时无法获取课程信息，请稍后再试。"
+            return "Can't load catalog courses right now. Please try again later."
 
         courses = result.get("courses", [])
         if not courses:
-            return "目前没有可用的课程。"
+            return "There are no published courses available at the moment."
 
         lines = []
         for c in courses:
-            title = c.get("title", "未知课程")
+            title = c.get("title", "course")
             subtitle = c.get("subtitle", "")
             difficulty = c.get("difficulty", "")
 
@@ -226,7 +225,7 @@ def create_shop_tools(
 
             lines.append(f"- {info}")
 
-        return "可用课程：\n\n" + "\n".join(lines)
+        return "Available courses:\n\n" + "\n".join(lines)
 
     @tool
     def get_published_kb_page(slug: str = "") -> str:
@@ -236,11 +235,11 @@ def create_shop_tools(
             slug: The URL-friendly identifier of the knowledge page (e.g., 'ossd-requirements', 'refund-policy').
         """
         if not slug:
-            return "请提供页面标识符（slug）。"
+            return "Please provide a page slug."
 
         # Basic slug validation
         if not slug.replace("-", "").replace("_", "").isalnum():
-            return "无效的页面标识符。"
+            return "Invalid page slug."
 
         shop_client = get_shop_client_sync()
         result = shop_client.get_knowledge_page_sync(slug)
@@ -248,8 +247,8 @@ def create_shop_tools(
         if result is None or "error" in result:
             error = result.get("error", "unknown") if result else "unknown"
             if error == "not_found":
-                return "未找到该页面。"
-            return "暂时无法获取页面内容，请稍后再试。"
+                return "Page not found."
+            return "Can't load page content right now. Please try again later."
 
         title = result.get("title", "")
         content = result.get("content", "")
@@ -258,61 +257,62 @@ def create_shop_tools(
 
     @tool
     def get_my_account_snapshot() -> str:
-        """在已登录时一次性拉取账户全貌：注册邮箱与角色、注册时间、Stripe 客户号（若有）、
-        钱包余额与最多 100 条流水、全部订单明细、全部课程报名记录。
-        当用户索要「所有/全部」个人信息、账户汇总、资料一览时使用本工具（优于多次分别查询）。"""
+        """When signed in, fetch a full snapshot: email and role, registration time,
+        Stripe customer id (if any), wallet balance and up to 100 ledger lines,
+        all orders, all enrollments. Prefer this tool when the user asks for ALL
+        their account info / a single summary rather than separate lookups."""
         settings = get_settings()
         if not settings.personal_tools_enabled:
-            return "个人工具已临时禁用，请稍后再试。"
+            return "Personal account tools are temporarily disabled. Please try again later."
         feature_flags = get_feature_flags()
         if not feature_flags.get("personal_tools_enabled", True):
-            return "个人工具已临时禁用，请稍后再试。"
+            return "Personal account tools are temporarily disabled. Please try again later."
         token = get_auth_token()
         if not token:
-            return "请先登录后再查询账户信息。"
+            return "Please sign in before viewing account summary."
         conversation_id = get_conversation_id()
         shop_client = get_shop_client_sync()
         result = shop_client.get_user_snapshot_sync(token, conversation_id)
         if result is None or "error" in result:
             error = result.get("error", "unknown") if result else "unknown"
             if error == "rate_limit":
-                return "查询过于频繁，请稍后再试。"
+                return "Too many requests—please wait a moment and try again."
             if error == "unauthorized":
-                return "登录已过期，请重新登录后再查询。"
-            return "暂时无法获取账户汇总，请稍后再试。"
+                return "Your session has expired—please sign in again."
+            return "Unable to fetch account summary right now. Please try again later."
         profile = result.get("profile") or {}
         wallet = result.get("wallet") or {}
         orders = result.get("orders") or []
         enrollments = result.get("enrollments") or []
         lines: list[str] = []
-        lines.append("## 账户资料")
-        lines.append(f"- 用户 ID：{profile.get('id', '—')}")
-        lines.append(f"- 邮箱：{profile.get('email', '—')}")
-        lines.append(f"- 角色：{profile.get('role', '—')}")
-        lines.append(f"- 注册时间：{str(profile.get('createdAt', ''))[:19]}")
-        lines.append(f"- 最近更新：{str(profile.get('updatedAt', ''))[:19]}")
+        lines.append("## Profile")
+        lines.append(f"- User ID: {profile.get('id', '—')}")
+        lines.append(f"- Email: {profile.get('email', '—')}")
+        lines.append(f"- Role: {profile.get('role', '—')}")
+        lines.append(f"- Registered at: {str(profile.get('createdAt', ''))[:19]}")
+        lines.append(f"- Last updated: {str(profile.get('updatedAt', ''))[:19]}")
         sc = profile.get("stripeCustomerId") or profile.get("stripe_customer_id")
         if sc:
-            lines.append(f"- Stripe 客户 ID：{sc}")
+            lines.append(f"- Stripe customer ID: {sc}")
         currency = wallet.get("currency", "CAD")
         balance = wallet.get("balanceMinor", 0)
         lines.append("")
-        lines.append("## 学费钱包")
-        lines.append(f"- 余额：{balance / 100:.2f} {currency}")
+        lines.append("## Tuition wallet")
+        lines.append(f"- Balance: {balance / 100:.2f} {currency}")
         ledger = wallet.get("recentLedger") or wallet.get("recent_ledger") or []
         if ledger:
-            lines.append(f"- 流水（最多 {len(ledger)} 条，新→旧）：")
+            lines.append(f"- Ledger (up to {len(ledger)} rows, newest first):")
             for entry in ledger:
                 et = entry.get("entryType") or entry.get("entry_type", "?")
                 amt = entry.get("amountMinor", entry.get("amount_minor", 0))
                 created = str(entry.get("createdAt", entry.get("created_at", "")))[:19]
                 lines.append(f"  - {created} | {et} | {amt / 100:.2f} {currency}")
         else:
-            lines.append("- 暂无流水或未开通钱包。")
+            lines.append("- No ledger rows or wallet not active.")
         lines.append("")
-        lines.append("## 订单")
+        lines.append("## Orders")
         if not orders:
-            lines.append("- 无订单记录。")
+            lines.append("- No orders.")
         else:
             for o in orders:
                 oid = o.get("id", "?")
@@ -325,20 +325,20 @@ def create_shop_tools(
                     (ln.get("productTitle") or ln.get("product_title") or "?") for ln in olines
                 )
                 lines.append(
-                    f"- 订单 #{oid} | {st} | {tot / 100:.2f} {cur} | {c_at}\n  商品：{titles}"
+                    f"- Order #{oid} | {st} | {tot / 100:.2f} {cur} | {c_at}\n  Items: {titles}"
                 )
         lines.append("")
-        lines.append("## 课程报名")
+        lines.append("## Enrollments")
         if not enrollments:
-            lines.append("- 无报名记录。")
+            lines.append("- No enrollments.")
         else:
             for e in enrollments:
-                title = e.get("productTitle", e.get("product_title", "课程"))
+                title = e.get("productTitle", e.get("product_title", "course"))
                 cohort = e.get("cohortName") or e.get("cohort_name")
                 st = e.get("status", "?")
                 c_at = str(e.get("createdAt", e.get("created_at", "")))[:19]
-                cn = f" / 班期：{cohort}" if cohort else ""
-                lines.append(f"- {title}{cn} | 状态 {st} | {c_at}")
+                cn = f" / Cohort: {cohort}" if cohort else ""
+                lines.append(f"- {title}{cn} | Status: {st} | {c_at}")
         return "\n".join(lines)
 
     return {

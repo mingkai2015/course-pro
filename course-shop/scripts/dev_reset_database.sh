@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
-# 清空 courseshop 库中 public 结构（所有业务数据 + Flyway 历史表一并删掉）。
-# 下次启动 Spring Boot 时会从零执行 V1…Vn 迁移。
-# 仅用于本地/开发，确认「数据可以随意清理」时使用。
+# Drop public schema in courseshop DB (all data + Flyway history). Dev only.
+set -euo pipefail
+#!/usr/bin/env bash
+# Drop courseshop  public （ + Flyway ）。
+#  Spring Boot  V1…Vn migrations。
+# /，「」。
 
 set -euo pipefail
 
@@ -31,4 +34,4 @@ else
   run_psql <<<"$SQL_RESET"
 fi
 
-echo "Done. 请重新启动后端（或 docker compose up app），Flyway 将重新建库。"
+echo "Done. Restart the backend（ docker compose up app），Flyway will re-run Flyway。"

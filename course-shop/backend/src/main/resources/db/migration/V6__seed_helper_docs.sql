@@ -3,5132 +3,4097 @@
 DELETE FROM knowledge_page WHERE slug IN ('about-us', 'ossd-requirements', 'refund-policy', 'contact-info');
 
 INSERT INTO campus (slug, display_name, content, sort_order, created_at, updated_at) VALUES
-($md$markham$md$, $md$Markham 总校区$md$, $md$# Markham 总校区
+($md$markham$md$, $md$Markham Main Campus$md$, $md$#Markham Main Campus
 
-## 📍 详细地址
+## 📍 Detailed address
 8339 Kennedy Road, Unit 28, Markham, ON L3R 0J7
-（位于 Market Village 附近的 Plaza 内）
+(Located in the Plaza near Market Village)
 
 ---
 
-## 🚗 交通指南
+## 🚗 Transportation Guide
 
-### 驾车路线
-- 从 Hwy 7 东行至 Kennedy Rd东南角即可到达
-- 校区位于 Plaza 内，周边标识清晰
+### Driving directions
+- Go east on Hwy 7 to the southeast corner of Kennedy Rd.
+- The campus is located in the Plaza, with clear signs around it.
 
-### 公共交通
-- TTC 公交可达，具体线路请查询 TTC 官网
-
----
-
-## 🅿️ 停车场信息
-- **停车位数量**：150 个免费停车位
-- **位置**：Plaza 内停车场
-- **备注**：充足的免费停车位，方便家长接送
+### Public transportation
+- TTC buses are accessible. Please check the TTC official website for specific routes.
 
 ---
 
-## 🏫 校区设施
-- **教室数量**：12 间
-- **教学设备**：
-  - 投影仪
-  - 互动白板
-  - 舒适的学习环境
+## 🅿️ Parking Lot Information
+- **Number of parking spaces**: 150 free parking spaces
+- **Location**: Parking lot inside Plaza
+- **Remarks**: Sufficient free parking spaces for parents to pick up and drop off
 
 ---
 
-## ⏰ 营业时间
+## 🏫 Campus facilities
+- **Number of classrooms**: 12
+- **Teaching Equipment**:
+  - Projector
+  - Interactive whiteboard
+  - Comfortable learning environment
 
-| 日期 | 营业时间 |
+---
+
+## ⏰ Business hours
+
+| Date | Opening Hours |
 |------|----------|
-| 周一至周五 | 15:00 - 21:00 |
-| 周六、周日 | 9:00 - 18:00 |
+| Monday to Friday | 15:00 - 21:00 |
+| Saturday, Sunday | 9:00 - 18:00 |
 
 ---
 
-## 📚 开设课程
+## 📚 Open courses
 
-- **数学**：各年级数学辅导
-- **英语**：英语阅读、写作、语法
-- **科学**：自然科学、物理、化学基础
-- **历史**：世界历史、加拿大历史
-- **法语**：法语入门及进阶
-
----
-
-## 📞 联系方式
-
-（请添加联系电话和邮箱）
-
-- 电话：
-- 邮箱：
-- 网站：
+- **Mathematics**: Mathematics tutoring for all grades
+- **English**: English reading, writing, grammar
+- **Science**: Basics of natural science, physics, and chemistry
+- **History**: World History, Canadian History
+- **French**: entry and advanced French
 
 ---
 
-*欢迎来到 Markham 总校区，我们将为您提供优质的教育服务！$md$, 0, NOW(), NOW()),
-($md$mississauga$md$, $md$Mississauga 校区$md$, $md$# Mississauga 校区
+## 📞 Contact information
 
-## 📍 详细地址
+(Please add contact number and email address)
+
+- Telephone:
+- Email:
+- Website:
+
+---
+
+*Welcome to Markham Main Campus, we will provide you with high-quality educational services!$md$, 0, NOW(), NOW()),
+($md$mississauga$md$, $md$Mississauga Campus$md$, $md$#Mississauga Campus
+
+## 📍 Detailed address
 2150 Lloyd George Blvd, Mississauga, ON L5N 0A2
-（位于 Square One 附近）
+(Located near Square One)
 
 ---
 
-## 🚗 交通指南
+## 🚗 Transportation Guide
 
-### 驾车路线
-- 位于 Hurontario Street 与 Matheson Boulevard 交叉口东南角
-- 靠近 Square One 购物中心，交通便利
+### Driving directions
+- Located on the southeast corner of the intersection of Hurontario Street and Matheson Boulevard
+- Close to Square One shopping mall and convenient transportation
 
-### 公共交通
-- **MiWay 公交**：多条线路经过此地
-- 详情请查询 MiWay 官网
-
----
-
-## 🅿️ 停车场信息
-- **停车位数量**：请咨询校区
-- **位置**：周边商业区停车场
-- **备注**：附近有付费停车场
+### Public transportation
+- **MiWay Bus**: Many lines pass through this place
+- For details, please check MiWay official website
 
 ---
 
-## 🏫 校区设施
-- **教室**：多间标准教室
-- **教学设备**：
-  - 投影仪
-  - 互动白板
-  - 舒适的学习环境
+## 🅿️ Parking Lot Information
+- **Number of parking spaces**: Please consult the campus
+- **Location**: Parking lot in surrounding business district
+- **Note**: There is a paid parking lot nearby
 
 ---
 
-## ⏰ 营业时间
+## 🏫 Campus facilities
+- **Classroom**: multiple standard classrooms
+- **Teaching Equipment**:
+  - Projector
+  - Interactive whiteboard
+  - Comfortable learning environment
 
-| 日期 | 营业时间 |
+---
+
+## ⏰ Business hours
+
+| Date | Opening Hours |
 |------|----------|
-| 周一至周五 | 请咨询 |
-| 周六、周日 | 10:00 - 17:00 |
+| Monday to Friday | Please inquire |
+| Saturday, Sunday | 10:00 - 17:00 |
 
-> 注：Mississauga 校区以周六日营业为主
-
----
-
-## 📚 开设课程
-
-- **数学**：各年级数学辅导
-- **英语**：英语阅读、写作、语法
+> Note: Mississauga campus is mainly open on Saturdays and Sundays
 
 ---
 
-## 📞 联系方式
+## 📚 Open courses
 
-（请添加联系电话和邮箱）
-
-- 电话：
-- 邮箱：
-- 网站：
+- **Mathematics**: Mathematics tutoring for all grades
+- **English**: English reading, writing, grammar
 
 ---
 
-*欢迎来到 Mississauga 校区，我们将为您提供优质的教育服务！$md$, 1, NOW(), NOW()),
-($md$north-york$md$, $md$North York 校区$md$, $md$# North York 校区
+## 📞 Contact information
 
-## 📍 详细地址
+(Please add contact number and email address)
+
+- Telephone:
+- Email:
+- Website:
+
+---
+
+*Welcome to the Mississauga campus, we will provide you with high-quality educational services!$md$, 1, NOW(), NOW()),
+($md$north-york$md$, $md$North York Campus$md$, $md$#North York Campus
+
+## 📍 Detailed address
 205 Placer Court, North York, ON M2H 2H1
-（位于 Yonge/Finch 西北角）
+(Located on the northwest corner of Yonge/Finch)
 
 ---
 
-## 🚗 交通指南
+## 🚗 Transportation Guide
 
-### 驾车路线
-- 位于 Yonge Street 与 Finch Avenue West 交叉口西北角
-- 周边道路标识清晰
+### Driving directions
+- Located on the northwest corner of the intersection of Yonge Street and Finch Avenue West
+- Surrounding roads are clearly marked
 
-### 公共交通
-- **地铁**：Finch West 地铁站步行约 8 分钟可达
-- **TTC 公交**：多条线路经过此地
-
----
-
-## 🅿️ 停车场信息
-- **停车位数量**：50 个车位
-- **位置**：地下停车场
-- **备注**：地下停车场设施完善，安全便捷
+### Public transportation
+- **Metro**: Finch West Metro Station is about an 8-minute walk away
+- **TTC Bus**: Multiple lines pass through this area
 
 ---
 
-## 🏫 校区设施
-- **教室**：多间标准教室
-- **教学设备**：
-  - 投影仪
-  - 互动白板
-  - 舒适座椅及学习空间
+## 🅿️ Parking Lot Information
+- **Number of parking spaces**: 50 spaces
+- **Location**: Underground parking lot
+- **Remarks**: The underground parking lot has complete facilities, is safe and convenient
 
 ---
 
-## ⏰ 营业时间
+## 🏫 Campus facilities
+- **Classroom**: multiple standard classrooms
+- **Teaching Equipment**:
+  - Projector
+  - Interactive whiteboard
+  - Comfortable seats and study space
 
-| 日期 | 营业时间 |
+---
+
+## ⏰ Business hours
+
+| Date | Opening Hours |
 |------|----------|
-| 周一至周五 | 14:00 - 20:30 |
-| 周六、周日 | 10:00 - 17:00 |
+| Monday to Friday | 14:00 - 20:30 |
+| Saturday, Sunday | 10:00 - 17:00 |
 
 ---
 
-## 📚 开设课程
+## 📚 Open courses
 
-- **数学**：各年级数学辅导
-- **英语**：英语阅读、写作、语法
-- **科学**：自然科学、物理、化学基础
-
----
-
-## 📞 联系方式
-
-（请添加联系电话和邮箱）
-
-- 电话：
-- 邮箱：
-- 网站：
+- **Mathematics**: Mathematics tutoring for all grades
+- **English**: English reading, writing, grammar
+- **Science**: Basics of natural science, physics, and chemistry
 
 ---
 
-*欢迎来到 North York 校区，我们将为您提供优质的教育服务！$md$, 2, NOW(), NOW()),
-($md$scarborough$md$, $md$Scarborough 校区$md$, $md$# Scarborough 校区
+## 📞 Contact information
 
-## 📍 详细地址
+(Please add contact number and email address)
+
+- Telephone:
+- Email:
+- Website:
+
+---
+
+*Welcome to the North York campus, we will provide you with high-quality educational services!$md$, 2, NOW(), NOW()),
+($md$scarborough$md$, $md$Scarborough Campus$md$, $md$#Scarborough Campus
+
+## 📍 Detailed address
 3420 Pharmacy Ave, Scarborough, ON M1W 2P7
-（位于 Kennedy/Finch 东北角）
+(Located on the northeast corner of Kennedy/Finch)
 
 ---
 
-## 🚗 交通指南
+## 🚗 Transportation Guide
 
-### 驾车路线
-- 位于 Kennedy Road 与 Finch Avenue East 交叉口东北角
-- 周边交通便利
+### Driving directions
+- Located at the northeast corner of the intersection of Kennedy Road and Finch Avenue East
+- Convenient transportation around
 
-### 公共交通
-- **TTC 公交**：多条线路直达，Kennedy/Finch 站步行即达
-- 详情请查询 TTC 官网
-
----
-
-## 🅿️ 停车场信息
-- **停车位数量**：50 个免费停车位
-- **位置**：校区专属停车场
-- **备注**：免费停车，方便家长接送
+### Public transportation
+- **TTC Bus**: Directly accessible by multiple lines, within walking distance of Kennedy/Finch Station
+- For details, please check the TTC official website
 
 ---
 
-## 🏫 校区设施
-- **教室**：多间标准教室
-- **教学设备**：
-  - 投影仪
-  - 互动白板
-  - 舒适的学习环境
+## 🅿️ Parking Lot Information
+- **Number of parking spaces**: 50 free parking spaces
+- **Location**: Campus exclusive parking lot
+- **Remarks**: Free parking, convenient for parents to pick up and drop off
 
 ---
 
-## ⏰ 营业时间
+## 🏫 Campus facilities
+- **Classroom**: multiple standard classrooms
+- **Teaching Equipment**:
+  - Projector
+  - Interactive whiteboard
+  - Comfortable learning environment
 
-| 日期 | 营业时间 |
+---
+
+## ⏰ Business hours
+
+| Date | Opening Hours |
 |------|----------|
-| 周一至周五 | 15:00 - 20:00 |
-| 周六、周日 | 休息 |
+| Monday to Friday | 15:00 - 20:00 |
+| Saturday, Sunday | Closed |
 
 ---
 
-## 📚 开设课程
+## 📚 Open courses
 
-- **数学**：各年级数学辅导
-- **英语**：英语阅读、写作、语法
-
----
-
-## 📞 联系方式
-
-（请添加联系电话和邮箱）
-
-- 电话：
-- 邮箱：
-- 网站：
+- **Mathematics**: Mathematics tutoring for all grades
+- **English**: English reading, writing, grammar
 
 ---
 
-*欢迎来到 Scarborough 校区，我们将为您提供优质的教育服务！$md$, 3, NOW(), NOW());
+## 📞 Contact information
 
-INSERT INTO instructor (name, bio, avatar_url) VALUES
-($md$张明远$md$, $md$# 张明远（Michael Zhang）— 数学学科带头人
+(Please add contact number and email address)
 
-## 基本信息
+- Telephone:
+- Email:
+- Website:
 
-- **职位**：全职高级教师 / 数学教研组组长
-- **学历**：滑铁卢大学（University of Waterloo）应用数学硕士
-- **认证**：OCT（Ontario College of Teachers）认证教师
-- **教龄**：14 年
+---
 
-## 教育背景
-
-- 2008 年获滑铁卢大学应用数学硕士学位，本科毕业于北京大学数学系
-- 在读期间曾担任滑铁卢大学本科数学课程助教
-- 持有安省数学与计算机双科教师资质
-
-## 教授课程
-
-- 小学数学（Grade 5-8）
-- 9 年级数学（MPM1D 学术型）
-- 10 年级数学（MPM2D）
-- 11 年级数学（MCR3U 函数）
-- 12 年级数学（高级函数 MHF4U + 微积分 MCV4U）
-- 数学竞赛课程（AMC / Waterloo / COMC）
-
-## 授课校区
-
-- Markham 校区（周六全天）
-- North York 校区（周日上午）
-
-## 教学成果
-
-- 累计辅导学生超过 1200 名
-- 所带学生 EQAO 数学统考平均成绩提升 18%
-- 2023 年辅导 3 名学生获 Waterloo 数学竞赛（Cayley / Fermat）全国 Top 25%
-- 5 名学生在 AMC 10/12 竞赛中获 AIME 资格
-- 所带 12 年级学生数学平均成绩 92 分以上，多名学生获滑铁卢大学、多伦多大学工程/数学专业录取
-
-## 教学特色
-
-- 擅长将抽象数学概念用生活化的例子讲解，降低学生理解门槛
-- 注重数学思维训练，强调"理解原理"而非"死记公式"
-- 针对不同水平学生制定个性化学习方案
-- 定期举办数学思维挑战活动，激发学生兴趣
-$md$, NULL),
-($md$李思琪$md$, $md$# 李思琪（Sarah Li）— 英语学科带头人
-
-## 基本信息
-
-- **职位**：全职高级教师 / 英语教研组组长
-- **学历**：多伦多大学（University of Toronto）英语语言文学硕士
-- **认证**：OCT（Ontario College of Teachers）认证教师 / TESL Ontario 认证
-- **教龄**：12 年
-
-## 教育背景
-
-- 2010 年获多伦多大学英语语言文学硕士学位
-- 本科毕业于约克大学（York University）语言学专业
-- 持有 TESL（Teaching English as a Second Language）高级资质
-- 曾在多伦多公立教育局（TDSB）任职 3 年
-
-## 教授课程
-
-- ESL 英语强化课程
-- OSSLT 备考课程（安省英语统考）
-- 高中英语阅读写作（Grade 9-12）
-- 英语演讲辩论课程
-- AP 英语课程（AP English Language & Composition）
-
-## 授课校区
-
-- Markham 校区（周六全天）
-- Scarborough 校区（周日全天）
-
-## 教学成果
-
-- 累计辅导学生超过 900 名
-- ESL 学生平均在 6-8 个月内提升 1-2 个语言等级
-- OSSLT 备考班通过率达 **98%**，远高于全省平均 80%
-- 2023 年辅导 2 名学生获 AP English 满分 5 分
-- 多名学生在 DECA、Model UN 等英语演讲辩论赛事中获奖
-- 指导学生作文多次在《Toronto Star》青年专栏刊登
-
-## 教学特色
-
-- 中英双语教学，帮助华裔学生克服语言障碍
-- 独创"阅读-分析-写作"三步法，系统提升英语综合能力
-- 注重学术英语写作训练，为大学论文写作打基础
-- 小班互动式教学，鼓励学生用英语表达观点和参与讨论
-$md$, NULL),
-($md$王浩然$md$, $md$# 王浩然（Henry Wang）— 科学学科带头人
-
-## 基本信息
-
-- **职位**：全职高级教师 / 科学教研组组长
-- **学历**：麦克马斯特大学（McMaster University）化学工程硕士
-- **认证**：OCT（Ontario College of Teachers）认证教师
-- **教龄**：10 年
-
-## 教育背景
-
-- 2012 年获麦克马斯特大学化学工程硕士学位
-- 本科毕业于浙江大学化学系（保送研究生）
-- 在读期间发表 3 篇 SCI 学术论文
-- 持有安省物理、化学、生物三科教师资质
-
-## 教授课程
-
-- 高中科学课程 — 物理（SPH3U / SPH4U）
-- 高中科学课程 — 化学（SCH3U / SCH4U）
-- 高中科学课程 — 生物（SBI3U / SBI4U）
-- AP 科学备考课程（AP Physics 1 & 2 / AP Chemistry / AP Biology）
-
-## 授课校区
-
-- North York 校区（周六全天）
-- Markham 校区（周日下午）
-
-## 教学成果
-
-- 累计辅导学生超过 700 名
-- 所带高中科学学生平均成绩提升 15-20 分
-- 2023 年 AP Chemistry 班级 5 分率达 **45%**（全球平均 14%）
-- AP Physics 1 班级 4 分及以上比例达 **72%**
-- 辅导 6 名学生获加拿大化学奥林匹克（CChO）银奖及以上
-- 多名学生获多伦多大学、麦克马斯特大学工程与健康科学专业录取
-
-## 教学特色
-
-- 将复杂科学概念与日常生活实例结合，注重直觉理解
-- 强调实验思维，定期设计虚拟实验帮助学生巩固理论
-- 擅长跨学科整合教学，帮助学生建立物理-化学-生物的知识关联
-- 针对 AP 考试独创"考点地图+真题精练"备考体系
-$md$, NULL),
-($md$陈雅文$md$, $md$# 陈雅文（Vivian Chen）— 法语学科负责人
-
-## 基本信息
-
-- **职位**：全职教师 / 法语课程负责人
-- **学历**：渥太华大学（University of Ottawa）法语教育硕士
-- **认证**：OCT（Ontario College of Teachers）认证教师 / DELF/DALF 考官资格
-- **教龄**：9 年
-
-## 教育背景
-
-- 2013 年获渥太华大学法语教育硕士学位
-- 本科毕业于蒙特利尔大学（Université de Montréal）法语语言学专业
-- 在法语环境中学习和生活超过 8 年
-- 持有 DALF C2（法语最高等级）证书
-- 曾在渥太华法语公立学校任教 2 年
-
-## 教授课程
-
-- 法语课程（Core French / French Immersion 辅导）
-- 法语入门与进阶（Grade 4-8）
-- 高中法语（FSF1D-FSF4U）
-- DELF Junior 法语考试备考
-
-## 授课校区
-
-- Markham 校区（周六上午）
-- Mississauga 校区（周日全天）
-
-## 教学成果
-
-- 累计辅导学生超过 400 名
-- French Immersion 学生法语课程成绩平均提升 20%
-- DELF B1/B2 考试通过率达 **95%**
-- 2023 年辅导 8 名学生通过 DELF B2 考试
-- 多名学生成功从 Core French 转入 French Immersion 项目
-- 帮助 15+ 名学生获得法语相关大学奖学金
-
-## 教学特色
-
-- 纯法语沉浸式教学环境，辅以中文解释关键语法点
-- 融入法语文化元素（法国电影、歌曲、时事），提升学习兴趣
-- 独创"情境对话+角色扮演"口语训练法
-- 针对安省法语课纲精准对标，期末考试提分效果显著
-$md$, NULL),
-($md$刘凯文$md$, $md$# 刘凯文（Kevin Liu）— 计算机科学学科负责人
-
-## 基本信息
-
-- **职位**：全职教师 / 计算机科学课程负责人
-- **学历**：滑铁卢大学（University of Waterloo）计算机科学硕士
-- **认证**：OCT（Ontario College of Teachers）认证教师
-- **教龄**：8 年
-
-## 教育背景
-
-- 2014 年获滑铁卢大学计算机科学硕士学位，研究方向为人工智能与机器学习
-- 本科毕业于滑铁卢大学计算机科学专业（Co-op 项目）
-- 在读期间曾在 Google Waterloo 和 Shopify 实习
-- 硕士毕业后在 Amazon AWS 担任软件工程师 2 年，后转入教育行业
-
-## 教授课程
-
-- 计算机科学课程 — Python 编程入门（Grade 7-9）
-- 计算机科学课程 — 高中计算机科学（ICS3U / ICS4U）
-- 计算机科学课程 — AP Computer Science A（Java）
-- 计算机科学课程 — 数据结构与算法进阶
-- CCC（Canadian Computing Competition）竞赛辅导
-
-## 授课校区
-
-- Markham 校区（周六下午）
-- North York 校区（周日上午）
-
-## 教学成果
-
-- 累计辅导学生超过 500 名
-- AP Computer Science A 考试 5 分率达 **55%**（全球平均 27%）
-- 2023 年辅导 4 名学生获 CCC Senior Division 荣誉奖（Honour Roll）
-- 2 名学生入选 CCO（Canadian Computing Olympiad）
-- 指导学生开发的 App 在 DECA 创新挑战赛中获安省第三名
-- 多名学生获滑铁卢大学 CS、多大 Engineering Science 录取
-
-## 教学特色
-
-- 拥有科技行业实战经验，教学内容紧贴行业前沿
-- 项目驱动式教学：每个阶段学生都会完成一个完整项目（游戏、网站、App）
-- 注重算法思维和问题分解能力的培养
-- 定期分享科技行业职业规划和大学 CS 专业申请经验
-$md$, NULL),
-($md$赵天宇$md$, $md$# 赵天宇（Daniel Zhao）— 历史学科带头人
-
-## 基本信息
-
-- **职位**：全职高级教师 / 历史与人文学科教研组组长
-- **学历**：皇后大学（Queen's University）历史学硕士
-- **认证**：OCT（Ontario College of Teachers）认证教师
-- **教龄**：11 年
-
-## 教育背景
-
-- 2011 年获皇后大学历史学硕士学位，研究方向为北美移民史
-- 本科毕业于西安大略大学（Western University）历史与政治学双学位
-- 在读期间获 SSHRC（加拿大社会科学与人文研究理事会）研究奖学金
-- 曾在约克区公立教育局（YRDSB）担任历史教师 4 年
-
-## 教授课程
-
-- 加拿大历史（CHC2D）
-- 世界历史（CHC2P / CHW3M）
-- AP 美国历史（AP US History）
-- AP 世界历史（AP World History）
-- 历史竞赛辅导
-
-## 授课校区
-
-- Markham 校区（周六全天）
-- Scarborough 校区（周日上午）
-
-## 教学成果
-
-- 累计辅导学生超过 800 名
-- 所带学生历史课程成绩平均提升 15-22 分
-- AP US History 考试 4 分及以上比例达 **65%**（全球平均 49%）
-- AP World History 考试 5 分率达 **28%**（全球平均 13%）
-- 2023 年辅导 3 名学生在 National History Bee and Bowl 加拿大赛区进入前 20
-- 多名学生凭借历史学科优势获多伦多大学、皇后大学人文社科专业录取
-
-## 教学特色
-
-- 以叙事手法讲授历史，将枯燥的年代事件转化为引人入胜的故事线
-- 注重一手史料分析训练，培养批判性思维
-- 独创"时间轴+主题网络"复习法，帮助学生构建系统历史知识框架
-- 特别擅长辅导华裔学生克服历史学科中的语言和文化背景障碍
-$md$, NULL),
-($md$林诗涵$md$, $md$# 林诗涵（Hannah Lin）— 数学教师
-
-## 基本信息
-
-- **职位**：全职教师 / 小学数学课程负责人
-- **学历**：多伦多大学（University of Toronto）数学与统计学学士 / 教育学学士（BEd）
-- **认证**：OCT（Ontario College of Teachers）认证教师
-- **教龄**：7 年
-
-## 教育背景
-
-- 2015 年获多伦多大学数学与统计学学士学位
-- 2016 年获多伦多大学安大略教育研究院（OISE）教育学学士学位
-- 曾在约克区天主教教育局（YCDSB）担任小学数学教师 3 年
-- 持有安省 Primary-Junior（K-6）和 Intermediate（7-10）数学教师资质
-
-## 教授课程
-
-- 小学数学（Grade 5-8）
-- 9 年级数学（MPM1D 学术型）
-- 10 年级数学（MPM2D）
-- 数学竞赛课程（Gauss / Pascal 级别）
-
-## 授课校区
-
-- Scarborough 校区（周六全天）
-- Mississauga 校区（周日上午）
-
-## 教学成果
-
-- 累计辅导学生超过 600 名
-- 所带小学生 EQAO 数学统考达标率 **95%**（全省平均约 50%）
-- Grade 5-8 学生数学课堂成绩平均提升 25%
-- 2023 年辅导 12 名学生获 Gauss 数学竞赛全国 Top 25% 证书
-- 2 名学生获 Pascal 数学竞赛学校最高分
-- 帮助多名数学基础薄弱的学生在一个学期内从 C 提升到 A
-
-## 教学特色
-
-- 专注小学与初中数学教学，深谙低龄学生的学习心理
-- 善用教具和可视化工具（几何模型、数学游戏）让抽象概念具象化
-- 耐心细致，擅长帮助数学焦虑的学生建立自信
-- 与家长保持密切沟通，每月提供学生学习进度报告
-$md$, NULL),
-($md$孙博文$md$, $md$# 孙博文（Brian Sun）— 英语教师
-
-## 基本信息
-
-- **职位**：全职教师 / AP 英语与演讲辩论课程负责人
-- **学历**：麦吉尔大学（McGill University）英语文学硕士
-- **认证**：OCT（Ontario College of Teachers）认证教师
-- **教龄**：8 年
-
-## 教育背景
-
-- 2014 年获麦吉尔大学英语文学硕士学位
-- 本科毕业于英属哥伦比亚大学（UBC）创意写作与英语双专业
-- 曾在加拿大广播公司（CBC）担任编辑实习生
-- 出版个人英文短篇小说集《Between Two Shores》
-- 拥有 National Speech & Debate Association（NSDA）教练认证
-
-## 教授课程
-
-- 高中英语阅读写作（Grade 9-12）
-- 英语演讲辩论课程
-- AP 英语课程（AP English Literature & Composition）
-- OSSLT 备考课程
-
-## 授课校区
-
-- North York 校区（周六全天）
-- Markham 校区（周日下午）
-
-## 教学成果
-
-- 累计辅导学生超过 550 名
-- AP English Literature 考试 4 分及以上比例达 **70%**（全球平均 49%）
-- 2023 年带队学生在 OSDU 安省辩论联赛中获团体季军
-- 辅导学生在 Scholastic Writing Awards 中获 2 个金奖、5 个银奖
-- 3 名学生的文章被《The Varsity》（多大校报）录用
-- 多名学生凭借出色的 Personal Statement 获北美顶尖大学录取
-
-## 教学特色
-
-- 以文学创作者的视角教授阅读和写作，注重文字的感染力和逻辑性
-- 课堂融入时事辩论和 Socratic Seminar，培养思辨能力
-- 一对一写作批改，提供详细反馈和修改建议
-- 针对大学申请文书提供专业指导
-$md$, NULL),
-($md$周雨桐$md$, $md$# 周雨桐（Grace Zhou）— 科学教师
-
-## 基本信息
-
-- **职位**：全职教师 / AP 科学课程负责人
-- **学历**：多伦多大学（University of Toronto）生物医学工程硕士
-- **认证**：OCT（Ontario College of Teachers）认证教师
-- **教龄**：6 年
-
-## 教育背景
-
-- 2016 年获多伦多大学生物医学工程硕士学位
-- 本科毕业于麦克马斯特大学生命科学（Life Sciences）专业
-- 在读期间在 SickKids 儿童医院研究实验室担任研究助理
-- 发表 2 篇 SCI 期刊论文
-- 2018 年获多伦多大学 OISE 教育学研究生文凭（Graduate Diploma in Education）
-
-## 教授课程
-
-- 高中科学课程 — 生物（SBI3U / SBI4U）
-- 高中科学课程 — 化学（SCH3U / SCH4U）
-- AP 科学备考课程（AP Biology / AP Chemistry）
-- 健康科学相关大学申请辅导
-
-## 授课校区
-
-- Scarborough 校区（周六全天）
-- North York 校区（周日下午）
-
-## 教学成果
-
-- 累计辅导学生超过 380 名
-- AP Biology 考试 5 分率达 **40%**（全球平均 14%）
-- 所带高中生物学生平均成绩 88 分以上
-- 2023 年辅导 5 名学生获加拿大生物奥林匹克（CBO）铜奖及以上
-- 8 名学生成功录取麦克马斯特健康科学（Health Sciences）专业
-- 帮助多名学生获多伦多大学生命科学、滑铁卢大学药学专业录取
-
-## 教学特色
-
-- 拥有生物医学研究背景，教学内容融入前沿科研案例
-- 特别擅长辅导有志于医学、药学、生命科学方向的学生
-- 注重实验设计思维和科学论文阅读能力的培养
-- 独创"概念图谱+实验模拟"教学法，帮助学生构建系统生物知识网络
-$md$, NULL),
-($md$马俊杰$md$, $md$# 马俊杰（Jason Ma）— 历史与 ESL 教师
-
-## 基本信息
-
-- **职位**：全职教师 / ESL 与历史双科教师
-- **学历**：约克大学（York University）历史学学士 / 教育学硕士（MEd）
-- **认证**：OCT（Ontario College of Teachers）认证教师 / TESL Ontario 认证
-- **教龄**：9 年
-
-## 教育背景
-
-- 2015 年获约克大学教育学硕士学位，研究方向为多元文化教育
-- 本科毕业于约克大学历史学专业（辅修东亚研究）
-- 在加拿大出生长大，中英双语母语水平
-- 曾在万锦市公立学校担任 ESL 支持教师 3 年
-- 持有安省历史与 ESL 双科教师资质
-
-## 教授课程
-
-- ESL 英语强化课程
-- 加拿大历史（CHC2D）
-- 世界历史（CHC2P / CHW3M）
-- 历史竞赛辅导
-
-## 授课校区
-
-- Mississauga 校区（周六全天）
-- Markham 校区（周日上午）
-
-## 教学成果
-
-- 累计辅导学生超过 650 名
-- ESL 学生在 3 个月内听说读写能力平均提升 30%
-- 所带加拿大历史课程学生平均成绩 85 分以上
-- 2023 年辅导 5 名新移民学生在一年内从 ESL D 级别跃升至主流英语课程
-- 帮助多名国际学生顺利适应安省高中课程体系
-- 编写的《新移民学生加拿大历史学习指南》在机构内部广泛使用
-
-## 教学特色
-
-- 作为 CBC（Canadian-Born Chinese），深刻理解华裔学生在语言和文化上的双重挑战
-- 将历史教学与英语语言能力训练相结合，一举两得
-- 特别擅长帮助新移民学生快速融入加拿大学校环境
-- 课堂互动性强，通过历史角色扮演和模拟联合国活动激发学生兴趣
-- 定期组织历史实地考察（安省博物馆、国家档案馆等）
-$md$, NULL);
+*Welcome to Scarborough Campus, we will provide you with high-quality educational services!$md$, 3, NOW(), NOW());
 
 INSERT INTO knowledge_page (slug, title, content, visibility, content_version, published_at, created_at, updated_at, content_module) VALUES
-($md$机构品牌-发展历程与规模$md$, $md$发展历程与规模$md$, $md$# 发展历程与规模
+($md$brand-about-us$md$, $md$Organization introduction$md$, $md$# Organization introduction
 
-## 卓越未来教育的成长之路
+## Excel Future Education
 
-自2018年创立以来，卓越未来教育始终保持着稳健而快速的发展态势。回顾过去的发展历程，每一步都凝聚着我们对教育事业的执着与热爱。
+Excel Future Education was established in 2018. It is an educational institution focusing on extracurricular tutoring for Chinese families in the Greater Toronto Area. Our founding team consists of a master's degree in education from the University of Toronto. The core members have taught in public schools in Ontario for eight years, and have accumulated rich local teaching experience and profound educational theoretical foundation.
 
-### 创业初期（2018-2019年）
+We are fully aware of the unique challenges that Chinese families face in the Canadian education system - they not only want their children to retain their Chinese cultural roots, but also expect them to achieve excellent results in a North American education environment. The mission of Excellent Future Education is to build this bridge between culture and academics for Chinese families.
 
-2018年，卓越未来教育在万锦市（Markham）开设了第一家校区。创始团队凭借在安省公立学校积累的丰富教学经验，迅速赢得了华人社区家长的认可与信任。首年招生即突破200名学生，这让我们看到了华人家庭对高品质课外辅导的迫切需求。
+**The curriculum system closely follows the Ontario teaching syllabus**, which is our core advantage. Our team of teachers conducts in-depth research into Ontario’s curriculum standards for each grade to ensure that the content students consolidate in extracurricular tutoring is seamlessly connected to classroom learning. Whether it is mathematics, science or English, we can help students establish a systematic knowledge framework and lay a solid foundation for future academic development.
 
-### 稳步扩展（2020-2022年）
+As an educational institution focusing on the Chinese community, we fully understand the important role of language in the learning process. Our courses adopt a **Chinese-English bilingual teaching** model, which can not only help students accurately understand subject knowledge points, but also effectively improve their English academic abilities. This unique teaching method makes us stand out among many educational institutions.
 
-即使面对疫情带来的挑战，我们依然坚持深耕教学质量，不断完善课程体系。这期间，我们相继在北约克（North York）和士嘉堡（Scarborough）开设了新校区，服务网络逐步覆盖大多伦多地区。2022年，我们的在校学生人数已突破1500人。
+Excellent Future Education adheres to the student-centered teaching philosophy. We believe that every student has unique potential and it is the responsibility of education to discover and inspire this potential. Our teachers are not only imparters of knowledge, but also guides and supporters on students' growth path.
 
-### 全面布局（2023年至今）
+Since our establishment, we have been committed to providing high-quality after-school tutoring services to Chinese families in the Greater Toronto Area. Our goal is not only to improve students' academic performance, but also to help them build self-confidence, develop learning abilities, and be fully prepared for their future life paths.
 
-2023年，卓越未来教育进入快速发展期。我们在密西沙加（Mississauga）开设了第三和第四家校区，并在万锦和北约克增设了第二校区，形成了对大多伦多地区的全面覆盖。目前，我们已在四座城市拥有**六个校区**，成为区域内最具规模的华人教育机构之一。
+Welcome to learn more about Excellent Future Education and look forward to working with you to create a better future for your children.$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INSTITUTION_BRAND$md$),
+($md$brand-awards-and-credentials$md$, $md$Honorary Qualification$md$, $md$# Honorary Qualification
 
-### 累计成就
+## Professional certification for excellence in future education
 
-经过多年发展，卓越未来教育已累计服务超过**5000名**学生。这些学生中，许多人在安省中学数学竞赛、的科学展评中取得优异成绩，更多学生顺利升入理想的高中和大学。我们的毕业生遍布多伦多大学、约克大学、滑铁卢大学等知名学府。
+Excellent Future Education always puts teaching quality first and strictly follows Ontario education standards. Each of our qualification certifications reflects our responsibility to students and parents.
 
-### 未来展望
+### Registered and certified by the Ontario Department of Education
 
-卓越未来教育将继续秉持"以学生为中心"的教育理念，持续投入教学研发和师资培养，为更多华人家庭提供优质的课外辅导服务。我们计划在未来五年内进一步拓展校区网络，同时开发在线课程，让更多学生能够享受到卓越未来教育的优质教育资源。
+Excellent Future Education has obtained registration certification from the Ontario Ministry of Education**, which is an important qualification for us to carry out educational activities in Ontario. Registration and certification means that our school qualifications, curriculum and teaching quality meet the strict standards of the Ontario Department of Education. Parents can choose with confidence because our educational services are officially recognized.
 
----
+### OCT certified teacher team
 
-从一家小小的工作室，到今天拥有六个校区的区域领军品牌，卓越未来教育用实力证明了自己的价值。我们期待与更多家庭携手，共同见证孩子的成长与蜕变。
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INSTITUTION_BRAND$md$),
-($md$机构品牌-媒体报道与社区活动$md$, $md$媒体报道与社区活动$md$, $md$# 媒体报道与社区活动
+Among our teacher team, **many teachers hold certification from the Ontario College of Teachers (OCT)**. OCT certification is an authoritative symbol of Ontario teachers' professional abilities. Certified teachers must complete prescribed pedagogy courses, pass professional examinations, and meet continuing professional development requirements. The OCT certified teachers of Excellent Future Education not only have solid subject knowledge, but also have standardized teaching skills and professional educational concepts.
 
-## 卓越未来教育的社会影响力
+### Member of Canadian Education Association
 
-卓越未来教育不仅专注于课堂教学，也积极投身于社区教育公益事业，努力为华人社区贡献自己的力量。
+Excellent Future Education is a formal member of the Canadian Education Association (CEA). CEA is one of the most influential educational organizations in Canada, and membership represents our professional status in the field of education and compliance with industry regulations. Through this platform, we maintain close contact with educational institutions across Canada and obtain the latest educational research results and industry trends in a timely manner.
 
-### 媒体报道
+### Teaching quality assurance system
 
-**星岛日报**曾多次对卓越未来教育进行专题报道，详细介绍我们的教学模式和办学特色。记者实地走访校区，采访教师和学生家长，对我们的教学质量和小班教学模式给予了高度评价。这些报道让更多华人家庭了解到卓越未来教育，也增强了我们服务社区的信心。
+In addition to authoritative qualification certification, we have also established a complete internal teaching quality assurance system. Each teacher needs to go through a strict interview, trial teaching and training process before taking up the post; regular teaching evaluation and student feedback mechanisms ensure continuous improvement of teaching quality. We believe that only by constantly pursuing excellence can we live up to the trust and trust of parents.
 
-此外，我们还接受过**明报**、**加国无忧**等本地主流媒体的采访，就华人子女教育、安省课程体系等话题分享专业见解。通过媒体平台，我们希望传播正确的教育理念，帮助更多家长理性规划子女的教育路径。
+### Social Responsibility and Industry Recognition
 
-### 免费教育讲座
-
-卓越未来教育定期举办**免费教育讲座**，这是我们回馈社区的重要方式。讲座内容涵盖：
-
-- **安省教育体系解读**：帮助新移民家庭了解加拿大的教育制度和升学路径
-- **学习习惯培养**：分享如何帮助孩子建立良好的学习习惯和时间管理能力
-- **升学规划指导**：详解高中选课、大学申请等关键环节的注意事项
-- **亲子沟通技巧**：探讨如何与青春期的孩子建立有效的沟通方式
-
-这些讲座场场爆满，得到了家长们的热烈响应。许多家长表示，卓越未来教育的讲座让他们对加拿大的教育体系有了更清晰的认识，也帮助他们更好地支持孩子的学业发展。
-
-### 社区服务
-
-我们积极参与社区公益活动，包括：
-
-- 为社区图书馆捐赠教育图书
-- 赞助华人社团的节日庆祝活动
-- 为低收入家庭提供学费减免
-- 组织学生参与社区志愿服务
-
-这些活动不仅丰富了学生的学习体验，也培养了他们服务社区的意识。
+Over the years, Excellent Future Education has actively participated in industry exchange activities and shared teaching experience with other local educational institutions. We have also been invited to participate in education forums many times to share our practices and thoughts on education in the Chinese community. These recognitions are both an affirmation of our past work and an incentive for future development.
 
 ---
 
-卓越未来教育深知，教育机构与社会相互依存、共同成长。我们将继续通过媒体报道和社区活动，传播教育理念，服务华人社区，与万千家庭共同创造更美好的未来。
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INSTITUTION_BRAND$md$),
-($md$机构品牌-教学理念与办学特色$md$, $md$教学理念与办学特色$md$, $md$# 教学理念与办学特色
+Qualification certification is not only an honor, but also a responsibility. Excellent Future Education will continue to strictly abide by various educational regulations and provide students with the highest quality educational services. Choose us, choose professionalism and peace of mind.$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INSTITUTION_BRAND$md$),
+($md$brand-history-and-scale$md$, $md$Development history and scale$md$, $md$# Development history and scale
 
-## 卓越未来教育的五大核心优势
+## The growth path of Excellent Future Education
 
-卓越未来教育始终坚持以学生为本的教育理念，经过多年实践与探索，形成了独具特色的教学体系。我们的五大核心优势，是对学生和家长承诺的有力保障。
+Since its establishment in 2018, Excellence Future Education has maintained a steady and rapid development trend. Looking back on the past development history, every step embodies our persistence and love for education.
 
-### 一、小班教学，个性化关注
+### Early stage of entrepreneurship (2018-2019)
 
-我们坚持**小班教学模式**，每班学生人数不超过八人。这一安排确保每位学生都能得到教师充分的关注和指导。在大班教学中容易被忽视的学生，在我们的课堂上能够积极参与、充分表达。小规模班级也让教师能够更精准地把握每位学生的学习状态，及时调整教学策略。
+In 2018, Excellent Future Education opened its first campus in Markham. The founding team has quickly won the recognition and trust of parents in the Chinese community with its rich teaching experience accumulated in public schools in Ontario. In the first year, enrollment exceeded 200 students, which showed us the urgent need for high-quality extracurricular tutoring among Chinese families.
 
-### 二、紧扣安省课纲，夯实学业基础
+### Steady expansion (2020-2022)
 
-所有课程设置均**严格对照安省教学大纲**，确保学生在校内所学与课外辅导形成完美互补。我们的教师团队深入研究安省各学科的课程标准，知识点的讲解既不过度超前造成负担，也不滞后影响学习效率。这种精准对接的教学方式，帮助学生在校内考试中取得优异表现。
+Even in the face of the challenges brought by the epidemic, we still insist on focusing on teaching quality and constantly improving the curriculum system. During this period, we successively opened new campuses in North York and Scarborough, and our service network gradually covered the Greater Toronto Area. In 2022, our number of students on campus will exceed 1,500.
 
-### 三、中英双语授课，双语并进
+### Comprehensive layout (2023 to present)
 
-作为服务华人社区的教育机构，我们采用**中英双语授课**的模式。学科知识用中文讲解，帮助学生建立清晰的概念理解；专业术语用英文强化，提升学生的英语学术表达能力。这种双语教学模式，既保障了知识传递的有效性，又为学生的未来发展做好了语言准备。
+In 2023, Excellent Future Education will enter a period of rapid development. We opened our third and fourth campuses in Mississauga, and added second campuses in Markham and North York, forming comprehensive coverage of the Greater Toronto Area. Currently, we have **six campuses** in four cities, becoming one of the largest Chinese educational institutions in the region.
 
-### 四、注重思维训练，拒绝题海战术
+### Cumulative achievements
 
-我们坚信**真正的学习在于思维能力的培养**，而非机械刷题。卓越未来教育的教学重点，是帮助学生建立科学的思维方式和学习方法。解题技巧固然重要，但我们更注重培养学生举一反三的推理能力、逻辑清晰的表达能力和独立思考的创新意识。这些能力将伴随学生一生，受益无穷。
+After years of development, Excellent Future Education has served more than **5,000** students. Many of these students have achieved excellent results in Ontario middle school mathematics competitions and science fairs, and more students have successfully entered their ideal high schools and universities. Our graduates can be found in well-known universities such as the University of Toronto, York University, and the University of Waterloo.
 
-### 五、定期学情反馈，家校携手共育
+### Future Outlook
 
-我们建立了完善的**学情反馈机制**，定期向家长汇报学生的学习进展。每次评估后，教师会出具详细的学情分析报告，涵盖知识点掌握情况、学习习惯养成和未来提升建议。我们相信，教育是学校与家庭的共同事业，只有家校紧密配合，才能为孩子创造最佳的学习环境。
-
----
-
-卓越未来教育的五大特色，是我们对教育初心的坚持，也是我们对每一位学生的承诺。我们相信，选择卓越未来教育，就是选择了一条通往学术成功与个人成长的道路。
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INSTITUTION_BRAND$md$),
-($md$机构品牌-机构介绍$md$, $md$机构介绍$md$, $md$# 机构介绍
-
-## 卓越未来教育（Excel Future Education）
-
-卓越未来教育（Excel Future Education）成立于2018年，是一家专注于大多伦多地区华人家庭课外辅导的教育机构。我们的创始团队由多伦多大学教育学硕士组成，核心成员曾在安省公立学校任教长达八年，积累了丰富的本地教学经验和深厚的教育理论功底。
-
-我们深知华人家庭在加拿大教育体系中所面临的独特挑战——既希望孩子保留中华文化根基，又期望他们能够在北美教育环境中取得优异成绩。卓越未来教育的使命，正是为华人家庭搭建这座文化与学业之间的桥梁。
-
-**课程体系紧扣安省教学大纲**，是我们的核心优势。我们的教师团队深入研究安省各年级的课程标准，确保学生在课外辅导中巩固的内容与课堂学习无缝衔接。无论是数学、科学还是英语，我们都能帮助学生建立系统化的知识框架，为未来的学业发展奠定坚实基础。
-
-作为一家专注于华人社区的教育机构，我们充分理解语言在学习过程中的重要作用。我们的课程采用**中英双语授课**的模式，既能帮助学生准确理解学科知识点，又能有效提升他们的英语学术能力。这种独特的教学方式，让我们在众多教育机构中脱颖而出。
-
-卓越未来教育坚持以学生为中心的教学理念。我们相信每一位学生都有独特的潜力，而教育的责任在于发现并激发这种潜力。我们的教师不仅是知识的传授者，更是学生成长道路上的引导者和支持者。
-
-自成立以来，我们始终致力于为大多伦多地区的华人家庭提供高品质的课外辅导服务。我们的目标不仅是为学生提升学业成绩，更希望帮助他们建立自信、培养学习能力，为未来的人生道路做好充分准备。
-
-欢迎了解更多关于卓越未来教育的信息，期待与您携手，共同为孩子创造更加美好的未来。
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INSTITUTION_BRAND$md$),
-($md$机构品牌-荣誉资质$md$, $md$荣誉资质$md$, $md$# 荣誉资质
-
-## 卓越未来教育的专业认证
-
-卓越未来教育始终将教学质量放在首位，严格遵循安省教育标准。我们的每一项资质认证，都是对学生和家长负责的体现。
-
-### 安省教育厅注册认证
-
-卓越未来教育已获得**安省教育厅（Ontario Ministry of Education）注册认证**，这是我们在安省开展教育活动的重要资质证明。注册认证意味着我们的办学资质、课程设置和教学质量均符合安省教育厅的严格标准。家长可以放心选择，我们的教育服务得到了官方认可。
-
-### OCT认证教师团队
-
-我们的教师团队中，**多位教师持有安省教师学院（Ontario College of Teachers, OCT）认证**。OCT认证是安省教师专业能力的权威标志，持证教师必须完成规定的教育学课程、通过专业考试、并满足持续专业发展的要求。卓越未来教育的OCT认证教师，不仅具备扎实的学科知识，更拥有规范的教学技能和专业的教育理念。
-
-### 加拿大教育协会会员
-
-卓越未来教育是**加拿大教育协会（Canadian Education Association, CEA）的正式会员**。CEA是加拿大最具影响力的教育组织之一，会员资格代表着我们在教育领域的专业地位和对行业规范的遵守。通过这一平台，我们与加拿大各地的教育机构保持紧密联系，及时获取最新的教育研究成果和行业动态。
-
-### 教学质量保障体系
-
-除了权威资质认证，我们还建立了完善的内部教学质量保障体系。每位教师都需要经过严格的面试、试讲和培训流程才能上岗；定期的教学评估和学生反馈机制，确保教学质量持续改进。我们相信，只有不断追求卓越，才能不辜负家长的信任与托付。
-
-### 社会责任与行业认可
-
-多年来，卓越未来教育积极参与行业交流活动，与本地其他教育机构分享教学经验。我们也多次受邀参加教育论坛，分享我们在华人社区教育方面的实践与思考。这些认可，既是对我们过去工作的肯定，也是对未来发展的激励。
+Excellent Future Education will continue to uphold the "student-centered" educational philosophy, continue to invest in teaching research and development and teacher training, and provide high-quality extracurricular tutoring services to more Chinese families. We plan to further expand our campus network and develop online courses in the next five years so that more students can enjoy the high-quality educational resources of Excellent Future Education.
 
 ---
 
-资质认证不仅是荣誉，更是责任。卓越未来教育将继续严格遵守各项教育规范，为学生提供最优质的教育服务。选择我们，选择专业与放心。
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INSTITUTION_BRAND$md$),
-($md$课程体系-历史-ap世界历史-ap-world-history$md$, $md$AP世界历史（AP World History）$md$, $md$# AP世界历史（AP World History）
+From a small studio to a regional leading brand with six campuses today, Excellent Future Education has proven its value with its strength. We look forward to working with more families to witness the growth and transformation of their children.$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INSTITUTION_BRAND$md$),
+($md$brand-media-and-community$md$, $md$Media coverage and community activities$md$, $md$#Media coverage and community activities
 
-## 课程名称
-**AP World History: Modern** - 大学水平的现代世界历史
+## The social influence of excellence in future education
 
-## 适合对象
-- 10-12年级学生
-- 学有余力、愿意接受挑战的学生
-- 计划申请美国大学的高中生
-- 对全球历史有浓厚兴趣的学生
+Excellent Future Education not only focuses on classroom teaching, but also actively participates in community education and public welfare undertakings, striving to contribute to the Chinese community.
 
-## 课程目标
-1. **全球历史视野** - 理解从公元1200年至今的世界历史进程
-2. **历史思维能力** - 掌握DBQ（文档式问题）和SAQ（简答题）答题技巧
-3. **学术写作能力** - 学会撰写符合大学水平的历史论文
-4. **时间管理能力** - 适应高强度、大容量的学习内容
-5. **跨文化理解** - 理解不同文明的特点和相互影响
+### Media reports
 
-## 课程大纲
+**Sing Tao Daily** has made special reports on Excellent Future Education many times, introducing in detail our teaching model and school running characteristics. The reporter visited the campus on site, interviewed teachers and parents of students, and spoke highly of our teaching quality and small class teaching model. These reports let more Chinese families know about Excellent Future Education and also enhanced our confidence in serving the community.
 
-### 第一单元：全球建立联系（1200-1450）
-- 蒙古帝国与丝绸之路
-- 跨撒哈拉贸易网络
-- 拜占庭帝国与奥斯曼崛起
-- 美洲文明：阿兹特克、印加
+In addition, we have also been interviewed by local mainstream media such as **Ming Pao** and **Canada Carefree** to share professional insights on topics such as the education of Chinese children and the Ontario curriculum system. Through media platforms, we hope to spread correct educational concepts and help more parents rationally plan their children’s education paths.
 
-### 第二单元：全球交往（1450-1750）
-- 欧洲大航海与殖民扩张
-- 哥伦布大交换
-- 西班牙殖民帝国
-- 全球贸易网络：白银、香料
+### Free educational lectures
 
-### 第三单元：革命与工业（1750-1900）
-- 美国独立与法国革命
-- 拉丁美洲独立运动
-- 工业革命与全球影响
-- 帝国主义与殖民扩张
-- 奴隶制与废除运动
+Excellent Future Education regularly holds **free educational lectures**, which is an important way for us to give back to the community. Lecture content covers:
 
-### 第四单元：全球冲突与变革（1900-present）
-- 一战与俄国革命
-- 战间期：经济大萧条、法西斯主义
-- 二战与冷战
-- 去殖民化与民族独立
-- 全球化与当代议题
+- **Interpretation of Ontario’s Education System**: Helping new immigrant families understand Canada’s education system and study paths
+- **Study Habit Development**: Share how to help children establish good study habits and time management skills
+- **Advanced Education Planning Guidance**: Detailed explanation of key aspects such as high school course selection and university application.
+- **Parent-child communication skills**: Explore how to establish effective communication methods with adolescent children
 
-### 五大主题（贯穿全学年）
-1. **人类与环境** - 自然环境如何塑造文明
-2. **文化互动与交流** - 信仰、思想的传播
-3. **国家建设与转型** - 政治制度演变
-4. **经济与生产变革** - 全球化与工业化
-5. **社会与性别** - 人口、家庭、阶级
+These lectures were sold out and received enthusiastic responses from parents. Many parents said that Excellent Future Education’s lectures gave them a clearer understanding of Canada’s education system and helped them better support their children’s academic development.
 
-## 教学方法
-1. **DBQ训练** - 每周一篇DBQ练习，分析7个文档
-2. **SAQ练习** - Short Answer Questions 快速应答训练
-3. **主题论文** - 定期撰写长篇历史论文
-4. **时间线管理** - 使用可视化工具追踪重大事件
-5. **同伴讨论** - 学习小组互相批改和讨论
+### Community Service
 
-## AP考试准备
-### 考试结构
-| 部分 | 类型 | 题数 | 时间 |
-|------|------|------|------|
-| Section I Part A | DBQ | 1 | 60分钟 |
-| Section I Part B | SAQ | 3 | 40分钟 |
-| Section II Part A | Long Essay | 1 | 40分钟 |
-| Section II Part B | Short Essay | 1 | 40分钟 |
+We actively participate in community welfare activities, including:
 
-### 评分标准
-- DBQ：7分（满分）
-- LEQ：6分（满分）
-- SAQ：3题×3分
+- Donate educational books to community libraries
+- Sponsor festival celebrations of Chinese associations
+- Provide tuition exemptions for low-income families
+- Organize students to participate in community volunteer services
 
-## 评估方式
-| 评估类型 | 占比 | 说明 |
-|---------|------|------|
-| 课堂参与 | 10% | 讨论与活动 |
-| DBQ作业 | 25% | 文档分析能力 |
-| 论文写作 | 25% | 研究与论证 |
-| 单元测验 | 20% | 知识掌握 |
-| 期末模拟考 | 20% | AP考试模拟 |
-
-## 课前准备建议
-1. **阅读量大** - 建议提前阅读《AP World History》教材
-2. **时间线记忆** - 熟悉各个时期的关键年份
-3. **主题词汇** - 掌握历史术语和概念
-4. **写作基础** - 练习快速写作和论证能力
+These activities not only enrich students' learning experience, but also cultivate their awareness of serving the community.
 
 ---
-*AP World History: Modern - 大学理事会官方AP课程*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-历史-ap美国历史-ap-us-history$md$, $md$AP美国历史（AP US History）$md$, $md$# AP美国历史（AP US History）
 
-## 课程名称
-**AP US History** - 大学水平的美国历史
+Excellent Future Education is well aware that educational institutions and society are interdependent and grow together. We will continue to spread educational concepts, serve the Chinese community, and create a better future with thousands of families through media reports and community activities.$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INSTITUTION_BRAND$md$),
+($md$brand-teaching-philosophy$md$, $md$Teaching philosophy and school characteristics$md$, $md$# Teaching philosophy and school characteristics
 
-## 适合对象
-- 11-12年级学生
-- 计划申请美国顶尖大学的学生
-- 对美国历史和政治制度感兴趣的学生
-- 具备较强写作和分析能力的学生
+## Five core advantages of Excellent Future Education
 
-## 课程目标
-1. **美国历史通识** - 掌握从殖民时期到现代美国的完整历史脉络
-2. **史料分析能力** - 学会分析和解读各类历史文献
-3. **论证写作技巧** - 掌握AP风格的历史论文写作
-4. **理解美国制度** - 认识美国政治、经济、社会制度的演变
-5. **批判性思维** - 分析历史事件的多元解释和当代意义
+Excellent Future Education has always adhered to the student-centered educational philosophy. After years of practice and exploration, it has formed a unique teaching system. Our five core strengths are a strong guarantee of our commitment to students and parents.
 
-## 课程大纲
+### 1. Small class teaching, personalized attention
 
-### 第一单元：殖民时期（1491-1754）
-- 原住民社会与欧洲殖民前美洲
-- 西班牙殖民与新西班牙
-- 英国殖民：弗吉尼亚、马萨诸塞
-- 殖民地的社会与经济
-- 殖民地的抵抗与统治
+We adhere to the **small class teaching model** with no more than eight students in each class. This arrangement ensures that every student receives adequate attention and guidance from teachers. Students who are easily overlooked in large class teaching can actively participate and fully express themselves in our classes. Small class sizes also allow teachers to more accurately grasp the learning status of each student and adjust teaching strategies in a timely manner.
 
-### 第二单元：革命与早期美国（1754-1800）
-- 七年战争与殖民地关系
-- 独立战争：原因与进程
-- 联邦条例与宪法
-- 杰斐逊时代与早期共和国
+### 2. Closely follow the Ontario curriculum and lay a solid academic foundation
 
-### 第三单元：扩张与分裂（1800-1861）
-- 领土扩张与西进运动
-- 杰克逊民主与政治变化
-- 奴隶制与废奴运动
-- 南北冲突与分裂
+All courses are set in strict accordance with the Ontario teaching syllabus to ensure that what students learn in school and extracurricular tutoring perfectly complement each other. Our team of teachers has conducted in-depth research on the curriculum standards of various subjects in Ontario, and the explanation of knowledge points does not lead to excessive burdens, nor does it lag behind to affect learning efficiency. This precise and connected teaching method helps students achieve excellent performance in school examinations.
 
-### 第四单元：内战与重建（1861-1877）
-- 南北战争原因与过程
-- 林肯与战时措施
-- 重建时期：成就与失败
-- 工业化与镀金时代
+### 3. Bilingual teaching in Chinese and English, bilingualism goes hand in hand
 
-### 第五单元：进步时代到大萧条（1877-1945）
-- 进步运动与改革
-- 一战与孤立主义
-- 大萧条与新政
-- 二战与美国崛起
+As an educational institution serving the Chinese community, we adopt a **Chinese and English bilingual teaching model**. Subject knowledge is explained in Chinese to help students establish clear conceptual understanding; professional terminology is reinforced in English to improve students' English academic expression ability. This bilingual teaching model not only ensures the effectiveness of knowledge transfer, but also prepares students for their future development.
 
-### 第六单元：冷战与现代（1945-present）
-- 冷战与美国霸权
-- 民权运动与社会变革
-- 越南战争与反战运动
-- 水门事件与当代政治
-- 全球化与当代挑战
+### 4. Pay attention to thinking training and reject the tactics of sea of questions
 
-### 九大历史主题
-1. 美国身份认同与多元化
-2. 政治与公民权利
-3. 劳动与经济转型
-4. 美国与世界事务
-5. 移民与殖民
-6. 种族与民族关系
-7. 宗教与世俗主义
-8. 地理与环境
-9. 性别与家庭
+We firmly believe that **real learning lies in the cultivation of thinking skills** rather than mechanical questions. The teaching focus of Excellent Future Education is to help students establish scientific thinking and learning methods. Problem-solving skills are important, but we pay more attention to cultivating students' reasoning ability, logical expression ability and independent thinking innovation awareness. These abilities will accompany students throughout their lives and provide endless benefits.
 
-## 教学方法
-1. **DBQ训练** - 每周练习文档式问题
-2. **LEQ写作** - Long Essay Question 训练
-3. **史料阅读** - 分析原始文献、演讲、漫画等
-4. **时间线项目** - 制作关键事件时间线
-5. **历史辩论** - 模拟历史人物的决策
+### 5. Regular academic feedback, home-school joint education
 
-## AP考试准备
-### 考试结构
-| 部分 | 类型 | 题目 | 时间 |
-|------|------|------|------|
-| Section I Part A | 选择题 | 55题 | 55分钟 |
-| Section I Part B | 短答题SAQ | 3题 | 40分钟 |
-| Section II Part A | DBQ | 1题 | 60分钟 |
-| Section II Part B | 长篇论文LEQ | 1题 | 40分钟 |
-
-### 评分标准
-- 选择题：55题×1分
-- SAQ：3题×3分
-- DBQ：7分制
-- LEQ：6分制
-
-## 评估方式
-| 评估类型 | 占比 | 说明 |
-|---------|------|------|
-| 课堂参与 | 10% | 讨论与活动参与 |
-| DBQ/LEQ | 30% | 写作技能 |
-| 论文项目 | 25% | 研究与分析 |
-| 单元测验 | 20% | 知识掌握 |
-| 模拟考试 | 15% | AP实战演练 |
-
-## 特别说明
-- AP US History 是美国大学申请的重要AP科目
-- 5分率约为10-12%，需要充分准备
-- 建议10年级开始准备，11年级参加考试
-
----
-*AP US History - 大学理事会官方AP课程*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-历史-世界历史-chc2p-chw3m$md$, $md$世界历史（CHC2P / CHW3M）$md$, $md$# 世界历史（CHC2P / CHW3M）
-
-## 课程名称
-**CHC2P** - 加拿大历史（应用型）  
-**CHW3M** - 世界历史（大学/学院预科型）
-
-## 适合对象
-- **CHC2P**：11年级学生，偏向应用型学习风格
-- **CHW3M**：11年级学生，准备升读大学或学院
-- 对世界历史和跨文化理解感兴趣的学生
-
-## 课程目标
-1. **跨文化理解** - 理解不同文明的发展轨迹和特点
-2. **历史研究方法** - 掌握历史分析、比较和论证的技能
-3. **全球视野** - 认识世界各地区在历史进程中的相互关联
-4. **批判性思维** - 分析历史事件的多元视角和因果关系
-
-## 课程大纲（CHW3M 大学预科型）
-
-### 第一单元：古代文明（约3周）
-- 美索不达米亚文明与早期帝国
-- 埃及文明：法老与金字塔
-- 印度河流域文明与吠陀文化
-- 古代中国：商周与秦汉
-- 希腊罗马文明与民主制度起源
-
-### 第二单元：中世纪与伊斯兰世界（约3周）
-- 欧洲中世纪：封建制度与教会
-- 伊斯兰黄金时代：阿拔斯王朝
-- 十字军东征与东西方接触
-- 蒙古帝国与丝绸之路
-
-### 第三单元：文艺复兴与宗教改革（约3周）
-- 意大利文艺复兴：艺术与人文主义
-- 印刷术与知识传播
-- 马丁·路德与宗教改革
--  Counter-Reformation 与宗教战争
-
-### 第四单元：启蒙运动与革命（约4周）
-- 启蒙思想：理性与自由
-- 美国独立战争与法国大革命
-- 拉丁美洲独立运动
-- 工业革命的社会影响
-
-### 第五单元：两次世界大战（约4周）
-- 一战：民族主义与帝国主义的冲突
-- 战间期的动荡：经济大萧条、极权主义兴起
-- 二战：原因、过程与后果
-- 殖民体系的瓦解
-
-### 第六单元：冷战与现代世界（约3周）
-- 冷战格局：美苏对峙
-- 亚非拉民族独立运动
-- 全球化与当代挑战
-- 当代地缘政治热点
-
-## 教学方法
-1. **比较研究** - 对比不同文明和地区的同一时期发展
-2. **文献分析** - 阅读和批判性分析原始史料
-3. **地图分析** - 地理因素对历史进程的影响
-4. **辩论与讨论** - 多元视角的历史议题探讨
-5. **多媒体学习** - 纪录片、虚拟博物馆参观
-
-## 评估方式（CHW3M）
-| 评估类型 | 占比 | 说明 |
-|---------|------|------|
-| 课堂参与 | 10% | 讨论、辩论表现 |
-| 单元测试 | 25% | 知识掌握 |
-| 论文写作 | 30% | 研究与分析能力 |
-| 历史地图/项目 | 20% | 创意与综合能力 |
-| 期末考试 | 15% | 综合评估 |
-
-### CHC2P 应用型评估特点
-- 更强调实际应用和项目实践
-- 减少理论性论文要求
-- 增加口头报告和视觉作品比重
-
----
-*课程代码：CHC2P（应用型）/ CHW3M（大学预科型）*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-历史-加拿大历史-chc2d$md$, $md$加拿大历史（CHC2D）$md$, $md$# 加拿大历史（CHC2D）
-
-## 课程名称
-**CHC2D** - 加拿大历史（Academic Level）
-
-## 适合对象
-- 10年级学生
-- 需要获得加拿大高中历史学分的学生
-- 对加拿大历史感兴趣的国际学生
-
-## 课程目标
-1. **理解加拿大发展历程** - 从殖民时期到现代加拿大的发展脉络
-2. **培养历史思维** - 分析、评估历史事件和原始文献的能力
-3. **增强公民意识** - 理解加拿大价值观和制度形成的历史背景
-4. **发展研究技能** - 掌握历史研究方法和学术写作规范
-
-## 课程大纲
-
-### 第一单元：原住民历史（约2周）
-- 加拿大原住民的起源与分布
-- 各大原住民部落的文化特色（第一民族、梅蒂斯族、因纽特人）
-- 殖民前的原住民社会与贸易网络
-
-### 第二单元：欧洲殖民时期（约3周）
-- 法国殖民者与新法兰西
-- 英国殖民与七年战争
-- 魁北克法案与英法文化冲突
-
-### 第三单元：建国与Confederation（约3周）
-- 1867年联邦成立的背景
-- 《英属北美法案》的主要内容
-- 早期联邦政府的挑战与应对
-
-### 第四次世界大战（WWI & WWII）（约4周）
-- 一战中的加拿大：从征兵危机到海外作战
-- 大萧条时期的社会与经济危机
-- 二战中的加拿大：工业动员与国际角色
-- 战后的社会变革
-
-### 第五单元：当代加拿大（约3周）
-- 1960年代的安静革命
-- 多元文化主义政策的形成
-- 魁北克主权运动
-- 加拿大在国际事务中的角色
-
-### 第六单元：历史专题研究（约2周）
-- 学生自主选题研究
-- 原始文献分析与学术写作
-
-## 教学方法
-1. **Timeline分析** - 制作时间线，理解事件发展脉络
-2. **原始文献研读** - 分析历史文件、照片、口述历史
-3. **课堂讨论** - 围绕历史议题进行小组讨论
-4. **角色扮演** - 模拟历史人物和决策场景
-5. **多媒体资源** - 利用纪录片、博物馆虚拟 tour
-
-## 评估方式
-| 评估类型 | 占比 | 说明 |
-|---------|------|------|
-| 课堂参与 | 10% | 讨论、小组活动表现 |
-| 单元测试 | 30% | 知识掌握与概念理解 |
-| 专题论文 | 25% | 独立研究能力 |
-| 项目展示 | 20% | 创意与表达能力 |
-| 期末考试 | 15% | 综合知识评估 |
-
----
-*课程代码：CHC2D（安大略省高中历史学术型课程）*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-历史-历史竞赛辅导$md$, $md$历史竞赛辅导$md$, $md$# 历史竞赛辅导
-
-## 课程概述
-本课程专为准备参加历史竞赛的学生设计，特别是**National History Day（NHD）加拿大赛区**的参赛选手。课程涵盖竞赛规则解读、项目制作指导、研究方法训练和现场展示技巧。
-
-## 适合对象
-- 6-12年级学生
-- 对历史研究感兴趣的学生
-- 计划参加National History Day或其他历史竞赛的学生
-- 希望提升研究和演讲能力的学生
-
-## 课程目标
-1. **掌握竞赛规则** - 了解NHD的赛制、类别和评分标准
-2. **提升研究能力** - 学会使用学术资源进行历史研究
-3. **完善项目制作** - 完成高质量的参赛作品
-4. **增强展示能力** - 提升现场答辩和演讲技巧
-5. **培养历史思维** - 发展批判性分析和历史解释能力
-
-## National History Day 加拿大赛区简介
-
-### 比赛时间线
-- **校级选拔**：每年3月
-- **省级赛区**：每年4月（加拿大各省）
-- **全国决赛**：每年6月（美国大学城）
-- **国际决赛**：每年6月（美国华盛顿特区）
-
-### 参赛类别
-| 类别 | 形式 | 说明 |
-|------|------|------|
-| 论文 | 文字 | 3000-5000字学术论文 |
-| 演示文稿 | 表演 | 5分钟现场表演 |
-| 展览 | 展板 | 单面或双面展示板 |
-| 纪录片 | 视频 | 10分钟以内纪录片 |
-| 网站 | 网页 | 自主设计的历史主题网站 |
-
-### 年度主题
-每年NHD都有一个特定主题，例如：
-- 2024年：History of Innovation（创新的历史）
-- 2025年：History of Rights and Responsibilities（权利与责任的历史）
-- 2026年：待公布
-
-## 课程大纲
-
-### 第一阶段：基础准备（4周）
-**第1-2周：主题分析与选题**
-- 如何解读年度主题
-- 选题策略与头脑风暴
-- 研究问题设计
-
-**第3-4周：研究方法入门**
-- 图书馆资源利用
-- 学术数据库检索
-- 原始史料收集
-- 引用规范（Chicago Style）
-
-### 第二阶段：项目制作（6周）
-**第5-7周：内容构建**
-- 历史叙事结构
-- 论点与论证
-- 视觉元素设计
-- 时间线制作
-
-**第8-10周：完善与优化**
-- 反复修改与润色
-- 导师反馈与改进
-- 技术实现（针对不同类别）
-
-### 第三阶段：赛前准备（2周）
-**第11周：展示训练**
-- 演讲技巧
-- 答辩准备
-- 现场表现
-
-**第12周：模拟比赛**
-- 模拟答辩
-- 心理准备
-- 比赛流程熟悉
-
-## 教学方法
-1. **案例分析** - 分析往年获奖作品
-2. **导师指导** - 一对一项目辅导
-3. **同伴评审** - 互相反馈与改进
-4. **模拟演练** - 现场展示练习
-5. **资源库** - 提供模板、工具和参考书目
-
-## 评估方式
-| 评估类型 | 说明 |
-|---------|------|
-| 项目进度 | 阶段性检查与反馈 |
-| 研究日志 | 记录研究过程 |
-| 展示练习 | 模拟答辩表现 |
-| 同行评审 | 互相评分与建议 |
-
-## 参赛建议
-
-### 选题技巧
-- 选择自己真正感兴趣的主题
-- 确保有足够的史料支撑
-- 关联年度主题
-- 考虑创新视角
-
-### 研究资源
-- 加拿大国家档案馆
-- 省市档案馆
-- 大学图书馆
-- Oral History项目
-
-### 常见问题
-**Q: 选题太大怎么办？**
-A: 缩小时间范围或聚焦特定人物/事件
-
-**Q: 找不到足够资料？**
-A: 尝试不同数据库，或进行口述历史
-
-**Q: 如何获得好成绩？**
-A: 清晰的论点、扎实的史料、创新的视角、出色的展示
-
-## 竞赛日历
-| 时间 | 事项 |
-|------|------|
-| 9月 | 公布新年度主题 |
-| 10-11月 | 选题与初步研究 |
-| 12月-2月 | 深入研究 |
-| 3月 | 校级/地区选拔 |
-| 4月 | 省级赛区 |
-| 6月 | 全国/国际决赛 |
-
-## 联系方式
-- 加拿大NHD官网：historyday.ca
-- 比赛类别规则和评分标准可在官网下载
-
----
-*历史竞赛辅导 - 助力实现历史学术梦想*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-数学-小学数学-grade-5-8$md$, $md$小学数学（Grade 5-8）$md$, $md$# 小学数学（Grade 5-8）
-
-## 课程名称
-小学数学基础与思维拓展
-
-## 适合对象
-5-8年级学生（10-14岁）
-
-## 课程目标
-- 夯实数学基础，掌握整数运算、分数小数、比例等核心概念
-- 养成良好的解题习惯和数学思维模式
-- 初步接触竞赛数学思维，培养逻辑推理能力
-- 激发数学学习兴趣，建立自信心
-
-## 课程大纲
-
-### 第一模块：整数运算（Week 1-3）
-- 四则运算复习与强化
-- 运算律与简便运算
-- 整数应用题解题策略
-
-### 第二模块：分数与小数（Week 4-7）
-- 分数的意义与性质
-- 分数加减乘除运算
-- 小数与分数的互化
-- 分数应用题综合
-
-### 第三模块：比例（Week 8-10）
-- 比的意义和性质
-- 比例与比例尺
-- 百分数应用
-- 比例应用题
-
-### 第四模块：几何基础（Week 11-13）
-- 平面图形认识与面积计算
-- 立体图形初步
-- 角度与三角形
-- 几何证明入门
-
-### 第五模块：统计与概率入门（Week 14-15）
-- 数据收集与整理
-- 统计图表制作与分析
-- 概率初步认识
-- 简单概率计算
-
-### 第六模块：综合应用与竞赛思维（Week 16）
-- 期末综合复习
-- 竞赛思维训练
-- 数学游戏与挑战
-
-## 教学方法
-- **讲练结合**：每节课理论讲解与练习相结合，确保学生理解并掌握知识点
-- **游戏化学习**：通过数学游戏、竞赛、团队活动等方式激发学习兴趣
-- **分层教学**：根据学生水平进行差异化指导
-- **错题本制度**：帮助学生养成良好的学习习惯
-
-## 使用教材
-- 自编教材（核心内容）
-- 《Singapore Math》辅助参考
-
-## 班型人数
-6-8人小班
-
-## 课时安排
-- 每周2小时
-- 一学期16周
-- 总计32课时
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-数学-年级数学-mpm1d学术型$md$, $md$9年级数学（MPM1D 学术型）$md$, $md$# 9年级数学（MPM1D 学术型）
-
-## 课程名称
-9年级数学学术课程
-
-## 适合对象
-9年级学生
-
-## 课程目标
-- 掌握代数基础，理解变量和方程式的概念
-- 掌握线性关系的表示方法与应用
-- 培养几何与空间感知能力
-- 掌握数据分析与概率统计基础
-- 紧扣安省数学课纲，为高中数学打下坚实基础
-
-## 课程大纲
-
-### 第一单元：代数基础与线性关系（Week 1-4）
-- 变量与表达式
-- 一次方程与不等式求解
-- 线性关系与图像
-- 斜率与截距
-- 线性方程组
-
-### 第二单元：几何与空间感（Week 5-8）
-- 三角形性质与全等
-- 相似三角形
-- 平行线与角度关系
-- 勾股定理
-- 圆的初步认识
-
-### 第三单元：数据分析与概率（Week 9-12）
-- 数据收集与表示
-- 集中趋势与离散程度
-- 概率基本概念
-- 概率计算与应用
-- 统计图表分析
-
-### 第四单元：期末复习与综合应用（Week 13-16）
-- 知识点综合复习
-- 模拟测试与讲解
-- 综合应用题训练
-- 期末评估与反馈
-
-## 教学方法
-- 紧扣安省数学课纲（Ontario Curriculum）
-- 同步学校教学进度
-- 适度拓展提高
-- 注重概念理解与实际应用相结合
-- 定期测验与反馈
-
-## 使用教材
-- 自编讲义（核心内容）
-- McGraw-Hill Mathematics教材
-
-## 班型人数
-- 小班：8-10人
-- 精品班：4-6人
-
-## 课时安排
-- 每周2.5小时
-- 一学期16周
-- 总计40课时
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-数学-年级数学-mpm2d$md$, $md$10年级数学（MPM2D）$md$, $md$# 10年级数学（MPM2D）
-
-## 课程名称
-10年级数学
-
-## 适合对象
-10年级学生
-
-## 课程目标
-- 掌握二次函数的概念、图像与性质
-- 理解三角函数的基础知识与应用
-- 学习解析几何的基本思想
-- 入门离散数学领域
-- 为11-12年级高级数学课程做准备
-
-## 课程大纲
-
-### 第一单元：二次函数（Week 1-4）
-- 二次函数的概念
-- 二次函数的图像与性质
-- 二次方程的解法
-- 二次函数的最值问题
-- 二次函数在实际问题中的应用
-
-### 第二单元：三角函数（Week 5-8）
-- 角的度量与弧度制
-- 锐角三角函数
-- 任意角三角函数
-- 三角函数图像与性质
-- 三角恒等变换
-
-### 第三单元：解析几何（Week 9-12）
-- 直线方程
-- 圆的方程
-- 椭圆、双曲线、抛物线初步
-- 坐标变换
-- 解析几何综合应用
-
-### 第四单元：离散数学入门（Week 13-15）
-- 排列与组合
-- 二项式定理
-- 离散数学思想简介
-- 逻辑推理基础
-
-### 第五单元：综合复习（Week 16）
-- 知识点梳理
-- 综合练习
-- 期末测试
-
-## 教学方法
-- 注重知识体系的系统性
-- 强化解题技巧训练
-- 理论联系实际
-- 小组合作学习
-- 个性化辅导
-
-## 使用教材
-- 自编讲义
-- McGraw-Hill Advanced Mathematics
-- 补充练习册
-
-## 班型人数
-- 小班：8-10人
-- 精品班：4-6人
-- 一对一：1人
-
-## 课时安排
-- 每周2.5小时
-- 一学期16周
-- 总计40课时
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-数学-年级数学-mcr3u函数$md$, $md$11年级数学（MCR3U 函数）$md$, $md$# 11年级数学（MCR3U 函数）
-
-## 课程名称
-11年级函数
-
-## 适合对象
-11年级学生
-
-## 课程目标
-- 理解函数的基本概念与性质
-- 掌握指数函数、对数函数的理论与应用
-- 深入学习三角函数及其图像变换
-- 理解多项式函数的特性
-- 为12年级高级数学课程奠定基础
-
-## 课程大纲
-
-### 第一单元：函数概念（Week 1-3）
-- 函数的定义与表示
-- 函数的定义域与值域
-- 函数的单调性与奇偶性
-- 函数的图像变换
-- 复合函数初步
-
-### 第二单元：指数函数（Week 4-6）
-- 指数运算复习
-- 指数函数的概念与图像
-- 指数方程与不等式
-- 指数函数的应用
-- 指数增长与衰减模型
-
-### 第三单元：对数函数（Week 7-9）
-- 对数的概念与性质
-- 对数函数的概念与图像
-- 对数方程与不等式
-- 对数函数的应用
-- 指数与对数的关系
-
-### 第四单元：三角函数（Week 10-13）
-- 三角函数图像与性质
-- 三角恒等式
-- 三角方程
-- 三角函数在实际中的应用
-- 弧度制与三角测量
-
-### 第五单元：多项式函数（Week 14-15）
-- 多项式函数的基本性质
-- 因式定理与余式定理
-- 多项式方程
-- 多项式函数图像分析
-
-### 第六单元：综合复习（Week 16）
-- 知识点整合
-- 模拟测试
-- 期末评估
-
-## 教学方法
-- 强调函数思想的建立
-- 数形结合的教学方法
-- 分层练习与巩固
-- 定期测评与反馈
-- 针对难点进行专项突破
-
-## 使用教材
-- 自编讲义
-- McGraw-Hill Functions 11
-- 补充练习材料
-
-## 班型人数
-- 小班：8-10人
-- 精品班：4-6人
-- 一对一：1人
-
-## 课时安排
-- 每周2.5小时
-- 一学期16周
-- 总计40课时
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-数学-年级数学-高级函数mhf4u-微积分mcv4u$md$, $md$12年级数学（高级函数MHF4U + 微积分MCV4U）$md$, $md$# 12年级数学（高级函数MHF4U + 微积分MCV4U）
-
-## 课程名称
-12年级高级数学
-
-## 适合对象
-12年级学生
-
-## 课程目标
-- 深入学习高级函数理论
-- 掌握微积分基础知识和应用
-- 培养数学建模能力
-- 为大学工程/理科申请做准备
-- 提升数学思维和解题能力
-
-## 课程大纲
-
-### 第一部分：高级函数（MHF4U）（Week 1-8）
-
-#### 第一单元：函数进阶（Week 1-2）
-- 函数变换与组合
-- 反函数
-- 有理函数
-
-#### 第二单元：三角函数进阶（Week 3-4）
-- 三角函数图像与性质
-- 三角恒等式与方程
-- 三角函数建模
-
-#### 第三单元：指数与对数函数进阶（Week 5-6）
-- 指数与对数综合应用
-- 函数建模与数据分析
-
-#### 第四单元：多项式与有理函数（Week 7-8）
-- 多项式深入研究
-- 有理函数图像与分析
-
-### 第二部分：微积分（MCV4U）（Week 9-16）
-
-#### 第五单元：极限与连续（Week 9-10）
-- 极限的概念
-- 极限的计算
-- 连续性
-
-#### 第六单元：导数（Week 11-13）
-- 导数的定义
-- 求导法则
-- 导数的应用（切线、最值、单调性）
-- 导数建模
-
-#### 第七单元：积分（Week 14-16）
-- 不定积分
-- 定积分
-- 积分应用（面积、体积）
-- 微积分基本定理
-
-## 教学方法
-- 强调概念理解与系统性
-- 大量练习巩固知识
-- 历年真题训练
-- 大学先修课程标准
-- 个性化学习规划
-
-## 使用教材
-- 自编讲义
-- McGraw-Hill Advanced Functions
-- McGraw-Hill Calculus and Vectors
-- 历年大学入学考试真题
-
-## 班型人数
-- 小班：8-10人
-- 精品班：4-6人
-- 一对一：1人
-
-## 课时安排
-- 每周3小时
-- 一学期16周
-- 总计48课时
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-数学-数学竞赛课程$md$, $md$数学竞赛课程$md$, $md$# 数学竞赛课程
-
-## 课程名称
-数学竞赛培训
-
-## 适合对象
-7-12年级学生（根据竞赛级别分组）
-
-## 课程目标
-- 掌握各级别Waterloo CEMC数学竞赛的考点与技巧
-- 培养数学思维和创新能力
-- 提高解题速度和准确率
-- 历年真题精讲，了解出题规律
-- 赛前的系统复习与模拟训练
-
-## 课程大纲
-
-### 竞赛体系介绍
-| 竞赛名称 | 适用年级 | 比赛时间 | 课程安排 |
-|---------|---------|---------|---------|
-| Gauss | 7-8年级 | 5月 | 赛前8周 |
-| Pascal | 9年级 | 2月 | 赛前8周 |
-| Cayley | 10年级 | 2月 | 赛前8周 |
-| Fermat | 11年级 | 2月 | 赛前8周 |
-| Euclid | 12年级 | 4月 | 赛前8周 |
-
-### 第一模块：解题技巧训练（Week 1-3）
-- 竞赛数学思维入门
-- 常见解题策略
-- 快速计算技巧
-- 几何证明技巧
-
-### 第二模块：真题精讲（Week 4-6）
-- 历年真题分类讲解
-- 高频考点分析
-- 易错点分析
-- 难题突破
-
-### 第三模块：模拟考试（Week 7-8）
-- 全真模拟测试
-- 考试技巧训练
-- 时间管理
-- 心理调适
-
-## 教学方法
-- 历年真题精讲
-- 解题技巧专项训练
-- 模拟考试与点评
-- 分层教学，因材施教
-- 小组讨论与互助学习
-
-## 使用教材
-- 历年Waterloo CEMC竞赛真题集
-- 自编竞赛培训讲义
-- 竞赛辅导专用练习册
-
-## 班型人数
-- 小班：8-12人
-- 精品班：4-6人
-
-## 课时安排
-- 每周2小时
-- 赛前8周密集培训
-- 每年4月、11月开班
-- 总计16课时
-
-## 竞赛时间表
-- **2月竞赛**：Pascal/Cayley/Fermat（9-11年级）
-- **4月竞赛**：Euclid（12年级）
-- **5月竞赛**：Gauss（7-8年级）
-- **11月赛前班**：备考次年2月竞赛
-- **4月赛前班**：备考当年4月Euclid竞赛
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-法语-法语课程$md$, $md$法语课程$md$, $md$# 法语课程
-
-## 课程名称
-法语强化课程
-
-## 适合对象
-- 4-9年级学生
-- 法语零基础或基础薄弱的学生
-- 计划进入优质高中需要法语成绩的学生
-- 希望提升法语听说能力的华人孩子
-
-## 课程目标
-
-1. **语言基础**：掌握法语发音规则和基础语法
-2. **听说能力**：培养法语听力和口语表达能力
-3. **阅读理解**：建立法语阅读能力的基础
-4. **考试达标**：帮助学生在OSSLT法语和期末考试中取得好成绩
-5. **文化了解**：了解法语国家文化，增强学习兴趣
-
-## 课程大纲
-
-### 入门阶段（4-6年级）
-**语音入门**
-- 法语字母表与发音规则
-- 音素学习（元音、辅音、鼻音）
-- 拼读规则与发音技巧
-- 常见发音规则总结
-
-**基础词汇**
-- 数字1-100
-- 颜色、时间、日期
-- 家庭成员、教室用品
-- 动物、食物基础词汇
-
-**基础口语**
-- 问候与道别
-- 自我介绍
-- 表达喜好
-- 简单问路
-
-### 基础阶段（7-8年级）
-**语法入门**
-- 名词阴阳性
-- 冠词（定冠词、不定冠词）
-- 形容词配合
-- 主语人称代词
-- 动词变位（er动词）
-
-**动词时态**
-- 现在时（Présent）
-- 最近将来时（Futur proche）
-- 最近过去时（Passé récent）
-- 未完成过去时（Imparfait）
-
-**句型训练**
-- 陈述句与疑问句
-- 命令式
-- 否定句
-- 复合句入门
-
-### 进阶阶段（9年级）
-**综合语法**
-- 所有动词时态（现在、过去、将来）
-- 条件式与虚拟式入门
-- 直接宾语与间接宾语代词
-- 关系从句入门
-
-**阅读理解**
-- 短文阅读技巧
-- 关键词提取
-- 主旨大意理解
-- 细节信息定位
-
-**写作训练**
-- 句子写作
-- 段落组织
-- 书信/邮件格式
-- 描述文与叙事文
-
-**听说强化**
-- 听力理解训练
-- 口语表达流畅度
-- 语音语调纠正
-- 情景对话练习
-
-### 专项强化（针对考试）
-**OSSLT备考**
-- 阅读理解技巧
-- 新闻报道写作
-- 信息提取与总结
-- 语法与词汇强化
-
-**语法难点突破**
-- 阴阳性记忆技巧
-- 动词变位规律
-- 代词位置规则
-- 时态选择逻辑
-
-## 教学方法
-
-1. **趣味入门**：通过儿歌、游戏、动画激发兴趣
-2. **情景教学**：创设真实语言环境，模拟生活场景
-3. **听说领先**：大量听读输入，强调口语输出
-4. **语法整合**：将语法融入听说读写，而非孤立学习
-5. **对比教学**：对比英语和法语，帮助理解差异
-6. **文化融入**：介绍法国、魁北克文化，增强学习动力
-7. **纠错反馈**：及时纠正发音和语法错误
-8. **个性化练习**：根据学生水平布置差异化任务
-9. **家校配合**：提供课后复习资料和家长辅导指南
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-科学-高中科学课程-物理化学生物$md$, $md$高中科学课程（物理化学生物）$md$, $md$# 高中科学课程（物理化学生物）
-
-## 课程名称
-高中科学课程（物理、化学、生物）
-
-## 适合对象
-- 9-12年级高中生
-- 计划申请理工科、医学、生命科学方向的学生
-- 对科学感兴趣，希望打好基础的学生
-
-## 课程目标
-
-1. **知识体系构建**：系统学习物理、化学、生物三门自然科学的核心概念和原理
-2. **实验能力培养**：掌握科学实验的基本方法和数据分析技能
-3. **批判性思维**：培养科学探究精神和逻辑推理能力
-4. **升学衔接**：为AP课程和大学相关专业学习奠定基础
-5. **学科兴趣激发**：发现科学之美，培养终身学习的兴趣
-
-## 课程大纲
-
-### 9年级科学（科学入门）
-- **物理**：运动与力、能量转化、声光现象基础
-- **化学**：物质性质、元素周期表入门、化学反应初步
-- **生物**：细胞结构、生物分类、生态系统基础
-- **科学探究方法**：实验设计、数据记录与分析
-
-### 10年级科学（SNC2D学术型 / SNC2P应用型）
-- **物理**：光学（反射、折射）、电学基础、能量与效率
-- **化学**：原子结构、化学键、酸碱基础
-- **生物**：细胞分裂、遗传基础、新陈代谢
-- **科学应用**：科技与社会、环境科学
-
-### 11年级科学
-**物理SPH3U（学术型）**
-- 运动学（位移、速度、加速度）
-- 力与运动（牛顿定律）
-- 能量与波（机械波、声波）
-- 电场与磁场基础
-
-**物理SPH3C（应用型）**
-- 日常生活中的物理原理
-- 汽车物理（刹车距离、碰撞安全）
-- 能源利用与效率
-
-**化学SCH3U（学术型）**
-- 原子结构与周期律
-- 化学键与分子极性
-- 化学反应类型与计量
-- 酸碱平衡初步
-
-**化学SCH3C（应用型）**
-- 日常化学应用
-- 食品安全与化学
-- 环境保护中的化学
-
-**生物SBI3U**
-- 细胞结构与功能
-- 细胞呼吸与光合作用
-- 有丝分裂与减数分裂
-- 遗传规律与DNA
-
-### 12年级科学
-**物理SPH4U（学术型）**
-- 动力学（动量、角动量）
-- 能量与波（波动方程、声波）
-- 电场与电路
-- 磁场与电磁感应
-
-**物理SPH4C（应用型）**
-- 医学物理（X光、超声波）
-- 通信技术中的物理
-- 空间探索物理
-
-**化学SCH4U**
-- 有机化学（烃类、官能团）
-- 化学反应速率与平衡
-- 电化学（电池、电解）
-- 酸碱与缓冲体系
-
-**生物SBI4U**
-- 分子生物学（DNA、RNA、蛋白质合成）
-- 进化论
-- 种群生态学
-- 动物生理学
-
-### AP课程（可选进阶）
-**AP Physics 1/2/C**
-- AP Physics 1：力学、机械波
-- AP Physics 2：热力学、流体力学、电磁学
-- AP Physics C：微积分基础的力学与电磁学
-
-**AP Chemistry**
-- 原子结构与周期性
-- 化学键与分子几何
-- 动力学与热力学
-- 电化学与平衡
-
-**AP Biology**
-- 细胞生物学与代谢
-- 遗传与分子生物学
-- 进化与多样性
-- 生态学与行为学
-
-## 教学方法
-
-1. **概念讲解**：清晰阐释核心概念和原理，配合图示和动画
-2. **实验演示**：现场实验或视频演示，帮助理解抽象概念
-3. **问题导向**：通过实际问题激发思考，培养应用能力
-4. **小组探究**：合作实验项目，培养科学探究能力
-5. **思维导图**：梳理知识点之间的联系，构建知识网络
-6. **历年真题**：针对考试进行专项训练
-7. **个性化辅导**：根据学生水平调整教学进度和难度
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-科学-ap科学备考课程$md$, $md$AP科学备考课程$md$, $md$# AP科学备考课程
-
-## 课程名称
-AP科学备考课程
-
-## 适合对象
-- 10-12年级高中生
-- 计划申请美国/加拿大顶尖大学理工科专业
-- 已完成相应科目11年级课程的学生
-- 渴望获得AP学分以提前完成大学学业的学生
-
-## 课程目标
-
-1. **系统复习**：巩固AP考试涉及的所有核心知识点
-2. **考试技巧**：掌握AP选择题和自由应答的解题技巧
-3. **实验技能**：熟练掌握AP实验题的分析方法
-4. **时间管理**：提升考试时间分配能力
-5. **高分突破**：目标5分满分，获得大学学分认可
-
-## 课程大纲
-
-### AP Physics（物理）
-
-**AP Physics 1：代数基础**
-- 运动学（Kinematics）
-  - 一维和二维运动
-  - 位移、速度、加速度
-  - 自由落体与抛体运动
-- 动力学（Dynamics）
-  - 牛顿三定律
-  - 力的分析与受力图
-  - 斜面、弹簧、绳索问题
-- 圆周运动与引力
-  - 向心力
-  - 万有引力定律
-- 能量（Energy）
-  - 动能与势能
-  - 功和功率
-  - 能量守恒
-- 动量（Momentum）
-  - 动量守恒
-  - 碰撞分析
-- 机械波（Mechanical Waves）
-  - 波的传播
-  - 声波与共振
-
-**AP Physics 2：代数基础**
-- 流体力学（Fluid Mechanics）
-  - 密度与压强
-  - 伯努利方程
-- 热力学（Thermodynamics）
-  - 热力学三定律
-  - 热机与制冷机
-- 电磁学（Electricity & Magnetism）
-  - 电场与电势
-  - 电路分析
-  - 磁场与电磁感应
-- 光学（Optics）
-  - 反射与折射
-  - 干涉与衍射
-- 现代物理（Modern Physics）
-  - 量子力学入门
-  - 原子模型
-
-**AP Physics C：微积分基础**
-- 力学（Mechanics）
-  - 运动学与动力学（微积分形式）
-  - 功、能量、功率
-  - 粒子系统与动量
-  - 刚体旋转
-  - 振荡与万有引力
-- 电磁学（Electricity & Magnetism）
-  - 静电学（库仑定律、高斯定理）
-  - 电容与电介质
-  - 电路（RC、RL、LC电路）
-  - 磁场与电磁感应
-  - 麦克斯韦方程组
-
-### AP Chemistry（化学）
-
-**第一单元：原子结构与周期性**
-- 原子模型演进
-- 电子排布与能级
-- 元素周期律
-- 电离能与电子亲和能
-
-**第二单元：化学键与分子几何**
-- 离子键、共价键、金属键
-- 路易斯结构
-- VSEPR理论
-- 分子极性与偶极矩
-
-**第三单元：计量学与化学反应**
-- 摩尔概念与计量
-- 化学方程式配平
-- 反应类型（合成、分解、置换、燃烧）
-- 氧化还原反应
-
-**第四单元：化学反应速率**
-- 反应速率定义与测定
-- 碰撞理论与活化能
-- 影响速率的因素（浓度、温度、催化剂）
-- 反应级数与速率方程
-- 阿伦尼乌斯方程
-
-**第五单元：热力学**
-- 内能与焓
-- 热化学方程式
-- 盖斯定律
-- 熵与吉布斯自由能
-- 自发反应判断
-
-**第六单元：平衡**
-- 平衡常数与反应商
-- 勒夏特列原理
-- 酸碱平衡（pH计算）
-- 缓冲溶液
-- 溶解度平衡
-
-**第七单元：电化学**
-- 氧化还原反应
-- 电化学电池
-- 电解与电镀
-- 法拉第定律
-
-**第八单元：有机化学**
-- 烃类（烷、烯、炔、芳香烃）
-- 官能团与反应类型
-- 聚合物
-- 生物分子基础
-
-### AP Biology（生物）
-
-**第一单元：细胞生物学**
-- 细胞结构与功能
-- 细胞膜结构与运输
-- 细胞呼吸（有氧/无氧）
-- 光合作用
-- 酶与代谢
-
-**第二单元：遗传与分子生物学**
-- 有丝分裂与减数分裂
-- 孟德尔遗传
-- DNA复制与转录
-- 蛋白质合成（翻译）
-- 基因表达调控
-- 基因工程基础
-
-**第三单元：进化与多样性**
-- 达尔文进化论
-- 哈迪-温伯格平衡
-- 物种形成
-- 生命树与分类
-
-**第四单元：生态学**
-- 种群生态学
-- 群落生态学
-- 生态系统
-- 生物地球化学循环
-- 人类对环境的影响
-
-**第五单元：动物生理**
-- 消化系统
-- 循环系统
-- 呼吸系统
-- 免疫系统
-- 内分泌系统
-- 神经系统
-
-## 教学方法
-
-1. **知识框架梳理**：构建完整的学科知识体系
-2. **核心概念精讲**：深入讲解考试重点和难点
-3. **实验分析训练**：分析经典AP实验，培养实验题解题能力
-4. **真题实战演练**：大量练习历年AP真题
-5. **FRQ写作指导**：训练自由应答的写作技巧
-6. **时间模拟测试**：进行全真模拟考试
-7. **错题分析**：针对薄弱环节进行强化训练
-8. **公式/概念卡片**：制作记忆卡片方便复习
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-英语-esl英语强化课程$md$, $md$ESL英语强化课程$md$, $md$# ESL英语强化课程
-## ESL Intensive English Course
+We have established a complete **academic feedback mechanism** to regularly report students’ learning progress to parents. After each assessment, teachers will issue a detailed academic analysis report, covering the mastery of knowledge points, the development of study habits and suggestions for future improvement. We believe that education is a common undertaking between schools and families. Only through close cooperation between home and school can we create the best learning environment for children.
 
 ---
 
-### 适合对象
-- ESL学生（ESLBO-ESLDO级别）
-- 希望快速提升英语听说读写能力的国际学生
-- 准备进入北美主流学校的华人学生
-
-### 课程目标
-1. **快速提升听说能力** - 适应北美日常交流和课堂用语
-2. **建立学术词汇库** - 积累各学科基础学术词汇
-3. **强化阅读理解** - 能够独立阅读原版儿童/青少年读物
-4. **改善写作结构** - 针对华人学生写作薄弱点，进行系统性结构训练
-
-### 课程大纲
-
-| 周次 | 主题 | 内容 |
-|------|------|------|
-| 第1-2周 | 校园日常用语 | 课堂指令、老师同学交流、问问题、请求帮助 |
-| 第3-4周 | 社交对话 | 自我介绍、讨论爱好、表达观点、礼貌用语 |
-| 第5-6周 | 学术词汇入门 | 各学科基础词汇、词根词缀法、记忆技巧 |
-| 第7-8周 | 阅读理解 | 分级阅读材料、找出主旨、理解细节、推断意图 |
-| 第9-10周 | 写作结构训练 | 句子写作、段落结构、主题句与支撑句 |
-| 第11-12周 | 短文写作 | 叙述文写作、练习完整的三段式结构 |
-| 第13-14周 | 综合应用 | 演讲练习、小组讨论、项目展示 |
-| 第15-16周 | 复习与评估 | 综合测试、口语展示、写作作品集 |
-
-### 教学方法
-- **沉浸式教学** - 全英文课堂环境，帮助学生习惯英语思维
-- **情景对话** - 模拟真实北美校园和日常生活场景
-- **原版阅读** - 选用北美原版分级读物，提升阅读兴趣
-- **写作脚手架** - 针对华人学生薄弱点，提供写作模板和结构指导
-
-### 使用教材
-- Oxford Picture Dictionary（牛津图解词典）
-- Reading Explorer（阅读探索者）入门级
--北美中学 ESL 配套练习册
-
-### 班型人数
-- **6-8人小班**
-- 课时：每周2.5小时
-
----
-
-*注：具体教材和进度可能根据学生水平调整*
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-英语-osslt备考课程$md$, $md$OSSLT备考课程$md$, $md$# OSSLT备考课程
-## OSSLT Test Prep Course
-
----
-
-### 适合对象
-- 10年级学生
-- 需要通过安省高中英语统测（OSSLT）的学生
-- 英语基础较弱，需要系统复习的华人学生
-
-### 课程目标
-1. **通过OSSLT考试** - 确保学生顺利通过10年级英语统测
-2. **掌握阅读技巧** - 学会分析多种文体（新闻、说明文、文学作品）
-3. **强化写作能力** - 掌握新闻报道和观点文章的写作结构
-4. **积累高频词汇** - 记忆OSSLT常考学术词汇和短语
-5. **熟悉考试形式** - 通过历年真题模拟，建立考试信心
-
-### 课程大纲
-
-| 周次 | 主题 | 内容 |
-|------|------|------|
-| 第1周 | 考试概述 | OSSLT介绍、评分标准、各题型分析 |
-| 第2周 | 阅读技巧1 | 新闻文章结构、主旨大意、事实细节 |
-| 第3周 | 阅读技巧2 | 说明文/议论文阅读、推断作者观点 |
-| 第4周 | 阅读技巧3 | 文学作品片段、人物分析、情感理解 |
-| 第5周 | 写作1：新闻报道 | 新闻六要素、倒金字塔结构、写作要点 |
-| 第6周 | 写作2：观点文章 | 引言-正文-结论结构、论据组织 |
-| 第7周 | 词汇强化 | 高频学术词汇、词根记忆、语境理解 |
-| 第8周 | 模拟考试 | 完整真题演练、时间管理、查漏补缺 |
-
-### 教学方法
-- **真题训练** - 使用历年OSSLT真实考题
-- **技巧讲解** - 针对每种题型提供解题策略
-- **写作批改** - 逐篇批改，提供具体改进建议
-- **模拟考试** - 计时模拟，熟悉考试节奏
-
-### 使用教材
-- OSSLT官方指南（Official Guide）
-- 历年OSSLT真题集
-- 内部编写的针对性练习材料
-
-### 班型人数
-- **6-10人小班**
-- 课时：考前密集培训8周，每周2-3小时
-
----
-
-*注：建议10年级第一学期或考前2个月开始准备*
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-英语-高中英语阅读写作-grade-9-12$md$, $md$高中英语阅读写作（Grade 9-12）$md$, $md$# 高中英语阅读写作（Grade 9-12）
-## High School English Reading & Writing (Grade 9-12)
-
----
-
-### 适合对象
-- 9-12年级学生
-- 希望提升英语学术能力的学生
-- 为大学申请做准备的高中生
-
-### 课程目标
-1. **提升批判性阅读能力** - 能够分析文章结构、作者观点和论证逻辑
-2. **掌握学术写作规范** - 了解北美学术写作标准格式
-3. **熟练议论文写作** - 能够清晰表达观点并有效论证
-4. **掌握说明文写作** - 能够清晰解释和说明复杂概念
-5. **强化词汇和语法** - 积累学术词汇，提升句式多样性
-
-### 课程大纲
-
-| 年级 | 主题 | 内容 |
-|------|------|------|
-| Grade 9 | 基础巩固 | 段落写作、简单议论文、阅读技巧入门 |
-| Grade 10 | 技能提升 | 多段落议论文、比较对比写作、高级阅读理解 |
-| Grade 11 | 学术深化 | 批判性分析、文学评论、学术研究报告写作 |
-| Grade 12 | 大学预科 | 大学级别写作、论文写作、AP准备 |
-
-### 详细课程内容
-
-**阅读部分：**
-- 各类文体阅读（小说、散文、诗歌、戏剧、新闻、说明文）
-- 批判性分析技巧：识别作者立场、分析论证结构
-- 词汇积累：学术词汇、词根词缀、语境推断
-
-**写作部分：**
-- 段落结构：主题句、支撑句、结论句
-- 议论文写作：引言、正文（3个分论点）、结论
-- 说明文写作：定义、分类、因果、过程
-- 研究报告：资料收集、引用规范、论文格式
-
-### 教学方法
-- **北美标准教材** - 选用北美中学官方教材
-- **针对性强化** - 针对华人学生薄弱环节重点训练
-- **范文分析** - 学习优秀范文，拆解写作结构
-- **反复练习** - 多写多改，逐步提升
-
-### 使用教材
-- Pearson English Literature/Composition 教材
-- Holt McDougal Literature 系列
-- 内部补充练习材料
-
-### 班型人数
-- **6-10人小班**
-- 课时：每周2.5小时
-
----
-
-*注：可根据学生具体年级和水平调整教学内容*
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-英语-英语演讲辩论课程$md$, $md$英语演讲辩论课程$md$, $md$# 英语演讲辩论课程
-## Public Speaking & Debate Course
-
----
-
-### 适合对象
-- 6-12年级学生
-- 对演讲和辩论感兴趣的学生
-- 希望提升表达能力和逻辑思维的学生
-
-### 课程目标
-1. **掌握公共演讲技巧** - 克服紧张，建立自信
-2. **培养辩论逻辑思维** - 学会分析问题、组织论证
-3. **提升论据收集能力** - 学会查找、评估和使用证据
-4. **掌握演讲稿撰写** - 能够写出结构清晰、语言有力的演讲稿
-5. **参与比赛实战** - 为参加NSDA、NHSDLC等北美辩论联赛做准备
-
-### 课程大纲
-
-| 阶段 | 主题 | 内容 |
-|------|------|------|
-| 第一阶段 | 演讲基础 | 舞台表现、肢体语言、语音语调、眼神交流 |
-| 第二阶段 | 演讲类型 | 介绍性演讲、说服性演讲、演示演讲 |
-| 第三阶段 | 辩论入门 | 辩论术语、立论与驳论、逻辑谬误识别 |
-| 第四阶段 | 辩论技巧 | 论据收集、质询技巧、总结陈词 |
-| 第五阶段 | 模拟比赛 | 实战演练、录像复盘、改进建议 |
-| 第六阶段 | 比赛辅导 | NSDA/NHSDLC规则讲解、赛前准备 |
-
-### 详细课程内容
-
-**演讲部分：**
-- 开场与结尾技巧
-- 故事讲述方法
-- 说服心理学
-- 视觉辅助材料制作
-- 克服演讲焦虑
-
-**辩论部分：**
-- Value Debate（价值辩论）与 Policy Debate（政策辩论）
-- Lincoln-Douglas辩论制
-- Public Forum（公共论坛）辩论
-- 赛制规则详解
-- 反驳技巧
-
-### 教学方法
-- **实战演练** - 每节课都有演讲或辩论练习
-- **录像反馈** - 录制练习视频，仔细分析改进
-- **互评机制** - 学生相互点评，共同进步
-- **比赛辅导** - 提供比赛报名指导和带队参赛
-
-### 使用教材
-- 内部演讲辩论教材
-- NSDA官方指南
-- 经典辩论案例分析
-
-### 比赛机会
-- **NSDA** (National Speech & Debate Association)
-- **NHSDLC** (National High School Debate League of China)
-- 各类北美演讲辩论邀请赛
-
-### 班型人数
-- **6-12人小班**
-- 课时：每周2.5小时
-
----
-
-*注：可根据学生水平分组，高级班侧重比赛实战*
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-英语-ap英语课程$md$, $md$AP英语课程$md$, $md$# AP英语课程
+The five characteristics of Excellent Future Education are our persistence in the original intention of education and our commitment to every student. We believe that choosing an excellent future education is choosing a path that leads to academic success and personal growth.$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INSTITUTION_BRAND$md$),
+($md$curriculum-english-ap-english-course$md$, $md$AP English Course$md$, $md$# AP English Course
 ## AP English Language & AP English Literature
 
 ---
 
-### 适合对象
-- 11-12年级学生
-- 目标申请美国/加拿大顶尖大学的学生
-- 希望展示大学水平英语能力的学生
+### Suitable objects
+- Grade 11-12 students
+- Target students applying to top universities in the United States/Canada
+- Students who wish to demonstrate college-level English proficiency
 
-### 课程目标
-1. **AP考试高分** - 冲刺AP英语5分，为大学申请增加竞争力
-2. **大学写作准备** - 掌握北美大学学术论文写作规范
-3. **文学鉴赏能力** - 深入理解英美文学经典作品
-4. **批判性思维** - 提升分析文本和论证的能力
-5. **获取大学学分** - AP高分可换取大学学分，省时省钱
+### Course Objectives
+1. **AP Exam High Score** - Achieve 5 points in AP English to increase competitiveness in college applications
+2. **College Writing Preparation** - Master the academic writing standards of North American universities
+3. **Literary Appreciation Ability** - In-depth understanding of classic works of British and American literature
+4. **Critical Thinking** - Improve your ability to analyze text and arguments
+5. **Earn college credits** - High AP scores can be exchanged for college credits, saving time and money
 
-### 课程方向
+### Course Direction
 
-#### AP English Language（英语语言）
-侧重于分析性阅读和学术写作，培养学生在大学阶段所需的阅读和写作能力。
+#### AP English Language
+Focuses on analytical reading and academic writing to develop the reading and writing skills students will need at the college level.
 
-#### AP English Literature（英语文学）
-侧重于文学分析和鉴赏，深入研究英美文学经典作品。
+#### AP English Literature
+Focus on literary analysis and appreciation, and in-depth study of classic works of British and American literature.
 
-### 课程大纲
+### Course Outline
 
-**AP English Language：**
+**AP English Language:**
 
-| 单元 | 主题 | 内容 |
+| Unit | Topic | Content |
 |------|------|------|
-| 1 |  rhetoric分析 | 修辞手法识别、分析作者策略 |
-| 2 | 非虚构阅读 | 散文、演讲、评论文章分析 |
-| 3 | argument写作 | 构建有效论证、反驳技巧 |
-| 4 | synthesis综合 | 多文本综合分析论文 |
-| 5 | 风格分析 | 文体学、句式变化、措辞选择 |
-| 6 | 模拟考试 | 历年真题演练、答题策略 |
+| 1 | Rhetoric analysis | Identification of rhetorical techniques and analysis of author strategies |
+| 2 | Non-fiction reading | Analysis of essays, speeches, and critical articles |
+| 3 | argument writing | Constructing effective arguments and rebuttal skills |
+| 4 | synthesis | multi-text comprehensive analysis paper |
+| 5 | Style analysis | Stylistics, sentence variation, word choice |
+| 6 | Mock exam | Practice and answer strategies for past real questions |
 
-**AP English Literature：**
+**AP English Literature:**
 
-| 单元 | 主题 | 内容 |
+| Unit | Topic | Content |
 |------|------|------|
-| 1 | 诗歌鉴赏 | 诗歌形式、意象、修辞分析 |
-| 2 | 小说分析 | 叙事技巧、人物塑造、主题探讨 |
-| 3 | 戏剧研究 | 剧本结构、对话分析、舞台指示 |
-| 4 | 文学批评 | 各种批评理论应用 |
-| 5 | 论文写作 | 文学分析论文写作规范 |
-| 6 | 模拟考试 | 历年真题演练、答题策略 |
+| 1 | Poetry Appreciation | Poetry Form, Imagery, Rhetorical Analysis |
+| 2 | Novel analysis | Narrative techniques, character creation, theme discussion |
+| 3 | Drama Studies | Script structure, dialogue analysis, stage directions |
+| 4 | Literary criticism | Application of various critical theories |
+| 5 | Essay Writing | Literary Analysis Essay Writing Standards |
+| 6 | Mock exam | Practice and answer strategies for past real questions |
 
-### 教学方法
-- **精读经典作品** - 深入分析文学大师作品
-- **频繁写作练习** - 每两周一篇完整的分析论文
-- **AP真题训练** - 熟悉考试题型和时间要求
-- **个性化反馈** - 详细批改和指导改进
+### Teaching methods
+- **Intensive reading of classic works** - In-depth analysis of the works of literary masters
+- **Frequent Writing Practice** - A full analytical paper every two weeks
+- **AP real question training** - Familiar with exam question types and time requirements
+- **Personalized Feedback** - Detailed corrections and guidance for improvement
 
-### 使用教材
-- 巴朗AP英语语言与写作
-- 巴朗AP英语文学与写作
-- AP官方指定阅读书单：
-  - *The Great Gatsby*（《了不起的盖茨比》）
-  - *Hamlet*（《哈姆雷特》）
-  - *The Scarlet Letter*（《红字》）
-  - 各类诗歌选集
+### Use the textbook
+- Baron AP English Language and Composition
+- Baron AP English Literature and Composition
+- AP official designated reading list:
+  - *The Great Gatsby* ("The Great Gatsby")
+  - *Hamlet* ("Hamlet")
+  - *The Scarlet Letter* ("The Scarlet Letter")
+  - Various poetry anthologies
 
-### AP考试信息
+### AP exam information
 
-| 项目 | AP Language | AP Literature |
+| Projects | AP Language | AP Literature |
 |------|-------------|---------------|
-| 考试时间 | 12月/5月 | 12月/5月 |
-| 题型 | 选择题+写作 | 选择题+写作 |
-| 分数 | 1-5分 | 1-5分 |
-| 5分率 | 约10% | 约7% |
+| Examination time | December/May | December/May |
+| Question type | Multiple choice + writing | Multiple choice + writing |
+| Score | 1-5 points | 1-5 points |
+| 5 points rate | about 10% | about 7% |
 
-### 班型人数
-- **4-8人精品小班**
-- 课时：每周3小时
-
----
-
-*注：建议10年级开始准备，11年级参加考试*
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$课程体系-计算机-计算机科学课程$md$, $md$计算机科学课程$md$, $md$# 计算机科学课程
-
-## 课程名称
-计算机科学课程
-
-## 适合对象
-- 9-12年级高中生
-- 对编程感兴趣的学生
-- 计划申请计算机科学、工程、数学等相关专业
-- 希望通过竞赛提升背景的学生
-
-## 课程目标
-
-1. **编程基础**：掌握至少一种编程语言的基本语法
-2. **问题解决**：培养计算思维和算法设计能力
-3. **项目实践**：完成个人编程项目，积累作品集
-4. **竞赛准备**：为北美计算机竞赛做好准备
-5. **升学助力**：为AP计算机科学和大学课程打下基础
-
-## 课程大纲
-
-### 编程入门（9年级）
-**ICS3U课程内容**
-- 计算机科学基础
-  - 计算机系统组成
-  - 二进制与数据表示
-  - 算法基础
-- 编程基础（Python）
-  - 变量与数据类型
-  - 运算符与表达式
-  - 输入输出
-- 控制结构
-  - 条件语句（if/else）
-  - 循环（for/while）
-  - 嵌套结构
-- 函数
-  - 函数定义与调用
-  - 参数传递
-  - 返回值
-- 基础数据结构
-  - 列表（list）
-  - 字符串（string）
-  - 字典入门
-
-### 编程进阶（10年级）
-**ICS4U课程内容**
-- 面向对象编程
-  - 类与对象
-  - 封装与抽象
-  - 继承与多态
-- 高级数据结构
-  - 栈与队列
-  - 链表
-  - 树与图基础
-- 算法基础
-  - 排序算法（冒泡、选择、插入）
-  - 搜索算法（线性、二分）
-  - 递归基础
-- 文件操作
-  - 读写文本文件
-  - 数据解析
-- 项目开发
-  - 团队协作
-  - 版本控制基础
-
-### AP Computer Science A（11-12年级）
-**Java编程**
-- Java语言基础
-  - 数据类型与变量
-  - 运算符
-  - 控制结构
-- 面向对象编程
-  - 类设计
-  - 继承层次
-  - 多态与接口
-- 数据结构
-  - ArrayList
-  - 2D数组
-  - 排序与搜索
-- 算法分析
-  - 时间复杂度
-  - 空间复杂度
-- 递归
-  - 递归思想
-  - 递归应用
-- 模拟与设计
-  - AP-style编程题
-  - 案例分析
-
-### 竞赛辅导课程
-**Beaver Computing Challenge (BCC)**
-- 比赛介绍与题型分析
-- 逻辑推理问题
-- 基础编程思维
-- 图形与模式识别
-- 简单算法应用
-- 历年真题练习
-
-**Canadian Computing Competition (CCC)**
-- 竞赛级别与要求
-- 基础算法
-  - 基础数学运算
-  - 字符串处理
-  - 数组操作
-- 进阶算法
-  - 排序与搜索
-  - 贪心算法
-  - 动态规划入门
-  - 图论基础
-- 竞赛真题训练
-- 编程技巧与优化
-
-### 附加内容
-**Python应用方向**
-- 数据分析入门（Pandas、NumPy）
-- 网页爬虫基础
-- 简单游戏开发（Pygame）
-
-**计算机科学拓展**
-- 计算机历史与发展
-- 人工智能入门
-- 网络安全基础
-- 职业发展与行业介绍
-
-## 教学方法
-
-1. **代码先行**：从第一堂课开始动手编程
-2. **项目驱动**：通过完成项目来学习概念
-3. **分步讲解**：复杂问题拆解为简单步骤
-4. **对比学习**：对比不同语言的异同
-5. **算法可视化**：使用工具展示算法过程
-6. **竞赛真题**：大量练习历年竞赛题目
-7. **代码审查**：互相review代码，培养好习惯
-8. **作品集建设**：保存优秀项目作为升学素材
-9. **个性化辅导**：根据学生进度调整教学内容
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
-($md$师资信息-师资团队整体介绍$md$, $md$师资团队整体介绍$md$, $md$# 师资团队整体介绍
-
-卓越未来教育拥有一支高质量的教师团队。
-
-## 团队构成
-
-- **全职教师**：70%
-- **兼职教师**：30%
-
-## 学历背景
-
-- 所有教师均拥有本科及以上学历
-- 60% 拥有硕士及以上学位
-- 30% 的教师拥有 OCT（安省教师学院）认证
-
-## 教学经验
-
-- 教学团队平均教龄 **8年**
-- 所有教师均熟悉安省课纲和本地学校考试评分标准
-
-## 教学质量保障
-
-- 定期进行教研活动
-- 定期集体备课
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
-($md$价格缴费-优惠政策$md$, $md$优惠政策$md$, $md$# 优惠政策
-
-## 1. 多科联报折扣
-
-| 报名科目数 | 折扣 |
-|-----------|------|
-| 2科 | 95折 |
-| 3科 | 9折 |
-| 4科及以上 | 85折 |
-
-## 2. 兄弟姐妹同时报名
-
-兄弟姐妹同时报名，每人享受额外 **95折** 优惠。
-
-## 3. 老带新奖励
-
-推荐新学生成功报名，推荐人和新学生双方各获得 **$50 加币** 学费抵扣。
-
-## 4. 早鸟优惠
-
-开课前 **2周** 报名享受 **95折** 优惠。
-
-## 5. 全年一次性缴纳
-
-一次性缴纳全年学费，享受 **9折** 优惠。
+### Class size
+- **Excellent small class of 4-8 people**
+- Lesson hours: 3 hours per week
 
 ---
 
-*优惠政策可叠加使用，具体请联系客服咨询*
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$PRICING_PAYMENT$md$),
-($md$价格缴费-发票与税务$md$, $md$发票与税务$md$, $md$# 发票与税务
-
-## 收据提供
-
-我们为每位学生提供正式的收据，用于财务记录和税务申报。
-
-## T2202 教育抵税表格
-
-作为注册的正规教育机构，我们可为学生提供 **T2202 教育抵税表格**。
-
-## 加拿大教育税务抵免
-
-本机构为加拿大注册教育机构（Registered Education Institution），学员缴纳的学费可用于加拿大教育税务抵免：
-
-- **联邦教育抵免** - Federal Education Amount
-- **省级教育抵免** - Provincial Education Amount
-
-请咨询专业税务顾问了解具体抵免额度。
+*Note: It is recommended to start preparation in 10th grade and take the exam in 11th grade*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-english-english-speech-and-debate-course$md$, $md$English speech and debate course$md$, $md$#English speech and debate course
+## Public Speaking & Debate Course
 
 ---
 
-*税务信息仅供参考，具体以加拿大税务局（ CRA ）最新政策为准*
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$PRICING_PAYMENT$md$),
-($md$价格缴费-缴费方式$md$, $md$缴费方式$md$, $md$# 缴费方式
-
-## 可接受的支付方式
-
-我们提供多种灵活的支付方式：
-
-- **e-Transfer** - 电子转账
-- **信用卡** - Visa / MasterCard
-- **Debit卡** - 借记卡
-- **现金**
-- **支票**
-
-## 分期付款
-
-支持分期付款，最长可分 **3期**。
-
----
-
-*如需分期付款，请提前与工作人员沟通确认*
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$PRICING_PAYMENT$md$),
-($md$价格缴费-课程定价标准$md$, $md$课程定价标准$md$, $md$# 课程定价标准
-
-## 课程类型及收费标准
-
-| 课程类型 | 班级人数 | 收费标准（每小时） |
-|---------|---------|-------------------|
-| 小班课 | 6-8人 | $35-45 加币 |
-| 精品小班 | 4-6人 | $50-60 加币 |
-| 一对一辅导 | 1人 | $80-100 加币 |
-| 竞赛辅导 | 1-2人 | $50-70 加币 |
-
-## 缴费优惠
-
-按学期缴费可享受额外优惠，具体请参阅《优惠政策》文档。
-
----
-
-*最终解释权归机构所有*
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$PRICING_PAYMENT$md$),
-($md$价格缴费-退费政策$md$, $md$退费政策$md$, $md$# 退费政策
-
-## 退费标准
-
-| 退费时间节点 | 退费比例 |
-|-------------|---------|
-| 开课前 | 全额退费 |
-| 开课后 7天内 | 退还 70% |
-| 开课后 14天内 | 退还 50% |
-| 开课 14天后 | 不予退费 |
-
-## 费用计算说明
-
-- 已上课时按**实际课时**计算扣费
-- 教材费、管理费等其他费用按实际情况处理
-
----
-
-*退费申请需提供有效身份证明，退费将在 2-4 周内完成*
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$PRICING_PAYMENT$md$),
-($md$教学管理-上课纪律与要求$md$, $md$上课纪律与要求$md$, $md$# 上课纪律与要求
-
-## 准时到校
-
-- 学生应准时到校上课
-- 迟到超过 15 分钟者，**不允许进入教室**，需另行安排补课
-
-## 课堂纪律
-
-- 课堂上禁止使用手机（除非教学需要）
-- 保持课堂安静，尊重老师和同学
-- 积极发言，参与课堂讨论
-
-## 学习用品
-
-- 学生需携带学习用品和教材
-- 未带教材者需提前与老师沟通
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$TEACHING_OPS$md$),
-($md$教学管理-作业与评估$md$, $md$作业与评估$md$, $md$# 作业与评估
-
-## 作业布置
-
-- 每节课后老师会布置适量作业
-- 作业内容针对当节课所学知识点进行巩固
-
-## 作业提交
-
-- 学生需在**下次课前**提交作业
-- 未按时提交作业将影响平时成绩
-
-## 作业批改与反馈
-
-- 老师批改作业后会返还给学生
-- 老师会提供详细的作业反馈，帮助学生了解自己的不足之处
-
-## 定期测验
-
-- 每月进行一次小测验
-- 测验成绩纳入平时评估体系
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$TEACHING_OPS$md$),
-($md$教学管理-教学进度同步$md$, $md$教学进度同步$md$, $md$# 教学进度同步
-
-## 教学模式
-
-本中心提供三种教学模式，家长可根据孩子需求选择合适的班级：
-
-### 1. 同步学校进度
-
-- 巩固当周学校所学内容
-- 配合学校教学节奏，帮助学生夯实基础
-
-### 2. 预习模式
-
-- 提前学习学校即将教授的内容
-- 让学生在新课到来时更有信心
-
-### 3. 竞赛模式
-
-- 针对各类竞赛进行专项训练
-- 强化解题技巧和思维能力的培养
-
-## 班级选择
-
-- 家长可根据孩子的学习目标和需求选择不同模式的班级
-- 如需调整教学模式，可与老师沟通换班
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$TEACHING_OPS$md$),
-($md$教学管理-测验与考试政策$md$, $md$测验与考试政策$md$, $md$# 测验与考试政策
-
-## 大考安排
-
-- 每学期进行**期中**和**期末**各一次大考
-- 大考成绩占学期总成绩的重要比重
-
-## 竞赛模拟考试
-
-- 竞赛前安排专门的模拟考试
-- 帮助学生熟悉竞赛题型和考试节奏
-
-## 成绩反馈
-
-- 考试成绩将在**一周内**反馈给家长
-- 家长可通过微信或电话查询学生成绩
-
-## 试卷分析
-
-- 家长可预约老师进行**单独试卷分析**
-- 老师会根据学生答题情况提供针对性的学习建议
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$TEACHING_OPS$md$),
-($md$教学管理-请假与补课政策$md$, $md$请假与补课政策$md$, $md$# 请假与补课政策
-
-## 请假规定
-
-- **提前通知**：请假需提前 24 小时通知老师或前台
-- **请假方式**：可通过微信、电话或前台登记等方式请假
-
-## 补课安排
-
-- 学生请假后，可调到同水平其他班级进行补课
-- 如无法安排补课时，学生可观看课程录播进行自学
-
-## 请假次数限制
-
-- 每学期最多请假 **3 次**
-- 超过次数将影响学期评估成绩
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$TEACHING_OPS$md$),
-($md$家校沟通-学情报告$md$, $md$学情报告$md$, $md$# 学情报告
-
-## 月度报告
-
-每月发送一次，内容包括：
-
-- 出勤率
-- 作业完成情况
-- 测验成绩
-- 老师评语
-
-## 学期报告
-
-期中及期末各发送一次详细报告，内容包括：
-
-- 学习进步点
-- 待提高点
-- 下阶段目标
-
----
-
-> 📊 学期报告将根据孩子的综合表现进行个性化分析，帮助家长更好地了解孩子的学习状况。
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$HOME_SCHOOL_COMMS$md$),
-($md$家校沟通-家长会安排$md$, $md$家长会安排$md$, $md$# 家长会安排
-
-## 会议时间
-
-- **学期中家长会**：每年 11 月
-- **学期末家长会**：每年 3 月
-
-## 会议形式
-
-线下或线上举行（具体形式另行通知）
-
-## 会议内容
-
-- 学期总结
-- 孩子表现分析
-- 下阶段规划
-
-## 单独面谈
-
-家长可预约与老师单独面谈，深入交流孩子的具体情况。
-
----
-
-> 📅 请关注班级群内的具体会议通知及预约链接。
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$HOME_SCHOOL_COMMS$md$),
-($md$家校沟通-家长参与$md$, $md$家长参与$md$, $md$# 家长参与
-
-## 开放日
-
-每学期举办一次，家长可进入校园旁听课程，了解孩子在校学习情况。
-
-## 家长讲座
-
-定期举办教育主题分享会，邀请教育专家或资深教师为家长提供育儿知识和教育建议。
-
-## 志愿者
-
-欢迎各位家长积极参与学校活动组织，贡献您的力量和时间，共同为孩子们创造更好的学习环境。
-
----
-
-> 🤝 感谢您对学校工作的支持与参与！
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$HOME_SCHOOL_COMMS$md$),
-($md$家校沟通-日常沟通渠道$md$, $md$日常沟通渠道$md$, $md$# 日常沟通渠道
-
-## 班级微信群
-
-- **群组设置**：每班一个专属班级微信群
-- **群内成员**：班主任 + 任课老师 + 助教 + 家长
-- **发布内容**：
-  - 课堂小结
-  - 作业提醒
-  - 活动通知
-- **紧急联系**：如有紧急情况，请直接联系前台
-
----
-
-> 💡 建议家长每天查看群消息，以免错过重要通知。
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$HOME_SCHOOL_COMMS$md$),
-($md$家校沟通-紧急情况处理$md$, $md$紧急情况处理$md$, $md$# 紧急情况处理
-
-## 孩子身体不适
-
-- 立即通知家长接回孩子
-- 必要时协助安排就医
-
-## 受伤情况
-
-- 第一时间送医
-- 立即通知家长
-
-## 行为问题
-
-- 及时与家长沟通
-- 共同商讨解决方案
-
----
-
-> 🚨 如遇紧急情况，请保持冷静，配合学校做好相关处理工作。
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$HOME_SCHOOL_COMMS$md$),
-($md$安省教育-ap与ib体系介绍$md$, $md$AP与IB体系介绍$md$, $md$# AP与IB体系介绍
-
-## AP课程体系
-
-### 什么是AP？
-- **全称**：Advanced Placement（大学先修课程）
-- **主办方**：College Board（美国大学理事会）
-- **目的**：让高中生提前体验大学课程
-
-### AP课程特点
-- 高中阶段修读大学难度课程
-- 每年5月全球统一考试
-- 评分标准：1-5分
-- 4分以上可换大学学分（具体由各大学决定）
-
-### AP考试评分
-
-| 分数 | 含义 | 大学学分认可 |
-|------|------|--------------|
-| 5 | 优秀 | ✓ 绝大多数学校认可 |
-| 4 | 良好 | ✓ 大多数学校认可 |
-| 3 | 及格 | △ 部分学校认可 |
-| 2 | 不及格 | ✗ 通常不认可 |
-| 1 | 极差 | ✗ 不认可 |
-
-### 热门AP科目
-- AP Calculus AB/BC（微积分）
-- AP Physics（物理）
-- AP Chemistry（化学）
-- AP Biology（生物）
-- AP Computer Science（计算机）
-- AP English Literature（英语文学）
-- AP History（历史）
-- AP Economics（经济）
-
-### AP对大学申请的价值
-- 展示学术挑战精神
-- 可换取大学学分，省钱省时
-- 提升大学申请竞争力
-
----
-
-## IB课程体系
-
-### 什么是IB？
-- **全称**：International Baccalaureate（国际文凭课程）
-- **主办方**：IBO（International Baccalaureate Organization）
-- **总部**：瑞士日内瓦
-
-### IB课程特点
-- 完整的两年制高中项目（DP）
-- 涵盖6大学科组
-- 包含EE（拓展论文）+ CAS（创造、行动、服务）
-- 全球统一评估
-
-### IB课程分类
-
-| 层级 | 年级 | 说明 |
+### Suitable objects
+- Students in grades 6-12
+- Students interested in speech and debate
+- Students who want to improve their expression skills and logical thinking
+
+### Course Objectives
+1. **Master Public Speaking Skills** - Overcome Nervousness and Build Confidence
+2. **Cultivation of logical thinking in debate** - Learn to analyze problems and organize arguments
+3. **Improve evidence collection skills** - Learn to find, evaluate and use evidence
+4. **Master speech writing** - Ability to write speeches with clear structure and powerful language
+5. **Participate in actual competitions** - Prepare to participate in North American debate leagues such as NSDA and NHSDLC
+
+### Course Outline
+
+| Stage | Topic | Content |
 |------|------|------|
-| PYP | 1-5年级 | 小学项目 |
-| MYP | 6-10年级 | 中学项目 |
-| DP | 11-12年级 | 文凭项目 |
+| Stage 1 | Basics of Speech | Stage presence, body language, voice and intonation, eye contact |
+| Stage 2 | Speech Types | Introductory Speech, Persuasive Speech, Demonstration Speech |
+| The third stage | Introduction to debate | Debate terminology, argumentation and refutation, identification of logical fallacies |
+| Stage 4 | Debating skills | Argument collection, questioning skills, concluding remarks |
+| Stage 5 | Simulation competition | Actual drills, video review, improvement suggestions |
+| Stage Six | Competition Counseling | NSDA/NHSDLC Rules Explanation, Pre-match Preparation |
 
-### IB评分体系
-- 每门课程最高7分
-- EE和CAS最高3分
-- 总分最高45分
-- 24分为合格线
-- 30+分可申请顶尖大学
+### Detailed course content
 
-### IB课程6大学科组
-1. 语言与文学
-2. 语言习得
-3. 个人与社会
-4. 科学
-5. 数学
-6. 艺术
+**Speech part:**
+- Opening and ending techniques
+-Story telling method
+- Psychology of Persuasion
+- Production of visual aids
+- Overcome speaking anxiety
 
----
+**Debate Section:**
+- Value Debate and Policy Debate
+-Lincoln-Douglas debate system
+- Public Forum Debate
+- Detailed explanation of competition rules
+- Refutation skills
 
-## 多伦多地区AP/IB学校
+### Teaching methods
+- **Practical Exercises** - Every lesson has speech or debate exercises
+- **Video Feedback** - Record practice videos and carefully analyze improvements
+- **Mutual evaluation mechanism** - students comment on each other and make progress together
+- **Competition Counseling** - Provide competition registration guidance and lead teams to participate in competitions
 
-### 提供AP课程的高中
-- **Bayview Secondary School**（约克区）
-- **St. Robert Catholic High School**（约克区）
-- **Earl Haig Secondary School**（多伦多公校）
-- **Unionville High School**（约克区）
-- **Markville Secondary School**（约克区）
+### Use the textbook
+- Internal speech and debate teaching materials
+- NSDA Official Guide
+- Analysis of classic debate cases
 
-### 提供IB课程的高中
-- **Bayview Secondary School**（IB PYP, MYP, DP）
-- **St. Michael's College School**（IB DP）
-- **Upper Canada College**（IB DP，私立）
-- **Lakefield College School**（IB DP，私立）
-- **Toronto French School**（IB DP）
+### Competition opportunities
+- **NSDA** (National Speech & Debate Association)
+- **NHSDLC** (National High School Debate League of China)
+- Various North American Speech and Debate Invitational Competitions
 
-### AP vs IB 对比
-
-| 对比项 | AP | IB |
-|--------|----|----|
-| 课程长度 | 1年/1学期 | 2年完整项目 |
-| 考试 | 每年5月 | 两年后统考 |
-| 学分转换 | 4分以上 | 5分以上 |
-| 综合要求 | 灵活 | EE+CAS+TOK |
-| 学费 | 较低 | 较高 |
+### Class size
+- **Small classes of 6-12 people**
+- Lesson hours: 2.5 hours per week
 
 ---
 
-## 选课建议
-
-### 适合AP的学生
-- 学术能力强
-- 有特定科目兴趣
-- 想提前换学分
-- 不想受IB严格框架限制
-
-### 适合IB的学生
-- 综合能力强
-- 追求全面教育
-- 英语能力强
-- 时间管理能力强
-- 目标是顶尖大学
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
-($md$安省教育-eqao省考$md$, $md$EQAO省考$md$, $md$# EQAO省考
-
-## 什么是EQAO？
-
-Education Quality and Accountability Office (EQAO) 是安大略省教育质量评估办公室，负责全省统一评估测试。
-
-### 评估目的
-- 衡量学生学术水平
-- 评估学校和教育系统表现
-- 为教育政策提供数据支持
+*Note: Students can be divided into groups according to their level. Advanced classes focus on actual competition*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-english-esl-intensive-english-course$md$, $md$ESL English Intensive Course$md$, $md$#ESL English Intensive Course
+##ESL Intensive English Course
 
 ---
 
-## 各年级考试详情
+### Suitable objects
+- ESL students (ESLBO-ESLDO levels)
+- International students who want to quickly improve their English listening, speaking, reading and writing skills
+- Chinese students preparing to enter mainstream schools in North America
 
-### 3年级省考
+### Course Objectives
+1. **Quickly improve listening and speaking skills** - adapted to daily communication and classroom language in North America
+2. **Build an academic vocabulary library** - Accumulate basic academic vocabulary in various subjects
+3. **Strengthened Reading Comprehension** - Able to read original children's/young adult books independently
+4. **Improve writing structure** - Carry out systematic structural training targeting Chinese students’ writing weaknesses
 
-| 项目 | 内容 |
+### Course Outline
+
+| Week | Topic | Content |
+|------|------|------|
+| Week 1-2 | Daily campus language | Classroom instructions, communication between teachers and classmates, asking questions, and requesting help |
+| Week 3-4 | Social Conversation | Self-introduction, discussion of hobbies, expression of opinions, polite expressions |
+| Week 5-6 | Introduction to academic vocabulary | Basic vocabulary of each subject, root affixation, and memory skills |
+| Week 7-8 | Reading Comprehension | Graded reading materials, finding the main idea, understanding details, and inferring intentions |
+| Week 9-10 | Writing structure training | Sentence writing, paragraph structure, topic sentences and supporting sentences |
+| Week 11-12 | Essay writing | Narrative writing, practicing a complete three-paragraph structure |
+| Week 13-14 | Comprehensive application | Speech practice, group discussion, project presentation |
+| Week 15-16 | Review and Assessment | Comprehensive Test, Speaking Presentation, Writing Portfolio |
+
+### Teaching methods
+- **Immersive Teaching** - An all-English classroom environment to help students get used to English thinking
+- **Situational dialogue** - simulates real North American campus and daily life scenes
+- **Original Reading** - Choose original graded reading materials from North America to enhance your reading interest.
+- **Writing Scaffolding** - Provide writing templates and structural guidance for Chinese students’ weak points
+
+### Use the textbook
+- Oxford Picture Dictionary
+- Reading Explorer entry level
+-North American middle school ESL supporting exercise book
+
+### Class size
+- **Small classes of 6-8 people**
+- Lesson hours: 2.5 hours per week
+
+---
+
+*Note: Specific teaching materials and progress may be adjusted according to student level*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-english-high-school-english-reading-and-writing-grade-9-12$md$, $md$High School English Reading and Writing (Grade 9-12)$md$, $md$# High School English Reading and Writing (Grade 9-12)
+## High School English Reading & Writing (Grade 9-12)
+
+---
+
+### Suitable objects
+- Grades 9-12
+- Students who want to improve their English academic skills
+- High school students preparing for college applications
+
+### Course Objectives
+1. **Improve critical reading skills** - be able to analyze the structure of the article, the author's point of view and the logic of argument
+2. **Master academic writing standards** - Understand the standard format of North American academic writing
+3. **Proficient in argumentative writing** - Able to express opinions clearly and argue effectively
+4. **Master expository writing** - Ability to clearly explain and illustrate complex concepts
+5. **Strengthen Vocabulary and Grammar** - Accumulate academic vocabulary and improve the diversity of sentence patterns
+
+### Course Outline
+
+| Grade | Topic | Content |
+|------|------|------|
+| Grade 9 | Basic consolidation | Paragraph writing, simple argumentative essays, introduction to reading skills |
+| Grade 10 | Skill improvement | Multi-paragraph argumentative essay, comparison and contrast writing, advanced reading comprehension |
+| Grade 11 | Academic deepening | Critical analysis, literary criticism, academic research report writing |
+| Grade 12 | College Preparatory | College-Level Writing, Essay Writing, AP Preparation |
+
+### Detailed course content
+
+**Reading Section:**
+- Reading in various genres (novels, essays, poetry, drama, news, expository texts)
+- Critical analysis skills: identifying the author’s position and analyzing argument structure
+- Vocabulary accumulation: academic vocabulary, root affixes, contextual inference
+
+**Writing Section:**
+- Paragraph structure: topic sentence, supporting sentence, concluding sentence
+- Argumentative essay writing: introduction, body (3 sub-arguments), conclusion
+- Expository writing: definition, classification, cause and effect, process
+- Research report: data collection, citation standards, paper format
+
+### Teaching methods
+- **North American Standard Textbooks** - Use official North American middle school textbooks
+- **Targeted Strengthening** - Focused training on the weak areas of Chinese students
+- **Sample Essay Analysis** - Learn excellent essays and break down the writing structure
+- **Practice repeatedly** - Write more and revise more, and gradually improve
+
+### Use the textbook
+- Pearson English Literature/Composition textbook
+- Holt McDougal Literature Series
+- Internal supplementary practice materials
+
+### Class size
+- **Small classes of 6-10 people**
+- Lesson hours: 2.5 hours per week
+
+---
+
+*Note: The teaching content can be adjusted according to the specific grade and level of the students*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-english-osslt-exam-preparation-course$md$, $md$OSSLT preparation course$md$, $md$#OSSLT preparation course
+## OSSLT Test Prep Course
+
+---
+
+### Suitable objects
+- Grade 10 students
+- Students who need to pass the Ontario High School English Test (OSSLT)
+- Chinese students with weak English foundation who need systematic review
+
+### Course Objectives
+1. **Pass the OSSLT test** - Ensure that students successfully pass the 10th grade English unified test
+2. **Master reading skills** - Learn to analyze various literary styles (news, expository texts, literary works)
+3. **Strengthen writing skills** - Master the writing structure of news reports and opinion articles
+4. **Accumulate high-frequency vocabulary** - Memorize OSSLT frequently tested academic vocabulary and phrases
+5. **Familiar with the exam format** - Build exam confidence through simulations of past papers
+
+### Course Outline
+
+| Week | Topic | Content |
+|------|------|------|
+| Week 1 | Exam overview | OSSLT introduction, scoring standards, analysis of each question type |
+| Week 2 | Reading Skills 1 | News article structure, main idea, factual details |
+| Week 3 | Reading Skills 2 | Reading expository/argumentative essays and inferring the author’s point of view |
+| Week 4 | Reading Skills 3 | Fragments of literary works, character analysis, emotional understanding |
+| Week 5 | Writing 1: News Report | Six elements of news, inverted pyramid structure, writing points |
+| Week 6 | Writing 2: Opinion Article | Introduction-Text-Conclusion Structure, Argument Organization |
+| Week 7 | Vocabulary strengthening | High-frequency academic vocabulary, root word memory, and context understanding |
+| Week 8 | Mock exam | Complete practice of real questions, time management, checking and filling in gaps |
+
+### Teaching methods
+- **Real test questions training** - Use real OSSLT test questions from past years
+- **Technical Explanation** - Provide problem-solving strategies for each question type
+- **Writing Correction** - Correct each article and provide specific suggestions for improvement
+- **Mock Exam** - Timed simulation to familiarize yourself with the exam rhythm
+
+### Use the textbook
+- OSSLT Official Guide (Official Guide)
+- Collection of past OSSLT exam questions
+- Targeted practice materials written in-house
+
+### Class size
+- **Small classes of 6-10 people**
+- Class hours: 8 weeks of intensive pre-examination training, 2-3 hours per week
+
+---
+
+*Note: It is recommended to start preparation in the first semester of Grade 10 or 2 months before the exam*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-history-ap-united-states-history-ap-us-history$md$, $md$AP US History$md$, $md$#AP US History
+
+## Course name
+**AP US History** - College-level United States History
+
+## Suitable for objects
+- Grade 11-12 students
+- Students who plan to apply to top universities in the United States
+- Students interested in American history and political institutions
+- Students with strong writing and analytical skills
+
+## Course Objectives
+1. **General American History** - Master the complete historical context from the colonial period to modern America
+2. **Historical data analysis skills** - Learn to analyze and interpret various historical documents
+3. **Argument Writing Skills** - Master AP style history essay writing
+4. **Understanding the American System** - Understand the evolution of the American political, economic, and social systems
+5. **Critical Thinking** - Analyze multiple interpretations and contemporary significance of historical events
+
+## Course Outline
+
+### Unit 1: Colonial Period (1491-1754)
+- Aboriginal societies and pre-European colonial America
+- Spanish Colonization and New Spain
+- British Colonies: Virginia, Massachusetts
+- Colonial society and economy
+- Colonial resistance and domination
+
+### Unit 2: Revolution and Early America (1754-1800)
+- The Seven Years' War and Colonial Relations
+- The War of Independence: Causes and Progress
+- Articles of Confederation and the Constitution
+- The Jeffersonian Era and the Early Republic
+
+### Unit 3: Expansion and Schism (1800-1861)
+- Territorial expansion and westward movement
+- Jacksonian Democracy and Political Change
+- Slavery and the Abolitionist Movement
+- Conflict and division between North and South
+
+### Unit 4: Civil War and Reconstruction (1861-1877)
+-The causes and process of the Civil War
+-Lincoln and the War Measures
+- The Reconstruction Period: Achievements and Failures
+- Industrialization and the Gilded Age
+
+### Unit 5: Progressive Era to the Great Depression (1877-1945)
+- Progressive movements and reforms
+- World War I and Isolationism
+-The Great Depression and the New Deal
+- World War II and the Rise of the United States
+
+### Unit 6: Cold War and Modern Times (1945-present)
+- The Cold War and American Hegemony
+- Civil Rights Movement and Social Change
+- The Vietnam War and the Anti-War Movement
+- Watergate and contemporary politics
+- Globalization and contemporary challenges
+
+### Nine historical themes
+1. American Identity and Diversity
+2. Political and Civil Rights
+3. Labor and economic transformation
+4. United States and World Affairs
+5. Immigration and colonization
+6. Race and Ethnic Relations
+7. Religion and Secularism
+8. Geography and Environment
+9. Gender and family
+
+## Teaching methods
+1. **DBQ Training** - Practice document-based questions every week
+2. **LEQ Writing** - Long Essay Question Training
+3. **Historical Reading** - Analyze original documents, speeches, comics, etc.
+4. **Timeline Project** - Create a timeline of key events
+5. **Historical Debate** - Simulate the decision-making of historical figures
+
+## AP exam preparation
+### Exam structure
+| Part | Type | Title | Time |
+|------|------|------|------|
+| Section I Part A | Multiple choice questions | 55 questions | 55 minutes |
+| Section I Part B | Short Answer SAQ | 3 questions | 40 minutes |
+| Section II Part A | DBQ | 1 question | 60 minutes |
+| Section II Part B | Long Essay LEQ | 1 question | 40 minutes |
+
+### Scoring criteria
+- Multiple choice questions: 55 questions × 1 point
+- SAQ: 3 questions × 3 points
+- DBQ: 7-point scale
+- LEQ: 6-point scale
+
+## Evaluation method
+| Assessment Type | Proportion | Description |
+|---------|------|------|
+| Class participation | 10% | Discussion and activity participation |
+| DBQ/LEQ | 30% | Writing skills |
+| Thesis Project | 25% | Research and Analysis |
+| Unit Test | 20% | Knowledge Mastery |
+| Mock exam | 15% | AP practical drill |
+
+## Special instructions
+- AP US History is an important AP subject for American university applications
+- The 5-point rate is about 10-12%, so sufficient preparation is required
+- It is recommended to start preparation in 10th grade and take the exam in 11th grade
+
+---
+*AP US History - Official AP Course from the College Board*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-history-apworld-history-ap-world-history$md$, $md$AP World History$md$, $md$# AP World History
+
+## Course name
+**AP World History: Modern** - College-level modern world history
+
+## Suitable for objects
+- Grades 10-12 students
+- Students who are capable of learning and willing to accept challenges
+- High school students who plan to apply to American universities
+- Students with a strong interest in global history
+
+## Course Objectives
+1. **Global Historical Perspective** - Understanding the process of world history from 1200 AD to the present
+2. **Historical thinking skills** - Master DBQ (document-based questions) and SAQ (short answer questions) answering skills
+3. **Academic Writing Skills** - Learn to write college-level historical papers
+4. **Time management ability** - adaptable to high-intensity and large-volume learning content
+5. **Cross-Cultural Understanding** - Understand the characteristics and mutual influence of different civilizations
+
+## Course Outline
+
+### Unit 1: Global Connections (1200-1450)
+- The Mongol Empire and the Silk Road
+- Trans-Saharan trade network
+- The rise of the Byzantine Empire and the Ottomans
+- American Civilizations: Aztecs, Incas
+
+### Unit 2: Global Communication (1450-1750)
+- European voyages and colonial expansion
+-Columbian Exchange
+- Spanish colonial empire
+- Global trade network: silver, spices
+
+### Unit 3: Revolution and Industry (1750-1900)
+- American Independence and the French Revolution
+- Latin American independence movement
+- Industrial Revolution and Global Impact
+- Imperialism and colonial expansion
+- Slavery and the Abolition Movement
+
+### Unit 4: Global Conflict and Change (1900-present)
+- World War I and the Russian Revolution
+- Interwar Period: Great Depression, Fascism
+- World War II and the Cold War
+- Decolonization and national independence
+- Globalization and contemporary issues
+
+### Five major themes (throughout the entire school year)
+1. **Humans and the Environment** - How the natural environment shapes civilization
+2. **Cultural interaction and exchange** - the spread of beliefs and ideas
+3. **Nation Building and Transformation** - Political System Evolution
+4. **Economic and Production Change** - Globalization and Industrialization
+5. **Society and Gender** - Population, Family, Class
+
+## Teaching methods
+1. **DBQ Training** - One DBQ exercise per week, analyzing 7 documents
+2. **SAQ Exercise** - Short Answer Questions Quick Response Training
+3. **Topic Essay** - Write long historical essays on a regular basis
+4. **Timeline Management** - Use visual tools to track major events
+5. **Peer Discussion** - Study groups correct and discuss each other
+
+## AP exam preparation
+### Exam structure
+| Part | Type | Number of Questions | Time |
+|------|------|------|------|
+| Section I Part A | DBQ | 1 | 60 minutes |
+| Section I Part B | SAQ | 3 | 40 minutes |
+| Section II Part A | Long Essay | 1 | 40 minutes |
+| Section II Part B | Short Essay | 1 | 40 minutes |
+
+### Scoring criteria
+- DBQ: 7 points (full score)
+- LEQ: 6 points (full score)
+- SAQ: 3 questions × 3 points
+
+## Evaluation method
+| Assessment Type | Proportion | Description |
+|---------|------|------|
+| Class participation | 10% | Discussions and activities |
+| DBQ homework | 25% | Document analysis ability |
+| Thesis Writing | 25% | Research and Argumentation |
+| Unit Test | 20% | Knowledge Mastery |
+| Final Mock Exam | 20% | AP Exam Mock |
+
+## Preparation suggestions before class
+1. **Lots of reading** - It is recommended to read the "AP World History" textbook in advance
+2. **Timeline Memory** - Be familiar with the key years of each period
+3. **Topic Vocabulary** - Master historical terms and concepts
+4. **Writing Basics** - Practice quick writing and argumentation skills
+
+---
+*AP World History: Modern - Official College Board AP Course*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-history-canadian-history-chc2d$md$, $md$Canadian History (CHC2D)$md$, $md$#Canadian History (CHC2D)
+
+## Course name
+**CHC2D** - Canadian History (Academic Level)
+
+## Suitable for objects
+- Grade 10 students
+- Students who need to obtain Canadian high school history credits
+- International students interested in Canadian history
+
+## Course Objectives
+1. **Understand the development history of Canada** - The development context of Canada from the colonial period to modern times
+2. **Develop historical thinking** - the ability to analyze and evaluate historical events and original documents
+3. **Enhance Citizenship Awareness** - Understand the historical background of the formation of Canadian values and institutions
+4. **Develop research skills** - Master historical research methods and academic writing conventions
+
+## Course Outline
+
+### Unit 1: Aboriginal History (about 2 weeks)
+-The origin and distribution of Canada's Aboriginal people
+- Cultural characteristics of the major Aboriginal tribes (First Nations, Métis, Inuit)
+- Pre-colonial Aboriginal social and trade networks
+
+### Unit 2: European Colonial Period (about 3 weeks)
+- French Colonists and New France
+- British colonization and the Seven Years' War
+- Quebec Act conflicts with British and French cultures
+
+### Unit 3: Founding and Confederation (about 3 weeks)
+- Background to the establishment of the Federation in 1867
+- Main contents of the "British North America Act"
+- Early federal government challenges and responses
+
+### World War 4 (WWI & WWII) (approximately 4 weeks)
+- Canada in the First World War: From the Conscription Crisis to Overseas Operations
+- The social and economic crisis of the Great Depression
+- Canada in World War II: Industrial Mobilization and International Role
+-Social changes after the war
+
+### Unit 5: Contemporary Canada (approximately 3 weeks)
+- The Quiet Revolution of the 1960s
+- Formation of multiculturalism policy
+- Quebec Sovereignty Movement
+- Canada's role in international affairs
+
+### Unit 6: Research on historical topics (about 2 weeks)
+-Students choose research topics independently
+- Original document analysis and academic writing
+
+## Teaching methods
+1. **Timeline Analysis** - Make a timeline and understand the development of events
+2. **Original Document Study** - Analyze historical documents, photos, oral histories
+3. **Class Discussion** - Group discussion around historical issues
+4. **Role Play** - simulate historical figures and decision-making scenarios
+5. **Multimedia Resources** - Use documentaries and virtual tours of museums
+
+## Evaluation method
+| Assessment Type | Proportion | Description |
+|---------|------|------|
+| Class participation | 10% | Discussion and group activity performance |
+| Unit test | 30% | Knowledge mastery and conceptual understanding |
+| Monograph | 25% | Independent research ability |
+| Project presentation | 20% | Creativity and expression skills |
+| Final Exam | 15% | Comprehensive Knowledge Assessment |
+
+---
+*Course Code: CHC2D (Ontario High School History Academic Curriculum)*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-history-history-competition-tutoring$md$, $md$historycompetitiontutoring$md$, $md$#historycompetitiontutoring
+
+## Course Overview
+This course is specially designed for students preparing to participate in history competitions, especially contestants in the **National History Day (NHD) Canadian Division**. The course covers competition rules interpretation, project production guidance, research methods training and on-site presentation skills.
+
+## Suitable for objects
+- Students in grades 6-12
+- Students interested in historical research
+- Students who plan to participate in National History Day or other history competitions
+- Students who wish to improve their research and presentation skills
+
+## Course Objectives
+1. **Master the competition rules** - Understand the NHD competition format, categories and scoring standards
+2. **Improve research capabilities** - Learn to use academic resources for historical research
+3. **Improve project production** - Complete high-quality entries
+4. **Enhance presentation skills** - Improve on-site defense and presentation skills
+5. **Develop historical thinking** - Develop critical analysis and historical interpretation skills
+
+## National History Day Canadian Division Introduction
+
+### Game Timeline
+- **School level selection**: March every year
+- **Provincial Division**: April every year (all provinces in Canada)
+- **National Finals**: June every year (College Station, USA)
+- **International Finals**: June each year (Washington, DC, USA)
+
+### Entry category
+| Category | Form | Description |
+|------|------|------|
+| Paper | Text | 3000-5000 words academic paper |
+| Presentation | Performance | 5-minute live performance |
+| Exhibition | Display Board | Single or Double Sided Display Board |
+| Documentaries | Videos | Documentaries under 10 minutes |
+| Website | Web page | Self-designed historical theme website |
+
+### Annual theme
+Each year NHD has a specific theme, such as:
+- 2024: History of Innovation
+- 2025: History of Rights and Responsibilities
+- 2026: To be announced
+
+## Course Outline
+
+### Phase 1: Basic preparation (4 weeks)
+**Weeks 1-2: Theme Analysis and Topic Selection**
+- How to interpret the annual theme
+- Topic selection strategies and brainstorming
+- Research question design
+
+**Weeks 3-4: Introduction to Research Methods**
+- Utilization of library resources
+- Search academic databases
+- Collection of original historical materials
+- Citation Standard (Chicago Style)
+
+### Phase 2: Project Production (6 weeks)
+**Weeks 5-7: Content Building**
+- Historical narrative structure
+- arguments and arguments
+- Visual element design
+- Timeline creation
+
+**Weeks 8-10: Refinement and Optimization**
+- Repeated revision and polishing
+- Tutor feedback and improvements
+- Technical implementation (for different categories)
+
+### The third phase: Pre-match preparation (2 weeks)
+**Week 11: Demonstration Training**
+- Presentation skills
+- Defense preparation
+- Live performance
+
+**Week 12: Mock Competition**
+- Mock defense
+- Mental preparation
+- Familiar with the competition process
+
+## Teaching methods
+1. **Case Analysis** - Analysis of award-winning works in previous years
+2. **Tutor Guidance** - One-on-one project coaching
+3. **Peer Review** - Mutual feedback and improvement
+4. **Simulation Exercise** - Live Demonstration Exercise
+5. **Resource Library** - Provides templates, tools and bibliographies
+
+## Evaluation method
+| Assessment Type | Description |
+|---------|------|
+| Project Progress | Phased Inspections and Feedback |
+| Research log | Record the research process |
+| Presentation exercises | Mock defense performance |
+| Peer Review | Mutual Ratings and Suggestions |
+
+## Entry Suggestions
+
+### Topic selection skills
+- Choose a topic that really interests you
+- Ensure there is sufficient historical data support
+- Associated with annual themes
+- Consider innovative perspectives
+
+### Research Resources
+- National Archives of Canada
+- Provincial and Municipal Archives
+- University Library
+- Oral History Project
+
+### FAQ
+**Q: What should I do if the topic selection is too large? **
+A: Narrow the time range or focus on specific people/events
+
+**Q: Can't find enough information? **
+A: Try different databases, or do an oral history
+
+**Q: How to get good grades? **
+A: Clear arguments, solid historical materials, innovative perspectives, and excellent presentations
+
+## Contest Calendar
+| Time | Matter |
 |------|------|
-| **考试科目** | 数学、英语（阅读+写作） |
-| **考试时间** | 5月 |
-| **考试形式** | 在线机考+纸笔测试 |
-| **时长** | 约3-4小时（分散进行） |
+| September | Announcement of new year’s theme |
+| October-November | Topic selection and preliminary research |
+| December-February | In-depth research |
+| March | School/regional selection |
+| April | Provincial Division |
+| June | National/International Finals |
 
-**考试内容**：
+## Contact information
+- Canadian NHD official website: historyday.ca
+- Competition category rules and scoring standards can be downloaded from the official website
 
-**英语**：
-- 阅读理解（fiction + non-fiction）
-- 写作（叙述文+信息文）
-- 语言运用
+---
+*History Competition Tutoring - Helping you realize your history academic dreams*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-history-world-history-chc2p-chw3m$md$, $md$WorldHistory(CHC2P/CHW3M)$md$, $md$#WorldHistory(CHC2P/CHW3M)
 
-**数学**：
-- 数与运算
-- 代数入门
-- 几何与测量
-- 数据管理
-- 财务素养
+## Course name
+**CHC2P** - Canadian History (Applied)
+**CHW3M** - World History (University/College Preparatory)
+
+## Suitable for objects
+- **CHC2P**: Grade 11 student, preferring application-oriented learning style
+- **CHW3M**: Year 11 students preparing to enter university or college
+- Students interested in world history and intercultural understanding
+
+## Course Objectives
+1. **Cross-Cultural Understanding** - Understand the development trajectories and characteristics of different civilizations
+2. **Historical Research Methods** - Master the skills of historical analysis, comparison and argumentation
+3. **Global Perspective** - Understand the interconnectedness of various regions of the world in the historical process
+4. **Critical Thinking** - Analyze multiple perspectives and causal relationships of historical events
+
+## Course Outline (CHW3M College Preparatory Type)
+
+### Unit 1: Ancient Civilizations (about 3 weeks)
+- Mesopotamian Civilization and Early Empires
+- Egyptian Civilization: Pharaohs and Pyramids
+- Indus Valley Civilization and Vedic Culture
+- Ancient China: Shang, Zhou and Qin and Han
+-Greek and Roman civilization and the origin of democracy
+
+### Unit 2: The Middle Ages and the Islamic World (about 3 weeks)
+- European Middle Ages: Feudal System and the Church
+-Islamic Golden Age: Abbasid Dynasty
+- Crusades and contact between East and West
+- The Mongol Empire and the Silk Road
+
+### Unit 3: Renaissance and Reformation (about 3 weeks)
+- Italian Renaissance: Art and Humanism
+- Printing and knowledge dissemination
+- Martin Luther and the Reformation
+- Counter-Reformation and religious wars
+
+### Unit 4: Enlightenment and Revolution (about 4 weeks)
+- Enlightenment thought: reason and freedom
+- American Revolutionary War and French Revolution
+- Latin American independence movement
+-Social Impact of the Industrial Revolution
+
+### Unit 5: Two World Wars (about 4 weeks)
+- World War I: The conflict between nationalism and imperialism
+- The turmoil of the interwar period: the Great Depression, the rise of totalitarianism
+- World War II: causes, processes and consequences
+- The disintegration of the colonial system
+
+### Unit 6: The Cold War and the Modern World (about 3 weeks)
+- Cold War pattern: Confrontation between the United States and the Soviet Union
+- National independence movements in Asia, Africa and Latin America
+- Globalization and contemporary challenges
+- Contemporary geopolitical hot spots
+
+## Teaching methods
+1. **Comparative Study** - Comparing the development of different civilizations and regions during the same period
+2. **Documentary Analysis** - Reading and critical analysis of original historical materials
+3. **Map Analysis** - The impact of geographical factors on the historical process
+4. **Debate and Discussion** - Discussion of historical issues from multiple perspectives
+5. **Multimedia Learning** - Documentaries, Virtual Museum Tours
+
+## Assessment method (CHW3M)
+| Assessment Type | Proportion | Description |
+|---------|------|------|
+| Class participation | 10% | Discussion and debate performance |
+| Unit testing | 25% | Knowledge mastery |
+| Thesis Writing | 30% | Research and Analytical Skills |
+| Historical maps/projects | 20% | Creativity and comprehensive ability |
+| Final Exam | 15% | Comprehensive Assessment |
+
+### CHC2P application evaluation features
+- More emphasis on practical application and project practice
+- Reduce theoretical paper requirements
+- Increase the proportion of oral presentations and visual works
+
+---
+*Course code: CHC2P (applied)/CHW3M (college preparatory)*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-math-th-grade-mathematics-mcr3u-functions$md$, $md$Grade 11 Mathematics (MCR3U Functions)$md$, $md$# Grade 11 Mathematics (MCR3U Functions)
+
+## Course name
+11th grade functions
+
+## Suitable for objects
+11th grade students
+
+## Course Objectives
+- Understand the basic concepts and properties of functions
+- Master the theory and application of exponential functions and logarithmic functions
+- In-depth study of trigonometric functions and their image transformations
+- Understand the properties of polynomial functions
+- Lays the foundation for advanced mathematics courses in Grade 12
+
+## Course Outline
+
+### Unit 1: Function Concept (Week 1-3)
+- Definition and representation of functions
+- Domain and value range of functions
+- Monotonicity and parity of functions
+- Function image transformation
+- Preliminary introduction to composite functions
+
+### Unit 2: Exponential Function (Week 4-6)
+- Review of exponential operations
+- Concepts and images of exponential functions
+- Exponential equations and inequalities
+- Application of exponential functions
+- Exponential growth and decay model
+
+### Unit 3: Logarithmic Function (Week 7-9)
+- Concept and properties of logarithms
+- Concepts and images of logarithmic functions
+- Logarithmic equations and inequalities
+- Application of logarithmic functions
+- Relationship between exponents and logarithms
+
+### Unit 4: Trigonometric Functions (Week 10-13)
+- Images and properties of trigonometric functions
+- Trigonometric Identities
+- Trigonometric equations
+- Practical applications of trigonometric functions
+- Radians and triangulation
+
+### Unit 5: Polynomial Function (Week 14-15)
+- Basic properties of polynomial functions
+- Factor theorem and remainder theorem
+-Polynomial equations
+- Polynomial function image analysis
+
+### Unit 6: Comprehensive Review (Week 16)
+- Integration of knowledge points
+- Mock test
+- Final evaluation
+
+## Teaching methods
+- Emphasis on the establishment of functional ideas
+- Teaching method that combines numbers and shapes
+- Layered practice and consolidation
+- Regular evaluation and feedback
+- Make special breakthroughs for difficult points
+
+## Use the textbook
+- Self-compiled handouts
+- McGraw-Hill Functions 11
+- Supplementary practice materials
+
+## Number of classes
+- Small class size: 8-10 people
+- Premium class: 4-6 people
+- One-on-one: 1 person
+
+## Class schedule
+- 2.5 hours per week
+- 16 weeks per semester
+- 40 lessons in total$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-math-elementary-school-mathematics-grade-5-8$md$, $md$Elementary Mathematics (Grade 5-8)$md$, $md$# Elementary Mathematics (Grade 5-8)
+
+## Course name
+Elementary school mathematics foundation and thinking expansion
+
+## Suitable for objects
+Grades 5-8 (10-14 years old)
+
+## Course Objectives
+- Strengthen the foundation of mathematics and master core concepts such as integer operations, fractions, decimals, and proportions.
+- Develop good problem-solving habits and mathematical thinking patterns
+- Initial exposure to competitive mathematical thinking and development of logical reasoning abilities
+- Stimulate interest in learning mathematics and build self-confidence
+
+## Course Outline
+
+### Module 1: Integer Operations (Week 1-3)
+- Review and reinforcement of the four arithmetic operations
+- Arithmetic laws and simple operations
+- Problem-solving strategies for integer application problems
+
+### Module 2: Fractions and Decimals (Week 4-7)
+- The meaning and properties of fractions
+- Fraction addition, subtraction, multiplication and division operations
+- Interconversion of decimals and fractions
+- Comprehensive fraction word problems
+
+### Module 3: Proportion (Week 8-10)
+- The meaning and nature of ratio
+- Proportion and scale
+- Percent application
+- Proportion word problems
+
+### Module 4: Geometry Basics (Week 11-13)
+- Understanding of plane graphics and area calculation
+- Preliminary three-dimensional graphics
+- Angles and Triangles
+- Introduction to geometric proofs
+
+### Module 5: Introduction to Statistics and Probability (Week 14-15)
+- Data collection and organization
+- Statistical chart production and analysis
+- Initial understanding of probability
+- Simple probability calculation
+
+### Module Six: Comprehensive Application and Competition Thinking (Week 16)
+- Final comprehensive review
+- Competition thinking training
+- Math games and challenges
+
+## Teaching methods
+- **Combination of lectures and exercises**: Each class combines theoretical explanations with exercises to ensure that students understand and master the knowledge points
+- **Gamified Learning**: Stimulate interest in learning through mathematical games, competitions, team activities, etc.
+- **Layered teaching**: differentiated guidance based on student levels
+- **Wrong question book system**: Help students develop good study habits
+
+## Use the textbook
+- Self-edited teaching materials (core content)
+- "Singapore Math" auxiliary reference
+
+## Number of classes
+Small classes of 6-8 people
+
+## Class schedule
+- 2 hours per week
+- 16 weeks per semester
+- 32 lessons in total$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-math-grade-10-mathematics-mpm2d$md$, $md$Grade 10 Mathematics (MPM2D)$md$, $md$# Grade 10 Mathematics (MPM2D)
+
+## Course name
+Grade 10 Mathematics
+
+## Suitable for objects
+10th grade students
+
+## Course Objectives
+- Master the concepts, images and properties of quadratic functions
+- Understand the basic knowledge and applications of trigonometric functions
+- Learn the basic ideas of analytic geometry
+- Introduction to the field of discrete mathematics
+- Preparation for advanced mathematics courses in grades 11-12
+
+## Course Outline
+
+### Unit 1: Quadratic Function (Week 1-4)
+- Concept of quadratic function
+- Images and properties of quadratic functions
+- Solution of Quadratic Equation
+- Maximum value problem of quadratic function
+- Application of quadratic functions in practical problems
+
+### Unit 2: Trigonometric Functions (Week 5-8)
+- Measurement of angles and radian system
+- Acute angle trigonometric functions
+- Trigonometric functions for any angle
+- Images and properties of trigonometric functions
+- Trigonometric identity transformation
+
+### Unit 3: Analytical Geometry (Week 9-12)
+- Equation of straight line
+- Equation of a circle
+- Ellipse, hyperbola, parabola preliminary
+- Coordinate transformation
+- Comprehensive application of analytic geometry
+
+### Unit 4: Introduction to Discrete Mathematics (Week 13-15)
+- Arrangements and combinations
+- Binomial theorem
+- Introduction to discrete mathematical ideas
+- Basics of logical reasoning
+
+### Unit 5: Comprehensive Review (Week 16)
+- Sorting out knowledge points
+- Comprehensive exercises
+- Final test
+
+## Teaching methods
+- Pay attention to the systematic nature of the knowledge system
+- Strengthen problem-solving skills training
+- Link theory with practice
+- Group cooperative learning
+- Personalized coaching
+
+## Use the textbook
+- Self-compiled handouts
+- McGraw-Hill Advanced Mathematics
+- Supplementary exercise book
+
+## Number of classes
+- Small class size: 8-10 people
+- Premium class: 4-6 people
+- One-on-one: 1 person
+
+## Class schedule
+- 2.5 hours per week
+- 16 weeks per semester
+- 40 lessons in total$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-math-grade-12-mathematics-advanced-functions-mhf4u-calculus-mcv4u$md$, $md$Grade 12 Mathematics (Advanced Functions MHF4U + Calculus MCV4U)$md$, $md$# Grade 12 Mathematics (Advanced Functions MHF4U + Calculus MCV4U)
+
+## Course name
+Grade 12 Advanced Mathematics
+
+## Suitable for objects
+12th grade students
+
+## Course Objectives
+- In-depth study of advanced function theory
+- Master the basic knowledge and applications of calculus
+- Develop mathematical modeling skills
+- Prepare for college engineering/science applications
+- Improve mathematical thinking and problem-solving skills
+
+## Course Outline
+
+### Part 1: Advanced Functions (MHF4U) (Week 1-8)
+
+#### Unit 1: Function Advanced (Week 1-2)
+- Function transformation and combination
+- inverse function
+- Rational functions
+
+#### Unit 2: Advanced Trigonometric Functions (Week 3-4)
+- Images and properties of trigonometric functions
+- Trigonometric identities and equations
+- Trigonometric function modeling
+
+#### Unit 3: Advanced Exponential and Logarithmic Functions (Week 5-6)
+- Comprehensive application of exponentials and logarithms
+- Function modeling and data analysis
+
+#### Unit 4: Polynomials and Rational Functions (Week 7-8)
+- In-depth study of polynomials
+- Rational function graphics and analysis
+
+### Part 2: Calculus (MCV4U) (Week 9-16)
+
+#### Unit 5: Limit and Continuity (Week 9-10)
+- The concept of limits
+- Calculation of extremes
+- Continuity
+
+#### Unit 6: Derivatives (Week 11-13)
+- Definition of derivative
+- Derivative rule
+- Applications of derivatives (tangents, maxima, monotonicity)
+- Derivative modeling
+
+#### Unit 7: Points (Week 14-16)
+- Indefinite points
+- Definite integral
+- Integral application (area, volume)
+- Fundamental Theorem of Calculus
+
+## Teaching methods
+- Emphasis on conceptual understanding and systematicity
+- Lots of exercises to consolidate knowledge
+- Training on real questions from past years
+- Advanced Placement Course Standards
+-Personalized learning plan
+
+## Use the textbook
+- Self-compiled handouts
+- McGraw-Hill Advanced Functions
+- McGraw-Hill Calculus and Vectors
+- Previous college entrance exam questions
+
+## Number of classes
+- Small class size: 8-10 people
+- Premium class: 4-6 people
+- One-on-one: 1 person
+
+## Class schedule
+- 3 hours per week
+- 16 weeks per semester
+- 48 lessons in total$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-math-grade-9-mathematics-mpm1d-academic$md$, $md$Grade 9 Mathematics (MPM1D Academic)$md$, $md$# Grade 9 Mathematics (MPM1D Academic)
+
+## Course name
+Grade 9 Mathematics Academic Curriculum
+
+## Suitable for objects
+9th grade students
+
+## Course Objectives
+- Master the basics of algebra and understand the concepts of variables and equations
+- Master the expression methods and applications of linear relationships
+- Cultivate geometric and spatial perception skills
+- Master the basics of data analysis and probability statistics
+- Closely follow the Ontario Mathematics Curriculum to lay a solid foundation for high school mathematics
+
+## Course Outline
+
+### Unit 1: Algebraic Fundamentals and Linear Relations (Week 1-4)
+- Variables and expressions
+- Solving linear equations and inequalities
+- Linear relationships and images
+- Slope and intercept
+- System of linear equations
+
+### Unit 2: Geometry and Spatial Sense (Week 5-8)
+- Properties and congruence of triangles
+- similar triangles
+- Relationship between parallel lines and angles
+- Pythagorean Theorem
+- Initial understanding of circles
+
+### Unit 3: Data Analysis and Probability (Week 9-12)
+- Data collection and presentation
+- Central tendency and degree of dispersion
+- Basic concepts of probability
+- Probability calculation and application
+- Statistical chart analysis
+
+### Unit 4: Final review and comprehensive application (Week 13-16)
+- Comprehensive review of knowledge points
+- Simulation tests and explanations
+- Comprehensive application question training
+- Final evaluation and feedback
+
+## Teaching methods
+- Closely following the Ontario Curriculum
+- Synchronize school teaching progress
+- Moderate expansion and improvement
+- Focus on combining conceptual understanding with practical application
+- Regular quizzes and feedback
+
+## Use the textbook
+- Self-compiled handouts (core content)
+- McGraw-Hill Mathematics textbook
+
+## Number of classes
+- Small class size: 8-10 people
+- Premium class: 4-6 people
+
+## Class schedule
+- 2.5 hours per week
+- 16 weeks per semester
+- 40 lessons in total$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-math-mathematics-competition-course$md$, $md$MATHEMATICS COMPETITION COURSE$md$, $md$#MATHEMATICS COMPETITION COURSE
+
+## Course name
+Mathematics competition training
+
+## Suitable for objects
+Students in grades 7-12 (grouped according to competition level)
+
+## Course Objectives
+- Master the test points and techniques of Waterloo CEMC Mathematics Competition at all levels
+- Cultivate mathematical thinking and innovative abilities
+- Improve problem-solving speed and accuracy
+- In-depth lectures on real questions from past years to understand the rules of question setting
+- System review and simulation training before the game
+
+## Course Outline
+
+### Introduction to competition system
+| Competition name | Applicable grades | Competition time | Course schedule |
+|---------|---------|---------|---------|
+| Gauss | Grades 7-8 | May | 8 weeks before competition |
+| Pascal | Grade 9 | February | 8 weeks before competition |
+| Cayley | Year 10 | February | 8 weeks before competition |
+| Fermat | Year 11 | February | 8 weeks before competition |
+| Euclid | Grade 12 | April | 8 weeks before competition |
+
+### Module 1: Problem-solving skills training (Week 1-3)
+- Introduction to Mathematical Thinking for Competitions
+- Common problem-solving strategies
+- Quick calculation tips
+- Geometric proof techniques
+
+### Module 2: Lectures on real questions (Week 4-6)
+- Explanation on the classification of past papers
+- Analysis of high-frequency test points
+- Analysis of easy error points
+- Puzzle breakthrough
+
+### Module 3: Mock Exam (Week 7-8)
+- Fully realistic simulation test
+- Exam skills training
+- Time management
+- Psychological adjustment
+
+## Teaching methods
+- Lectures on real questions from past years
+-Specialized training on problem-solving skills
+- Mock exams and reviews
+- Hierarchical teaching, teaching students in accordance with their aptitude
+- Group discussion and mutual learning
+
+## Use the textbook
+- Collection of past questions from the Waterloo CEMC competition
+- Self-compiled competition training handouts
+- Special exercise book for competition coaching
+
+## Number of classes
+- Small class size: 8-12 people
+- Premium class: 4-6 people
+
+## Class schedule
+- 2 hours per week
+- Intensive training 8 weeks before competition
+- Classes start in April and November every year
+- 16 lessons in total
+
+## Competition schedule
+- **February Competition**: Pascal/Cayley/Fermat (grades 9-11)
+- **April Competition**: Euclid (Grade 12)
+- **May Competition**: Gauss (Grades 7-8)
+- **Pre-competition class in November**: Preparation for the competition in February of the following year
+- **April pre-competition class**: Preparation for the Euclid competition in April of that year$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-science-ap-science-exam-preparation-course$md$, $md$AP Science Test Preparation Course$md$, $md$#AP Science Test Preparation Course
+
+## Course name
+AP Science Test Prep Course
+
+## Suitable for objects
+- High school students in grades 10-12
+- Plan to apply for science and engineering majors in top universities in the United States/Canada
+- Students who have completed the 11th grade courses in the corresponding subjects
+- Students who desire to earn AP credits to complete college early
+
+## Course Objectives
+
+1. **System Review**: Consolidate all core knowledge points involved in the AP exam
+2. **Test Skills**: Master AP multiple-choice and free-response problem-solving skills
+3. **Experimental Skills**: Proficient in analyzing AP experimental questions
+4. **Time Management**: Improve exam time allocation ability
+5. **High Score Breakthrough**: Target a perfect score of 5 points and obtain university credit recognition
+
+## Course Outline
+
+### AP Physics (Physics)
+
+**AP Physics 1: Algebra Fundamentals**
+-Kinematics
+  - One- and two-dimensional motion
+  - Displacement, velocity, acceleration
+  - Free fall and projectile motion
+-Dynamics
+  - Newton's three laws
+  - Force analysis and force diagram
+  - Incline, spring, rope issues
+- Circular motion and gravity
+  - centripetal force
+  -The law of universal gravitation
+- Energy
+  - Kinetic energy and potential energy
+  - work and power
+  - Conservation of energy
+- Momentum
+  - Conservation of momentum
+  - Collision analysis
+- Mechanical Waves
+  - Propagation of waves
+  - Sound waves and resonance
+
+**AP Physics 2: Algebra Fundamentals**
+- Fluid Mechanics
+  - Density and pressure
+  - Bernoulli's equation
+- Thermodynamics
+  -Three laws of thermodynamics
+  - Heat engines and refrigeration machines
+-Electricity & Magnetism
+  - Electric field and potential
+  - Circuit analysis
+  - Magnetic field and electromagnetic induction
+- Optics
+  - Reflection and refraction
+  - Interference and diffraction
+- Modern Physics
+  - Introduction to Quantum Mechanics
+  - Atomic model
+
+**AP Physics C: Basics of Calculus**
+- Mechanics
+  - Kinematics and Dynamics (calculus form)
+  - work, energy, power
+  - Particle systems and momentum
+  - Rigid body rotation
+  - Oscillation and gravity
+-Electricity & Magnetism
+  - Electrostatics (Coulomb's law, Gauss' theorem)
+  - Capacitors and Dielectrics
+  - Circuits (RC, RL, LC circuits)
+  - Magnetic field and electromagnetic induction
+  - Maxwell's equations
+
+### AP Chemistry
+
+**Unit 1: Atomic Structure and Periodicity**
+- Evolution of atomic models
+- Electronic configuration and energy levels
+- Periodic law of elements
+- Ionization energy and electron affinity
+
+**Unit 2: Chemical Bonding and Molecular Geometry**
+- Ionic bonds, covalent bonds, metallic bonds
+- Lewis Structure
+- VSEPR theory
+-Molecular polarity and dipole moment
+
+**Unit 3: Metrology and Chemical Reactions**
+- mole concept and measurement
+- Chemical equation balancing
+- Type of reaction (synthesis, decomposition, displacement, combustion)
+- Redox reaction
+
+**Unit 4: Chemical Reaction Rate**
+- Definition and determination of reaction rate
+- Collision theory and activation energy
+- Factors affecting rate (concentration, temperature, catalyst)
+- Reaction series and rate equations
+- Arrhenius equation
+
+**Unit 5: Thermodynamics**
+- Internal energy and enthalpy
+- Thermochemical equations
+- Geis' law
+- Entropy and Gibbs free energy
+- Judgment of spontaneous reactions
+
+**Unit 6: Balance**
+- Equilibrium constants and reaction quotients
+- Le Chatelier's principle
+- Acid-base balance (pH calculation)
+- Buffer solution
+- Solubility balance
+
+**Unit 7: Electrochemistry**
+- Redox reaction
+- Electrochemical cells
+- Electrolysis and electroplating
+- Faraday's Law
+
+**Unit 8: Organic Chemistry**
+- Hydrocarbons (alkanes, alkenes, alkynes, aromatics)
+- Functional groups and reaction types
+- Polymer
+- Basics of biomolecules
+
+### AP Biology
+
+**Unit 1: Cell Biology**
+- Cell structure and function
+- Cell membrane structure and transport
+- Cellular respiration (aerobic/anaerobic)
+- photosynthesis
+- Enzymes and Metabolism
+
+**Unit 2: Genetics and Molecular Biology**
+- Mitosis and meiosis
+- Mendelian inheritance
+- DNA replication and transcription
+- Protein synthesis (translation)
+- Gene expression regulation
+- Basics of genetic engineering
+
+**Unit 3: Evolution and Diversity**
+- Darwinian evolution
+- Hardy-Weinberg equilibrium
+- speciation
+- Tree of Life and Classification
+
+**Unit 4: Ecology**
+- Population ecology
+- Community ecology
+- Ecosystem
+- Biogeochemical cycles
+- Human impact on the environment
+
+**Unit 5: Animal Physiology**
+- Digestive system
+- circulatory system
+- Respiratory system
+- immune system
+- Endocrine system
+- nervous system
+
+## Teaching methods
+
+1. **Knowledge framework review**: Build a complete subject knowledge system
+2. **Intensive explanation of core concepts**: In-depth explanation of the key points and difficulties of the exam
+3. **Experimental Analysis Training**: Analyze classic AP experiments and develop experimental problem-solving abilities
+4. **Real exam practice**: Practice a lot of past AP exams
+5. **FRQ Writing Guide**: Training free response writing skills
+6. **Timed Mock Test**: Conduct a full mock test
+7. **Analysis of wrong questions**: Strengthen training on weak links
+8. **Formula/Concept Cards**: Make memory cards for easy review$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$curriculum-science-high-school-science-courses-physics-chemistry-biology$md$, $md$High School Science Courses (Physics, Chemistry, Biology)$md$, $md$# High School Science Courses (Physics, Chemistry, Biology)
+
+## Course name
+High School Science Courses (Physics, Chemistry, Biology)
+
+## Suitable for objects
+- High school students in grades 9-12
+- Students who plan to apply for science, engineering, medicine, or life sciences
+- Students who are interested in science and want to lay a solid foundation
+
+## Course Objectives
+
+1. **Knowledge system construction**: Systematically study the core concepts and principles of the three natural sciences of physics, chemistry, and biology.
+2. **Experimental ability training**: Master the basic methods and data analysis skills of scientific experiments
+3. **Critical Thinking**: Cultivate the spirit of scientific inquiry and logical reasoning ability
+4. **Advancing to Higher Education**: Laying the foundation for AP courses and university-related majors.
+5. **Sparking interest in subjects**: Discover the beauty of science and cultivate interest in lifelong learning
+
+## Course Outline
+
+### Grade 9 Science (Introduction to Science)
+- **Physics**: Basics of motion and force, energy conversion, sound and light phenomena
+- **Chemistry**: properties of matter, introduction to the periodic table of elements, preliminary chemical reactions
+- **Biology**: Cell structure, biological classification, basics of ecosystems
+- **Scientific Inquiry Methods**: Experimental design, data recording and analysis
+
+### Grade 10 Science (SNC2D Academic/SNC2P Applied)
+- **Physics**: Optics (reflection, refraction), basics of electricity, energy and efficiency
+- **Chemistry**: Atomic structure, chemical bonding, acid-base basics
+- **Biology**: cell division, genetic basis, metabolism
+- **Science Application**: Technology and Society, Environmental Science
+
+### Grade 11 Science
+**Physics SPH3U (Academic)**
+- Kinematics (displacement, velocity, acceleration)
+- Forces and motion (Newton's laws)
+- Energy and waves (mechanical waves, sound waves)
+- Basics of electric and magnetic fields
+
+**Physical SPH3C (Application Type)**
+- Physics principles in daily life
+- Car physics (braking distance, collision safety)
+- Energy utilization and efficiency
+
+**Chemistry SCH3U (Academic)**
+- Atomic structure and periodic law
+- Chemical bonding and molecular polarity
+- Types and measurement of chemical reactions
+- Preliminary acid-base balance
+
+**Chemistry SCH3C (Applied Type)**
+- Everyday chemical applications
+- Food Safety and Chemistry
+- Chemistry in environmental protection
+
+**BIO SBI3U**
+- Cell structure and function
+- Cellular respiration and photosynthesis
+- Mitosis and meiosis
+- Heredity and DNA
+
+### Grade 12 Science
+**Physics SPH4U (Academic)**
+- Dynamics (momentum, angular momentum)
+- Energy and waves (wave equation, sound waves)
+- Electric fields and circuits
+- Magnetic field and electromagnetic induction
+
+**Physical SPH4C (Application Type)**
+- Medical physics (X-ray, ultrasound)
+- Physics in communication technology
+- Space exploration physics
+
+**Chemistry SCH4U**
+- Organic chemistry (hydrocarbons, functional groups)
+- Chemical reaction rates and equilibrium
+- Electrochemistry (batteries, electrolysis)
+- Acid-base and buffer systems
+
+**BioSBI4U**
+- Molecular biology (DNA, RNA, protein synthesis)
+- Evolution
+- Population ecology
+-Animal Physiology
+
+### AP courses (optional advanced)
+**AP Physics 1/2/C**
+- AP Physics 1: Mechanics, Mechanical Waves
+- AP Physics 2: Thermodynamics, Fluid Mechanics, Electromagnetism
+- AP Physics C: Mechanics and Electromagnetism with Calculus Basics
+
+**AP Chemistry**
+- Atomic structure and periodicity
+-Chemical bonding and molecular geometry
+- Kinetics and Thermodynamics
+- Electrochemistry and Equilibrium
+
+**AP Biology**
+- Cell Biology and Metabolism
+- Genetics and Molecular Biology
+- Evolution and diversity
+- Ecology and Behavior
+
+## Teaching methods
+
+1. **Concept explanation**: clearly explain core concepts and principles, with illustrations and animations
+2. **Experimental Demonstration**: Live experiments or video demonstrations to help understand abstract concepts
+3. **Problem-oriented**: stimulate thinking and cultivate application abilities through practical problems
+4. **Group Inquiry**: Collaborative experimental projects to cultivate scientific inquiry abilities
+5. **Mind Map**: Sort out the connections between knowledge points and build a knowledge network
+6. **Past exam questions**: Special training for exams
+7. **Personalized Tutoring**: Adjust teaching progress and difficulty according to student level$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$COURSE_CATALOG$md$),
+($md$faculty-faculty-overview$md$, $md$Overall introduction to the teaching team$md$, $md$# Overall introduction to the teaching team
+
+Excellent Future Education has a team of high-quality teachers.
+
+## Team composition
+
+- **Full-time Faculty**: 70%
+- **Part-time Teacher**: 30%
+
+## Academic background
+
+- All teachers have bachelor degree or above
+- 60% have a master's degree or above
+- 30% of teachers have OCT (Ontario College of Teachers) certification
+
+## Teaching experience
+
+- The average teaching experience of the teaching team is **8 years**
+- All teachers are familiar with the Ontario curriculum and local school examination scoring standards
+
+## Teaching quality assurance
+
+- Regularly conduct teaching and research activities
+- Regular collective lesson preparation$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$faculty-teacher-profile-zhang-mingyuan-math$md$, $md$Michael Zhang—Leader of Mathematics$md$, $md$#Michael Zhang—Leader of Mathematics
+
+## Basic information
+
+- **Position**: Full-time senior teacher/leader of mathematics teaching and research group
+- **Education**: Master of Applied Mathematics, University of Waterloo
+- **Certification**: OCT (Ontario College of Teachers) certified teacher
+- **Teaching experience**: 14 years
+
+## Educational background
+
+- Obtained a master's degree in applied mathematics from the University of Waterloo in 2008 and a bachelor's degree from the Department of Mathematics, Peking University
+- Served as a teaching assistant for the undergraduate mathematics course at the University of Waterloo while studying
+- Holds dual subject teacher qualifications in mathematics and computer science in Ontario
+
+## Teach a course
+
+- Elementary Mathematics (Grade 5-8)
+- Grade 9 Mathematics (MPM1D Academic)
+- Grade 10 Mathematics (MPM2D)
+- Grade 11 Mathematics (MCR3U Functions)
+- Grade 12 Mathematics (Advanced Functions MHF4U + Calculus MCV4U)
+- Mathematics Competition Course (AMC/Waterloo/COMC)
+
+## Teaching campus
+
+- Markham Campus (all day Saturday)
+- North York Campus (Sunday morning)
+
+## Teaching results
+
+- Cumulatively tutored more than 1,200 students
+- The average score of the students in the EQAO mathematics examination increased by 18%.
+- In 2023, 3 students were tutored and won the top 25% in the National Waterloo Mathematics Competition (Cayley/Fermat)
+- 5 students qualified for AIME in AMC 10/12 competition
+- The average math scores of the 12th grade students he teaches are above 92, and many students have been admitted to engineering/mathematics majors at the University of Waterloo and the University of Toronto.
+
+## Teaching features
+
+- Good at explaining abstract mathematical concepts with real-life examples to lower students’ understanding threshold
+- Focus on mathematical thinking training, emphasizing "understanding principles" rather than "memorizing formulas"
+- Develop personalized learning plans for students of different levels
+- Regularly hold mathematical thinking challenge activities to stimulate students' interest$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$faculty-teacher-profile-li-siqi-english$md$, $md$Sarah Li—English subject leader$md$, $md$#Sarah Li—English subject leader
+
+## Basic information
+
+- **Position**: Full-time senior teacher/leader of English teaching and research group
+- **Education**: Master of English Language and Literature, University of Toronto
+- **Certification**: OCT (Ontario College of Teachers) certified teacher / TESL Ontario certification
+- **Teaching experience**: 12 years
+
+## Educational background
+
+- Obtained a Master's degree in English Language and Literature from the University of Toronto in 2010
+- Bachelor's degree in Linguistics from York University
+- Hold an advanced TESL (Teaching English as a Second Language) qualification
+- Served in the Toronto District School Board (TDSB) for 3 years
+
+## Teach a course
+
+- Intensive ESL English Course
+- OSSLT preparation course (Ontario English Test)
+- High School English Reading and Writing (Grade 9-12)
+- English speech and debate courses
+-AP English Language & Composition
+
+## Teaching campus
+
+- Markham Campus (all day Saturday)
+- Scarborough campus (all day Sunday)
+
+## Teaching results
+
+- Cumulatively tutored more than 900 students
+- On average, ESL students improve 1-2 language levels within 6-8 months
+- The pass rate of OSSLT preparation class reached **98%**, much higher than the provincial average of 80%
+- In 2023, 2 students will be tutored to obtain a perfect score of 5 in AP English.
+- Many students have won awards in English speech and debate competitions such as DECA and Model UN.
+- Guided student compositions to be published in the youth column of "Toronto Star" many times
+
+## Teaching features
+
+- Chinese and English bilingual teaching to help Chinese students overcome language barriers
+- Original three-step method of "reading-analysis-writing" to systematically improve comprehensive English ability
+- Focus on academic English writing training to lay the foundation for college essay writing
+- Interactive teaching in small classes encourages students to express their opinions and participate in discussions in English$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$faculty-teacher-profile-wang-haoran-science$md$, $md$Henry Wang—scientific subject leader$md$, $md$# Henry Wang—scientific subject leader
+
+## Basic information
+
+- **Position**: Full-time senior teacher/leader of science teaching and research group
+- **Education**: Master of Chemical Engineering, McMaster University
+- **Certification**: OCT (Ontario College of Teachers) certified teacher
+- **Teaching experience**: 10 years
+
+## Educational background
+
+- Obtained a master's degree in chemical engineering from McMaster University in 2012
+- Graduated from the Chemistry Department of Zhejiang University (recommended for graduate students)
+- Published 3 SCI academic papers while studying
+- Holds three subject teacher qualifications in physics, chemistry and biology in Ontario
+
+## Teach a course
+
+- High School Science Course – Physics (SPH3U/SPH4U)
+- High School Science Course - Chemistry (SCH3U/SCH4U)
+- High School Science Course – Biology (SBI3U/SBI4U)
+- AP Science exam preparation courses (AP Physics 1 & 2 / AP Chemistry / AP Biology)
+
+## Teaching campus
+
+- North York campus (all day Saturday)
+- Markham Campus (Sunday afternoon)
+
+## Teaching results
+
+- Cumulatively tutored more than 700 students
+- The average score of the high school science students under his guidance increased by 15-20 points
+- AP Chemistry Class of 2023 has a **45% 5% score** (global average of 14%)
+- **72%** of AP Physics 1 class scored 4 or above
+- Tutored 6 students to win silver medals or above in Canadian Chemistry Olympiad (CChO)
+- Several students have been admitted to the engineering and health science majors at the University of Toronto and McMaster University
+
+## Teaching features
+
+- Combine complex scientific concepts with daily life examples, focusing on intuitive understanding
+- Emphasize experimental thinking and regularly design virtual experiments to help students consolidate their theories
+- Good at integrated teaching across disciplines, helping students establish knowledge connections between physics, chemistry and biology
+- Original "test site map + real test practice" preparation system for AP exams$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$faculty-teacher-profile-chen-yawen-french$md$, $md$Vivian Chen—Head of French Studies$md$, $md$# Vivian Chen—Head of French Studies
+
+## Basic information
+
+- **Position**: Full-time teacher / French course leader
+- **Education**: Master of French Education, University of Ottawa
+- **Certification**: OCT (Ontario College of Teachers) certified teacher/DELF/DALF examiner qualification
+- **Teaching experience**: 9 years
+
+## Educational background
+
+- Obtained a Master's degree in French Education from the University of Ottawa in 2013
+- Bachelor's degree in French Linguistics from Université de Montréal
+- Studying and living in a French-speaking environment for more than 8 years
+- Holder of DALF C2 (highest level of French language) certificate
+- Taught at a French public school in Ottawa for 2 years
+
+## Teach a course
+
+- French courses (Core French / French Immersion tutoring)
+- Introduction and Advanced French (Grade 4-8)
+- High School French (FSF1D-FSF4U)
+- DELF Junior French exam preparation
+
+## Teaching campus
+
+- Markham Campus (Saturday morning)
+- Mississauga campus (all day Sunday)
+
+## Teaching results
+
+- Cumulatively tutored more than 400 students
+- French Immersion students’ French course scores increased by an average of 20%
+- DELF B1/B2 exam pass rate reaches **95%**
+- Tutor 8 students to pass the DELF B2 exam in 2023
+- Several students successfully transferred from Core French to French Immersion program
+- Helped 15+ students obtain French-related university scholarships
+
+## Teaching features
+
+- Pure French immersion teaching environment, supplemented by Chinese explanation of key grammar points
+- Incorporate French cultural elements (French movies, songs, current affairs) to enhance learning interest
+- Original "situational dialogue + role play" oral training method
+- Accurate benchmarking against the Ontario French curriculum, and the final exam score improvement effect is significant$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$faculty-teacher-profile-kevin-liu-computer-science$md$, $md$Kevin Liu—Head of Computer Science$md$, $md$# Kevin Liu—Head of Computer Science
+
+## Basic information
+
+- **Position**: Full-time Faculty/Computer Science Course Leader
+- **Education**: Master of Computer Science, University of Waterloo
+- **Certification**: OCT (Ontario College of Teachers) certified teacher
+- **Teaching experience**: 8 years
+
+## Educational background
+
+- Obtained a master's degree in computer science from the University of Waterloo in 2014, with the research direction of artificial intelligence and machine learning
+- Bachelor's degree in Computer Science from the University of Waterloo (Co-op project)
+- Interned at Google Waterloo and Shopify while studying
+- After graduating with a master's degree, he worked as a software engineer at Amazon AWS for 2 years, and then moved to the education industry
+
+## Teach a course
+
+- Computer Science Course - Introduction to Python Programming (Grade 7-9)
+- Computer Science Courses – High School Computer Science (ICS3U/ICS4U)
+- Computer Science Course — AP Computer Science A (Java)
+- Computer Science Course - Advanced Data Structures and Algorithms
+- CCC (Canadian Computing Competition) competition coaching
+
+## Teaching campus
+
+- Markham Campus (Saturday afternoon)
+- North York Campus (Sunday morning)
+
+## Teaching results
+
+- Cumulatively tutored more than 500 students
+- AP Computer Science A exam with a 5% score of **55%** (global average of 27%)
+- Tutored 4 students to win the CCC Senior Division Honor Roll in 2023
+- 2 students were selected into CCO (Canadian Computing Olympiad)
+- Guiding students to develop an app that won third place in Ontario in the DECA Innovation Challenge
+- Many students have been admitted to CS at the University of Waterloo and Engineering Science at U of T
+
+## Teaching features
+
+- Has practical experience in the technology industry, and the teaching content is close to the forefront of the industry
+- Project-driven teaching: students will complete a complete project (game, website, app) at each stage
+- Focus on the cultivation of algorithmic thinking and problem decomposition abilities
+- Regularly share career planning in the technology industry and application experience for CS majors in universities$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$faculty-teacher-profile-zhao-tianyu-history$md$, $md$Daniel Zhao—leader of history discipline$md$, $md$#Daniel Zhao—leader of history discipline
+
+## Basic information
+
+- **Position**: Full-time senior teacher/Head of the History and Humanities Teaching and Research Group
+- **Education**: Master of History, Queen's University
+- **Certification**: OCT (Ontario College of Teachers) certified teacher
+- **Teaching experience**: 11 years
+
+## Educational background
+
+- Obtained a master's degree in history from Queen's University in 2011, focusing on the history of North American immigration
+- Bachelor's degree in history and political science from Western University
+- Received SSHRC (Social Sciences and Humanities Research Council of Canada) research scholarship while studying
+- Served as a history teacher in York Region District School Board (YRDSB) for 4 years
+
+## Teach a course
+
+- Canadian History (CHC2D)
+- World History (CHC2P/CHW3M)
+-AP US History
+- AP World History
+- History competition coaching
+
+## Teaching campus
+
+- Markham Campus (all day Saturday)
+- Scarborough Campus (Sunday morning)
+
+## Teaching results
+
+- Cumulatively tutored more than 800 students
+- The students’ history course scores improved by an average of 15-22 points.
+- **65%** scored 4 or above on the AP US History exam (global average 49%)
+- Score 5 on the AP World History exam **28%** (global average 13%)
+- Coach 3 students to place in the top 20 in the National History Bee and Bowl Canada Division in 2023
+- Many students have been admitted to the humanities and social sciences majors of the University of Toronto and Queen's University by virtue of their advantages in history.
+
+## Teaching features
+
+-Teach history using narrative techniques, transforming boring historical events into fascinating story lines
+- Focus on first-hand historical data analysis training and cultivate critical thinking
+- Original "timeline + topic network" review method to help students build a systematic historical knowledge framework
+- Particularly good at coaching Chinese students to overcome language and cultural background barriers in history subjects$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$faculty-teacher-profile-lin-shihan-math$md$, $md$Hannah Lin—Mathematics teacher$md$, $md$#Hannah Lin—Mathematics teacher
+
+## Basic information
+
+- **Position**: Full-time Teacher/Primary Mathematics Curriculum Leader
+- **Education**: Bachelor of Mathematics and Statistics / Bachelor of Education (BEd), University of Toronto
+- **Certification**: OCT (Ontario College of Teachers) certified teacher
+- **Teaching experience**: 7 years
+
+## Educational background
+
+- Obtained a bachelor's degree in mathematics and statistics from the University of Toronto in 2015
+- Obtained a Bachelor of Education degree from the Ontario Institute for Educational Studies (OISE) at the University of Toronto in 2016
+- Served as a primary school mathematics teacher in York District Catholic District School Board (YCDSB) for 3 years
+- Hold Ontario Primary-Junior (K-6) and Intermediate (7-10) mathematics teacher qualifications
+
+## Teach a course
+
+- Elementary Mathematics (Grade 5-8)
+- Grade 9 Mathematics (MPM1D Academic)
+- Grade 10 Mathematics (MPM2D)
+- Mathematics competition course (Gauss/Pascal level)
+
+## Teaching campus
+
+- Scarborough Campus (all day Saturday)
+- Mississauga Campus (Sunday morning)
+
+## Teaching results
+
+- Cumulatively tutored more than 600 students
+- The passing rate of primary school students in the EQAO mathematics examination is **95%** (the provincial average is about 50%)
+- Grade 5-8 students’ mathematics classroom scores increased by an average of 25%
+- In 2023, 12 students were tutored and won national top 25% certificates in the Gauss Mathematics Competition.
+- 2 students received the highest scores in the Pascal Mathematics Competition
+- Helped several students with weak math foundation to improve from C to A in one semester
+
+## Teaching features
+
+- Focus on primary school and junior high school mathematics teaching, and have a deep understanding of the learning psychology of young students
+- Make good use of teaching aids and visualization tools (geometric models, mathematical games) to make abstract concepts concrete
+- Patient and meticulous, good at helping students with math anxiety build confidence
+- Maintain close communication with parents and provide monthly student learning progress reports$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$faculty-teacher-profile-sun-bowen-english$md$, $md$Brian Sun—English teacher$md$, $md$#Brian Sun—English teacher
+
+## Basic information
+
+- **Position**: Full-time Teacher/AP English and Speech and Debate Course Leader
+- **Education**: Master of English Literature, McGill University
+- **Certification**: OCT (Ontario College of Teachers) certified teacher
+- **Teaching experience**: 8 years
+
+## Educational background
+
+- Received a Master's degree in English Literature from McGill University in 2014
+- Graduated from the University of British Columbia (UBC) with a double major in Creative Writing and English
+- Served as an editorial intern at the Canadian Broadcasting Corporation (CBC)
+- Published personal collection of English short stories "Between Two Shores"
+- Possess National Speech & Debate Association (NSDA) coaching certification
+
+## Teach a course
+
+- High School English Reading and Writing (Grade 9-12)
+- English speech and debate courses
+- AP English Literature & Composition
+- OSSLT preparation course
+
+## Teaching campus
+
+- North York campus (all day Saturday)
+- Markham Campus (Sunday afternoon)
+
+## Teaching results
+
+- Cumulatively tutored more than 550 students
+- **70%** scored 4 or above on the AP English Literature exam (global average 49%)
+- The students who led the team in 2023 won the third place as a team in the OSDU Ontario Debate League
+- Tutored students to win 2 gold awards and 5 silver awards in the Scholastic Writing Awards
+- 3 students’ articles were accepted by “The Varsity” (the U of T campus newspaper)
+- Many students have been admitted to top universities in North America with their outstanding personal statements
+
+## Teaching features
+
+- Teach reading and writing from the perspective of literary creators, focusing on the appeal and logic of words
+- Incorporate current affairs debates and Socratic Seminar into the classroom to cultivate critical thinking skills
+- One-to-one writing correction, providing detailed feedback and revision suggestions
+-Provide professional guidance on college application essays$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$faculty-teacher-profile-zhou-yutong-science$md$, $md$Grace Zhou—Science Teacher$md$, $md$#Grace Zhou—Science Teacher
+
+## Basic information
+
+- **Position**: Full-time Teacher/AP Science Course Leader
+- **Education**: Master of Biomedical Engineering, University of Toronto
+- **Certification**: OCT (Ontario College of Teachers) certified teacher
+- **Teaching experience**: 6 years
+
+## Educational background
+
+- Obtained a master's degree in biomedical engineering from the University of Toronto in 2016
+- Bachelor's degree in Life Sciences from McMaster University
+- Worked as a research assistant in the SickKids Children's Hospital research laboratory while studying
+- Published 2 SCI journal papers
+- Obtained the Graduate Diploma in Education from the University of Toronto OISE in 2018
+
+## Teach a course
+
+- High School Science Course – Biology (SBI3U/SBI4U)
+- High School Science Course - Chemistry (SCH3U/SCH4U)
+- AP Science Test Preparation Course (AP Biology / AP Chemistry)
+- Application guidance for health science-related universities
+
+## Teaching campus
+
+- Scarborough Campus (all day Saturday)
+- North York Campus (Sunday afternoon)
+
+## Teaching results
+
+- Cumulatively tutored more than 380 students
+- Score 5 on the AP Biology exam **40%** (global average 14%)
+- The average score of the high school biology students he teaches is above 88 points
+- In 2023, tutor 5 students to win Canadian Biology Olympiad (CBO) Bronze Medal or above
+- 8 students successfully admitted to McMaster Health Sciences major
+- Helped many students gain admission to the University of Toronto's Life Sciences and University of Waterloo's Pharmacy majors
+
+## Teaching features
+
+- With a biomedical research background, the teaching content is integrated into cutting-edge scientific research cases
+- Particularly good at tutoring students interested in medicine, pharmacy, and life sciences
+- Focus on cultivating experimental design thinking and scientific paper reading abilities
+- Original "concept map + experimental simulation" teaching method to help students build a systematic biological knowledge network$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$faculty-teacher-profile-ma-junjie-history-and-english$md$, $md$Jason Ma – History and ESL Teacher$md$, $md$# Jason Ma – History and ESL Teacher
+
+## Basic information
+
+- **Position**: Full-time teacher / ESL and history dual subject teacher
+- **Education**: Bachelor of History / Master of Education (MEd), York University
+- **Certification**: OCT (Ontario College of Teachers) certified teacher / TESL Ontario certification
+- **Teaching experience**: 9 years
+
+## Educational background
+
+- Obtained a master's degree in education from York University in 2015, with the research direction of multicultural education
+- Graduated from York University with a bachelor's degree in History (minor in East Asian Studies)
+- Born and raised in Canada, bilingual native speaker in Chinese and English
+- Served as an ESL support teacher in Markham Public Schools for 3 years
+- Holds dual subject teacher qualifications in Ontario history and ESL
+
+## Teach a course
+
+- Intensive ESL English Course
+- Canadian History (CHC2D)
+- World History (CHC2P/CHW3M)
+- History competition coaching
+
+## Teaching campus
+
+- Mississauga campus (all day Saturday)
+- Markham Campus (Sunday morning)
+
+## Teaching results
+
+- Cumulatively tutored more than 650 students
+- ESL students’ listening, speaking, reading and writing skills improved by an average of 30% within 3 months
+- The average score of students taking Canadian history courses is above 85
+- Coaching 5 new immigrant students in 2023 to jump from ESL D level to mainstream English courses in one year
+- Helped many international students to successfully adapt to the Ontario high school curriculum system
+- The "Canadian History Study Guide for New Immigrant Students" compiled by the Institute is widely used within the institution
+
+## Teaching features
+
+- As a CBC (Canadian-Born Chinese), we have a deep understanding of the dual language and cultural challenges faced by Chinese students.
+- Combining history teaching with English language proficiency training, killing two birds with one stone
+- Particularly good at helping new immigrant students quickly integrate into the Canadian school environment
+- The classroom is highly interactive and stimulates students' interest through historical role play and Model United Nations activities.
+- Regularly organize historical field trips (Ontario Museum, National Archives, etc.)$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$FACULTY$md$),
+($md$pricing-course-pricing-standards$md$, $md$Course pricing standards$md$, $md$# Course pricing standards
+
+## Course Types and Fees
+
+| Course Type | Class Size | Fees (Hourly) |
+|---------|---------|-------------------|
+| Small class | 6-8 people | $35-45 Canadian dollars |
+| Premium small class | 4-6 people | $50-60 Canadian dollars |
+| One-on-one tutoring | 1 person | $80-100 Canadian dollars |
+| Competition coaching | 1-2 people | $50-70 Canadian dollars |
+
+## Payment discount
+
+You can enjoy additional discounts by paying by semester. For details, please refer to the "Preferential Policy" document.
 
 ---
 
-### 6年级省考
+*The final right of interpretation belongs to the organization*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$PRICING_PAYMENT$md$),
+($md$pricing-invoices-and-taxes$md$, $md$Invoices and Taxes$md$, $md$# Invoices and Taxes
 
-| 项目 | 内容 |
-|------|------|
-| **考试科目** | 数学、英语（阅读+写作） |
-| **考试时间** | 5月 |
-| **考试形式** | 在线机考 |
-| **时长** | 约3-4小时（分散进行） |
+## Receipt provided
 
-**考试内容**：
+We provide each student with an official receipt for financial records and tax filing purposes.
 
-**英语**：
-- 阅读理解（多种文体）
-- 写作（多种体裁）
-- 语言知识
+## T2202 Education Tax Credit Form
 
-**数学**：
-- 数与运算
-- 代数
-- 几何与测量
-- 数据管理与概率
-- 财务素养
+As a registered formal education provider, we can provide our students with the **T2202 Education Tax Credit Form**.
+
+## Canada Education Tax Credit
+
+This institution is a Registered Education Institution in Canada, and the tuition fees paid by students can be used for Canadian education tax credits:
+
+- **Federal Education Credit** - Federal Education Amount
+- **Provincial Education Credit** - Provincial Education Amount
+
+Please consult a professional tax advisor for specific credit limits.
 
 ---
 
-### 9年级省考
+*Tax information is for reference only, please refer to the latest policies of the Canada Revenue Agency (CRA)*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$PRICING_PAYMENT$md$),
+($md$pricing-payment-method$md$, $md$Payment method$md$, $md$# Payment method
 
-| 项目 | 内容 |
-|------|------|
-| **考试科目** | 数学 |
-| **考试时间** | 1月/6月（两次机会） |
-| **考试形式** | 在线机考 |
-| **时长** | 90分钟 |
+## Acceptable payment methods
 
-**考试内容**：
-- 数与代数
-- 线性关系
-- 几何与测量
-- 财务素养
+We offer a variety of flexible payment options:
 
-**特别说明**：
-- 9年级数学省考成绩不影响高中毕业
-- 但会作为学校绩效评估指标
+- **e-Transfer** - electronic transfer
+- **Credit Card** - Visa/MasterCard
+- **Debit Card** - Debit Card
+- **Cash**
+- **CHECK**
+
+## Installment payment
+
+Installment payment is supported, up to **3 installments**.
 
 ---
 
-## 考试对毕业的影响
+*If you need to pay in installments, please communicate with the staff in advance to confirm*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$PRICING_PAYMENT$md$),
+($md$pricing-preferential-policies$md$, $md$Preferential policy$md$, $md$#Preferential policy
 
-### 3年级和6年级
-- **不影响毕业**
-- 不影响升学
-- 作为学生能力评估参考
-- 学校和家长可了解学生水平
+## 1. Multi-tech joint newspaper discount
 
-### 9年级数学
-- **不影响毕业**
-- 不影响升学
-- 是学校问责制的一部分
-- 成绩用于评估学校教学质量
+| Number of registered subjects | Discount |
+|-----------|------|
+| 2 subjects | 5% off |
+| 3 subjects | 10% off |
+| 4 subjects and above | 15% off |
 
-### OSSD毕业要求
-- EQAO成绩**不是**毕业必需项
-- 毕业主要看学分和OSSLT
+## 2. Brothers and sisters register at the same time
 
----
+Brothers and sisters who sign up at the same time will each enjoy an additional **95% discount**.
 
-## 家长需要知道的事
+## 3. Old and new rewards
 
-### 重要性认知
-- 了解孩子学术水平的机会
-- 与全省学生比较的基准
-- 发现学习弱点的工具
+If a new student is recommended to register successfully, both the recommender and the new student will each receive a **$50 Canadian dollar** tuition deduction.
 
-### 如何准备
-- 不需要特殊备考
-- 保持正常学习节奏
-- 确保孩子了解考试形式
-- 减轻考试压力
+## 4. Early bird discount
 
-### 成绩解读
-- 1-4级评分（4级为最高）
-- 关注孩子是否达到年级标准
-- 与老师沟通了解具体情况
+Register **2 weeks** before the course starts to enjoy a **95% discount**.
+
+## 5. One-time payment for the whole year
+
+Pay the full year's tuition at one time and enjoy a **10% discount**.
 
 ---
 
-## EQAO评分等级
+*Preferential policies can be stacked, please contact customer service for details*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$PRICING_PAYMENT$md$),
+($md$pricing-refund-policy$md$, $md$Refund Policy$md$, $md$#Refund Policy
 
-| 等级 | 含义 |
-|------|------|
-| 4 | 超出预期 |
-| 3 | 达到预期 |
-| 2 | 接近预期 |
-| 1 | 需要支持 |
+## Refund standard
+
+| Refund time node | Refund ratio |
+|-------------|---------|
+| Before the course starts | Full refund |
+| Within 7 days after class starts | 70% refund |
+| Within 14 days after class starts | 50% refund |
+| 14 days after class starts | No refunds |
+
+## Cost Calculation Instructions
+
+- The deduction will be calculated based on **actual class hours** for classes already in progress
+-Textbook fees, management fees and other expenses will be handled according to the actual situation
 
 ---
 
-## 对大学申请的影响
+*Refund application requires valid identification and refund will be completed within 2-4 weeks*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$PRICING_PAYMENT$md$),
+($md$teaching-ops-assignments-and-assessments$md$, $md$Assignments and Assessments$md$, $md$# Assignments and Assessments
 
-### 直接影响
-- **无直接影响**
-- 不计入大学申请分数
+## Homework assignment
 
-### 间接影响
-- 3/6年级成绩可能影响高中选课分班
-- 9年级数学成绩可能影响11-12年级数学课程选择
-- 可能影响Academic/Applied分轨
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
-($md$安省教育-ossd高中毕业要求-2024新版$md$, $md$OSSD高中毕业要求（2024新版）$md$, $md$# OSSD高中毕业要求（2024新版）
+- The teacher will assign appropriate homework after each class
+- The homework content consolidates the knowledge points learned in that class
 
-## 总体要求
+## Assignment submission
 
-安大略省高中毕业证书（Ontario Secondary School Diploma, OSSD）需要满足以下全部要求才能获得。
+- Students need to submit their homework **before the next class**
+- Failure to submit assignments on time will affect your usual grades
 
-## 学分要求
+## Assignment correction and feedback
 
-### 2024年后入学的新生（New Requirements）
+- After the teacher corrects the homework, it will be returned to the students
+- Teachers will provide detailed homework feedback to help students understand their shortcomings
 
-| 类别 | 学分数 |
-|------|--------|
-| **必修学分** | 17学分 |
-| **选修学分** | 13学分 |
-| **总学分** | **30学分** |
+## Periodic quizzes
 
-### 2024年前入学的学生（Legacy Requirements）
+- Take a monthly quiz
+- Test scores are included in the daily evaluation system$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$TEACHING_OPS$md$),
+($md$teaching-ops-class-discipline-and-requirements$md$, $md$Class discipline and requirements$md$, $md$# Class discipline and requirements
 
-| 类别 | 学分数 |
-|------|--------|
-| **必修学分** | 18学分 |
-| **选修学分** | 12学分 |
-| **总学分** | **30学分** |
+## Arrive at school on time
 
-## 必修学分明细（17-18学分）
+- Students should arrive at school on time
+- Those who are late for more than 15 minutes will not be allowed to enter the classroom and will need to arrange make-up classes.
 
-### 17学分要求（2024年后）
-- 英语：4学分（9-12年级各1学分）
-- 数学：4学分（至少1学分在11或12年级）
-- 科学：2学分
-- 加拿大历史：1学分
-- 加拿大地理：1学分
-- 艺术：1学分
-- 健康与体育：1学分
-- 法语：1学分
-- 职业教育：0.5学分
-- 公民教育：0.5学分
-- **STEM综合**：1学分（新增）
-- **财务 Literacy**：已包含在10年级数学中
+## Classroom Discipline
 
-### 18学分要求（2024年前）
-- 英语：4学分
-- 数学：3学分
-- 科学：2学分
-- 加拿大历史：1学分
-- 加拿大地理：1学分
-- 艺术：1学分
-- 健康与体育：1学分
-- 法语：1学分
-- 职业教育：0.5学分
-- 公民教育：0.5学分
-- 额外必修：根据选择的学习路径
+- The use of mobile phones is prohibited in class (unless required for teaching)
+-Keep the classroom quiet and respect teachers and classmates
+- Actively speak up and participate in class discussions
 
-## 其他毕业要求
+## School supplies
 
-### 社区服务
-- **要求**：40小时社区服务
-- **目的**：培养学生社会责任感和公民意识
-- **可在校外完成**：包括志愿者活动、社区服务等
+- Students need to bring school supplies and teaching materials
+- Those who do not bring teaching materials need to communicate with the teacher in advance$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$TEACHING_OPS$md$),
+($md$teaching-ops-leave-and-make-up-class-policy$md$, $md$Leave and make-up lesson policy$md$, $md$# Leave and make-up lesson policy
 
-###  literacy测试
-- **OSSLT**：Ontario Secondary School Literacy Test
-- **时间**：通常在10年级进行
-- **通过方式**：
-  - 通过OSSLT考试
-  - 或完成OSSLC（Ontario Secondary School Literacy Course）
+## Leave regulations
 
-### 在线学习要求
-- **要求**：2个在线学习学分
-- **适用**：2020年后入学的学生
-- **目的**：培养数字化学习能力
+- **Advance Notification**: Please notify the teacher or the front desk 24 hours in advance when requesting leave.
+- **How to apply for leave**: You can apply for leave through WeChat, phone or registration at the front desk, etc.
 
-### STEM学分（新要求）
-- **适用**：2024年后入学的9年级学生
-- **可通过以下课程获得**：
-  - 高中STEM课程
-  - 技术教育课程
-  - 计算机科学课程
-  - 合作教育（Co-op）中的STEM相关经历
+## Arrangements for make-up lessons
 
-### 财务 Literacy
-- **包含内容**：已整合到10年级数学课程中
-- **涵盖主题**：预算、储蓄、税务、投资基础等
+- After students ask for leave, they can be transferred to other classes of the same level to make up lessons.
+- If make-up lessons cannot be arranged, students can watch the course recording for self-study
 
-## 学分转换
+## Limit on the number of leave requests
 
-从其他省份或国家转入的学生，学分可以转换，但需满足安省毕业要求。
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
-($md$安省教育-大学申请指南$md$, $md$大学申请指南$md$, $md$# 大学申请指南
+- Maximum number of leave requests **3 times per semester**
+- Exceeding the number of times will affect the semester evaluation score$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$TEACHING_OPS$md$),
+($md$teaching-ops-quiz-and-examination-policy$md$, $md$Quiz & Exam Policy$md$, $md$#Quiz & Exam Policy
 
-## OUAC系统介绍
+## Big Examination Arrangement
 
-Ontario Universities' Application Centre (OUAC) 是安省大学统一申请平台。
+- There will be one major exam each semester: **midterm** and **final**
+- The major exam scores account for an important proportion of the total semester grade
 
-### 申请通道
+## Competition Mock Exam
 
-| 通道 | 适用对象 | 代码 |
+- Arrange special mock exams before the competition
+- Help students become familiar with competition question types and exam rhythm
+
+## Score feedback
+
+-Test results will be reported back to parents within **one week**
+- Parents can check student scores through WeChat or phone
+
+## Test paper analysis
+
+- Parents can make an appointment with the teacher for **individual test paper analysis**
+- Teachers will provide targeted learning suggestions based on students’ answers to questions$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$TEACHING_OPS$md$),
+($md$teaching-ops-teaching-progress-synchronization$md$, $md$Teaching progress synchronization$md$, $md$# Teaching progress synchronization
+
+## Teaching mode
+
+This center provides three teaching modes. Parents can choose the appropriate class according to their children’s needs:
+
+### 1. Synchronize school progress
+
+- Consolidate what was learned in school that week
+- Cooperate with the school's teaching rhythm to help students lay a solid foundation
+
+### 2. Preview mode
+
+- Learn in advance what will be taught in school
+- Let students feel more confident when new lessons arrive
+
+### 3. Competition mode
+
+- Special training for various competitions
+- Strengthen the cultivation of problem-solving skills and thinking ability
+
+## Class selection
+
+- Parents can choose different classes based on their children’s learning goals and needs
+- If you need to adjust the teaching mode, you can communicate with the teacher to change classes$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$TEACHING_OPS$md$),
+($md$parent-comms-academic-report$md$, $md$academic report$md$, $md$# academic report
+
+## Monthly Report
+
+Sent once a month, content includes:
+
+- Attendance
+- Homework completion status
+- Test scores
+- Teacher comments
+
+## Term Report
+
+A detailed report will be sent at the mid-term and at the end of the term, including:
+
+- Learning progress points
+- Points to be improved
+- Next stage goals
+
+---
+
+> 📊 The semester report will be personalized based on the child's comprehensive performance to help parents better understand their child's learning status.$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$HOME_SCHOOL_COMMS$md$),
+($md$parent-comms-daily-communication-channels$md$, $md$Daily communication channels$md$, $md$#Daily communication channels
+
+## Class WeChat group
+
+- **Group Settings**: Each class has an exclusive class WeChat group
+- **Members in the group**: Head teacher + classroom teacher + teaching assistant + parent
+- **Published content**:
+  - Class summary
+  - Homework reminder
+  - Event notifications
+- **Emergency Contact**: In case of emergency, please contact the front desk directly
+
+---
+
+> 💡 It is recommended that parents check group messages every day to avoid missing important notifications.$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$HOME_SCHOOL_COMMS$md$),
+($md$parent-comms-emergency-handling$md$, $md$Emergency handling$md$, $md$# Emergency handling
+
+## The child is unwell
+
+- Immediately notify parents to pick up their children
+- Assist in arranging medical treatment when necessary
+
+## Injuries
+
+- Send to hospital as soon as possible
+- Notify parents immediately
+
+## Behavioral issues
+
+- Communicate with parents in a timely manner
+- Discuss solutions together
+
+---
+
+> 🚨 In case of emergency, please stay calm and cooperate with the school in handling relevant matters.$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$HOME_SCHOOL_COMMS$md$),
+($md$parent-comms-parent-involvement$md$, $md$parent involvement$md$, $md$#parent involvement
+
+## Open Day
+
+Held once every semester, parents can enter the campus to observe classes and learn about their children's learning at school.
+
+## Parent Seminar
+
+Educational themed sharing sessions are held regularly, and educational experts or senior teachers are invited to provide parents with parenting knowledge and educational suggestions.
+
+## Volunteer
+
+Parents are welcome to actively participate in school activity organizations, contribute your efforts and time, and jointly create a better learning environment for children.
+
+---
+
+> 🤝 Thank you for your support and participation in school work!$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$HOME_SCHOOL_COMMS$md$),
+($md$parent-comms-parent-teacher-meeting-arrangements$md$, $md$Parent-teacher meeting arrangement$md$, $md$#Parent-teacher meeting arrangement
+
+## Meeting time
+
+- **Mid-term parent-teacher conference**: every November
+- **End-of-semester parent-teacher conference**: March every year
+
+## Meeting format
+
+Held offline or online (specific format will be notified separately)
+
+## Meeting content
+
+- Semester summary
+- Analysis of child performance
+- Next stage planning
+
+## Individual interview
+
+Parents can make an appointment to have an individual interview with the teacher to discuss their child’s specific situation in depth.
+
+---
+
+> 📅 Please pay attention to the specific meeting notice and appointment link in the class group.$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$HOME_SCHOOL_COMMS$md$),
+($md$ontario-education-college-application-guide$md$, $md$College Application Guide$md$, $md$# College Application Guide
+
+## OUAC system introduction
+
+Ontario Universities' Application Center (OUAC) is the unified application platform for universities in Ontario.
+
+### Application channel
+
+| Channel | Applicable objects | Code |
 |------|----------|------|
-| **101通道** | 安省在校高中生 | 需通过学校提交 |
-| **105通道** | 外省/国际生/往届生 | 自主申请 |
+| **101 Channel** | High school students in Ontario | Must be submitted through the school |
+| **Channel 105** | Other provinces/international students/past students | Independent application |
 
-### 101通道特点
-- 通过学校 Guidance Counselor 提交
-- 有专属申请时间段
-- 通常9月开始申请
-- 享受优先审核
+### 101 channel features
+- Submit through school Guidance Counselor
+- There is an exclusive application period
+- Application usually starts in September
+- Enjoy priority review
 
-### 105通道特点
-- 自主在线申请
-- 申请时间相对灵活
-- 需要提供完整成绩单
+### 105 channel features
+- Independent online application
+- The application time is relatively flexible
+- Complete transcripts required
 
-## 申请材料
+## Application materials
 
-### 核心材料
-1. **成绩单**：9-11年级完整成绩 + 12年级预估分
-2. **语言成绩**：雅思/托福（如需要）
-3. **申请表**：通过OUAC填写
-4. **申请费**：每个专业约$150-200加币
+### Core Materials
+1. **Transcript**: Complete scores for grades 9-11 + predicted scores for grade 12
+2. **Language Score**: IELTS/TOEFL (if required)
+3. **Application Form**: Fill in via OUAC
+4. **Application fee**: approximately $150-200 Canadian dollars per major
 
-### 补充材料（Supplementary）
-- **个人陈述**（Personal Statement）
-- **作品集**（针对艺术设计专业）
-- **额外文书**（部分专业）
-- **面试**（部分专业）
+### Supplementary
+- **Personal Statement** (Personal Statement)
+- **Portfolio** (for art and design majors)
+- **Additional Instruments** (for some majors)
+- **Interview** (some majors)
 
-## Top 6 均分计算
+## Top 6 average calculation
 
-### 计算规则
-- 取6门最高分必修课计算平均分
-- 通常包括12年级英语和目标专业相关课程
+### Calculation rules
+- Take the 6 required courses with the highest scores to calculate the average score
+- Usually includes Grade 12 English and target major-related courses
 
-### 热门专业Top 6示例
+### Top 6 examples of popular majors
 
-| 专业 | 典型课程组合 |
+| Major | Typical course combination |
 |------|--------------|
-| 工程 | 英语, 高等函数, 微积分, 物理, 化学, (任选) |
-| 计算机科学 | 英语, 高等函数, 微积分, 计算机科学, 物理, (任选) |
-| 商科 | 英语, 高等函数, 微积分, 经济, 会计, (任选) |
-| 生命科学 | 英语, 高等函数, 生物, 化学, 物理, (任选) |
+| Engineering | English, Advanced Functions, Calculus, Physics, Chemistry, (optional) |
+| Computer Science | English, Advanced Functions, Calculus, Computer Science, Physics, (optional) |
+| Business | English, Advanced Functions, Calculus, Economics, Accounting, (optional) |
+| Life Sciences | English, Advanced Functions, Biology, Chemistry, Physics, (optional) |
 
-## 热门大学录取参考分数
+## Popular university admission reference scores
 
-### 多伦多大学（U of T）
-- **工程**：95+
-- **计算机科学**：92+
-- **生命科学**：88+
-- **商科（Rotman）**：92+
-- **艺术与科学**：88+
+### University of Toronto (U of T)
+- **Engineering**: 95+
+- **Computer Science**: 92+
+- **Life Sciences**: 88+
+- **Business (Rotman)**: 92+
+- **Arts and Sciences**: 88+
 
-### 滑铁卢大学（University of Waterloo）
-- **工程**：93+
-- **计算机科学 (CS)**：90+
-- **数学**：90+
-- **科学与环境**：88+
-- **建筑**：90+
+### University of Waterloo
+- **Engineering**: 93+
+- **Computer Science (CS)**: 90+
+- **Math**: 90+
+- **Science and Environment**: 88+
+- **Buildings**: 90+
 
-### 女皇大学（Queen's University）
-- **工程**：90+
-- **商科（Smith）**：90+
-- **健康科学**：90+
+### Queen's University
+- **Engineering**: 90+
+- **Business (Smith)**: 90+
+- **Health Sciences**: 90+
 
-### 西安大略大学（Western）
-- **商科（Ivey）**：92+
-- **工程**：88+
-- **医学预科**：88+
+### University of Western Ontario (Western)
+- **Business (Ivey)**: 92+
+- **Engineering**: 88+
+- **Premed**: 88+
 
-### 麦克马斯特大学（McMaster）
-- **工程**：92+
-- **健康科学**：92+
-- **科学**：85+
+###McMaster University (McMaster)
+- **Engineering**: 92+
+- **Health Sciences**: 92+
+- **Science**: 85+
 
-### 约克大学（York）
-- **商科（Schulich）**：88+
-- **工程**：80+
+###York University
+- **Business (Schulich)**: 88+
+- **Engineering**: 80+
 
-## 申请时间线
+## Application timeline
 
-### 9年级
-- 了解各大学及专业
-- 保持良好成绩
+### Grade 9
+- Learn about various universities and majors
+- Maintain good grades
 
-### 10年级
-- 探索兴趣方向
-- 开始准备课外活动
+### Grade 10
+- Explore areas of interest
+- Start preparing for extracurricular activities
 
-### 11年级
-- 确定目标专业
-- 了解具体申请要求
-- 开始准备语言考试
+### Grade 11
+- Determine target major
+- Understand specific application requirements
+- Start preparing for the language test
 
-### 12年级（关键年）
+### Grade 12 (Key Year)
 
-| 时间 | 事项 |
+| Time | Matter |
 |------|------|
-| 9月 | OUAC申请开放（101通道） |
-| 10月 | 补充材料截止 |
-| 11月 | 早申请截止（部分专业） |
-| 12月 | 大部分专业常规申请截止 |
-| 次年1-2月 | 面试/补充材料 |
-| 次年3-5月 | 录取通知发放 |
-| 次年6月 | 选择offer并确认 |
+| September | OUAC application is open (channel 101) |
+| October | Deadline for supplementary materials |
+| November | Early application deadline (some majors) |
+| December | Regular application deadline for most majors |
+| January-February of the following year | Interview/supplementary materials |
+| March-May of the following year | Admission notice is issued |
+| June of the following year | Select offer and confirm |
 
-## 补充申请（Supplementary Application）
+## Supplementary Application
 
-### 需要补充申请的专业
-- 商科（Rotman, Ivey, Schulich等）
-- 工程（部分）
-- 护理
-- 艺术设计（作品集）
-- 建筑
+### Majors that require supplementary application
+- Business (Rotman, Ivey, Schulich, etc.)
+- Engineering (Part)
+- care
+- Art design (portfolio)
+- Architecture
 
-### 准备建议
-- 提前了解题目
-- 突出个人特色
-- 展示领导力和社区贡献
-- 注意字数和格式要求
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
-($md$安省教育-安省中小学教育体系概述$md$, $md$安省中小学教育体系概述$md$, $md$# 安省中小学教育体系概述
+### Prepare suggestions
+- Understand the questions in advance
+- Highlight personal characteristics
+- Demonstrate leadership and community contribution
+- Pay attention to word count and formatting requirements$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
+($md$ontario-education-eqao-provincial-exam$md$, $md$EQAOprovincial examination$md$, $md$#EQAOprovincial examination
 
-## 教育阶段划分
+## What is EQAO?
 
-### 小学阶段（Elementary School）
-- **年级范围**：JK（Junior Kindergarten）至8年级
-- **JK和SK**：相当于幼儿园大班和小班（4-5岁）
-- **1-8年级**：相当于中国的小学+初中
+The Education Quality and Accountability Office (EQAO) is Ontario's education quality assessment office and is responsible for unified assessment and testing across the province.
 
-### 高中阶段（Secondary School）
-- **年级范围**：9至12年级
-- **相当于中国**：高中阶段
-
-## 学年结构
-
-| 项目 | 说明 |
-|------|------|
-| 开学时间 | 9月初 |
-| 结束时间 | 次年6月底 |
-| 学期制 | Semester制，每学年2个学期 |
-| 第一学期 | 9月至次年1月 |
-| 第二学期 | 2月至6月 |
-
-## 安省教育特色
-
-### 教育规模
-- 安大略省是加拿大最大省份
-- 学生人数全加拿大第一
-- 教育资源丰富，学校选择多样
-
-### 教育体系特点
-- 属地管理：由各教育局（School Board）负责
-- 公立学校免学费（本地居民）
-- 英法双语教学机会
-- 丰富的课外活动体系
-
-## 主要教育类型
-
-### 公立学校（Public School）
-- 由政府资助
-- 免费教育
-- 按学区就近入学
-
-### 天主教学校（Catholic School）
-- 由天主教会运营
-- 同样接受政府资助
-- 需要参加宗教课程
-
-### 私立学校（Private School）
-- 自主运营，学费自理
-- 入学要求较高
-- 提供更丰富的AP/IB课程
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
-($md$安省教育-安省主要教育局介绍$md$, $md$安省主要教育局介绍$md$, $md$# 安省主要教育局介绍
-
-## 教育局概览
-
-安大略省有多个主要教育局，每个局管辖特定区域的公立学校。
+### Assessment purpose
+- Measure students’ academic level
+- Evaluate school and education system performance
+- Provide data support for education policy
 
 ---
 
-## 约克区教育局（YRDSB）
+## Examination details for each grade
 
-### 基本信息
-- **全称**：York Region District School Board
-- **辖区**：约克区（York Region）
-- **学生人数**：约21万
-- **学校数量**：210多所
+### Grade 3 Provincial Examination
 
-### 覆盖城市
-- Markham（万锦）
-- Richmond Hill（列治文山）
-- Vaughan（旺市）
-- Newmarket（新市）
-- Aurora（奥罗拉）
+| Project | Content |
+|------|------|
+| **Test subjects** | Mathematics, English (reading + writing) |
+| **Examination Time** | May |
+| **Examination Format** | Online computer-based test + paper-and-pencil test |
+| **Duration** | About 3-4 hours (spread out) |
+
+**Exam content**:
+
+**English**:
+- Reading Comprehension (fiction + non-fiction)
+- Writing (narrative + informational)
+- Language use
+
+**Math**:
+- Numbers and operations
+- Introduction to Algebra
+- Geometry and Measurement
+- Data management
+- Financial literacy
+
+---
+
+### Provincial Examination for Grade 6
+
+| Project | Content |
+|------|------|
+| **Test subjects** | Mathematics, English (reading + writing) |
+| **Examination Time** | May |
+| **Examination Format** | Online computer-based exam |
+| **Duration** | About 3-4 hours (spread out) |
+
+**Exam content**:
+
+**English**:
+- Reading comprehension (multiple genres)
+- Writing (various genres)
+-Language knowledge
+
+**Math**:
+- Numbers and operations
+- Algebra
+- Geometry and Measurement
+- Data management and probability
+- Financial literacy
+
+---
+
+### Grade 9 Provincial Examination
+
+| Project | Content |
+|------|------|
+| **Examination Subjects** | Mathematics |
+| **Examination Time** | January/June (two opportunities) |
+| **Examination Format** | Online computer-based exam |
+| **Duration** | 90 minutes |
+
+**Exam content**:
+- Numbers and Algebra
+- Linear relationship
+- Geometry and Measurement
+- Financial literacy
+
+**Special Note**:
+- Grade 9 math provincial exam scores do not affect high school graduation
+- But it will be used as an indicator of school performance evaluation
+
+---
+
+## The impact of exams on graduation
+
+### Grade 3 and Grade 6
+- **Does not affect graduation**
+- Does not affect further studies
+- As a reference for student ability assessment
+- Schools and parents can understand students’ level
+
+### Grade 9 Mathematics
+- **Does not affect graduation**
+- Does not affect further studies
+- Be part of the school's accountability system
+- Scores are used to evaluate school teaching quality
+
+### OSSD Graduation Requirements
+- EQAO scores are **not** required for graduation
+-Graduation mainly depends on credits and OSSLT
+
+---
+
+## What parents need to know
+
+### Importance awareness
+- Opportunity to learn about your child’s academic level
+- Benchmarks for comparison with students across the province
+- Tools for discovering learning weaknesses
+
+### How to prepare
+- No special preparation required
+- Maintain a normal learning rhythm
+- Make sure your child understands the test format
+- Reduce exam stress
+
+### Interpretation of results
+- Rating 1-4 (level 4 is the highest)
+- Pay attention to whether the child meets grade standards
+- Communicate with the teacher to understand the specific situation
+
+---
+
+## EQAO rating scale
+
+| Level | Meaning |
+|------|------|
+| 4 | Exceeded expectations |
+| 3 | Meet expectations |
+| 2 | Close to expectations |
+| 1 | Need support |
+
+---
+
+## Impact on college applications
+
+### Direct impact
+- **No direct impact**
+- Does not count towards college application scores
+
+### Indirect impact
+- Grade 3/6 grades may affect high school course selection and placement
+- Grade 9 math scores may affect grade 11-12 math course selections
+- May affect the Academic/Applied track split$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
+($md$ontario-education-high-school-course-selection-guide$md$, $md$High School Course Selection Guide$md$, $md$# High School Course Selection Guide
+
+## Course Types for Grades 9-10
+
+### Academic (academic)
+- **Difficulty**: Higher
+- **Features**: Strong theoretical basis, preparation for college preparatory studies
+- **Suitable**: Students with strong academic ability and ready to apply to university
+- **Course Code**: ends with "D" (such as ENG2D, MFM2D)
+
+### Applied (application type)
+- **Difficulty**: Low
+- **Features**: Pay more attention to practical applications
+- **Suitable**: Students who prefer practical learning
+- **Course Code**: Ending with "P" (such as ENG2P, MFM2P)
+
+### Conversion mechanism
+- Grades 9-10 can switch between Academic and Applied
+- Grades 11-12 are divided into four types: University, College, Mixed, and Open
+
+## Course Types for Grades 11-12
+
+### University (university preparatory)
+- **Code**: ends with "U"
+- **Goal**: Apply to college
+- **Difficulty**: Highest
+- **Example**: ENG4U, MHF4U
+
+### College (College Preparatory Course)
+- **Code**: ends with "C"
+- **Goal**: Apply to College (junior college)
+- **Difficulty**: Moderate
+- **Example**: ENG4C, MBF4C
+
+### Mixed
+- **Code**: ends with "M"
+- **Features**: You can apply to universities and colleges at the same time
+- **Difficulty**: Medium
+
+### Open
+- **Code**: ends with "O"
+- **Feature**: Any student can choose
+- **Purpose**: To meet graduation credit requirements or to expand interests
+
+## The impact of course selection on college applications
+
+### Key Principles
+1. **Goal-oriented**: Select courses according to university major requirements
+2. **Plan Ahead**: Grade 11 courses affect optional courses in Grade 12
+3. **Credit Order**: Some courses have prerequisites
+
+### Common major course selection requirements
+
+| Professional Direction | Required Courses |
+|----------|----------|
+| Engineering | Advanced Functions (MHF4U), Calculus (MCV4U), Physics, Chemistry |
+| Computer Science | Advanced Functions, Calculus, Computer Science (ICS4U) |
+| Business | Advanced Functions, Calculus (advised), Accounting |
+| Life Sciences | Advanced Functions, Biology, Chemistry |
+| Social Sciences | English, Mathematics (recommended) |
+| Art and Design | English, Portfolio |
+
+## Common misunderstandings in course selection
+
+### ❌ Misunderstanding 1: 9th graders choose courses at will
+- 9th grade grades will affect high school GPA
+- Affects the types of courses available in Grade 10
+
+### ❌ Misunderstanding 2: Procrastinating Math Course
+- Many university majors require grade 12 mathematics
+- It is recommended to start taking advanced mathematics in grade 11
+
+### ❌ Misunderstanding 3: Only look at interests but not requirements
+- Must meet the prerequisite course requirements for the university major
+- Check university application requirements in advance
+
+### ❌ Myth 4: It doesn’t matter if you have low scores in required courses
+- Universities look at the top 6 average scores
+- Required courses are often among the Top 6
+
+### ❌ Misunderstanding 5: The harder it is to choose courses, the better
+- Based on your academic ability
+- Failure will affect graduation and college application
+
+## Course selection suggestions
+
+### Grade 9
+- Try different types of courses to understand your strengths
+- Maintain good grades and lay a solid foundation for the future
+
+### Grade 10
+- Start thinking about future career direction
+- Understand the course requirements for university majors
+
+### Grades 11-12
+- Select courses strictly in accordance with university major requirements
+- Reasonably arrange the course difficulty gradient
+- Pay attention to the pre-relationship between courses$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
+($md$ontario-education-introduction-to-ap-and-ib-system$md$, $md$Introduction to AP and IB systems$md$, $md$# Introduction to AP and IB systems
+
+## AP course system
+
+### What is AP?
+- **Full name**: Advanced Placement (College Preparatory Course)
+- **Sponsor**: College Board (College Board)
+- **Purpose**: Let high school students experience college courses in advance
+
+### AP course features
+- Take college-difficulty courses in high school
+- Global unified examination in May every year
+- Scoring scale: 1-5 points
+- Scores of 4 or above can be exchanged for university credits (specifically determined by each university)
+
+### AP exam scoring
+
+| Score | Meaning | College Credit Recognition |
+|------|------|--------------|
+| 5 | Excellent | ✓ Recognized by most schools |
+| 4 | Good | ✓ Recognized by most schools |
+| 3 | Pass | △ Recognized by some schools |
+| 2 | Fail | ✗ Usually not recognized |
+| 1 | Very poor | ✗ Disapproval |
+
+### Popular AP Subjects
+- AP Calculus AB/BC (calculus)
+- AP Physics
+- AP Chemistry
+- AP Biology
+-AP Computer Science
+-AP English Literature
+- AP History
+- AP Economics
+
+### The value of AP to college applications
+- Demonstrate a spirit of academic challenge
+- Can be exchanged for college credits, saving money and time
+- Improve the competitiveness of university applications
+
+---
+
+## IB Curriculum System
+
+### What is IB?
+- **Full name**: International Baccalaureate (International Baccalaureate Course)
+- **Organizer**: IBO (International Baccalaureate Organization)
+- **Headquarters**: Geneva, Switzerland
+
+### IB course features
+- Complete two-year high school program (DP)
+- Covers 6 subject groups
+- Includes EE (Extended Essay) + CAS (Creation, Action, Service)
+- Global unified assessment
+
+### IB course classification
+
+| Level | Grade | Description |
+|------|------|------|
+| PYP | Grades 1-5 | Primary Years Program |
+| MYP | Grades 6-10 | Middle Years Program |
+| DP | Grades 11-12 | Diploma Program |
+
+### IB scoring system
+- Maximum 7 points per course
+- Maximum 3 points for EE and CAS
+- The maximum total score is 45 points
+- 24 points qualifying line
+- 30+ points can apply to top universities
+
+### IB curriculum 6 major subject groups
+1. Language and Literature
+2. Language acquisition
+3. Individual and society
+4. Science
+5. Mathematics
+6. Art
+
+---
+
+## Toronto Area AP/IB Schools
+
+### High Schools Offering AP Courses
+- **Bayview Secondary School** (York Region)
+- **St. Robert Catholic High School** (York Region)
+- **Earl Haig Secondary School** (Toronto Public School)
+- **Unionville High School** (York Region)
+- **Markville Secondary School** (York Region)
+
+### High schools offering IB courses
+- **Bayview Secondary School** (IB PYP, MYP, DP)
+- **St. Michael's College School** (IB DP)
+- **Upper Canada College** (IB DP, private)
+- **Lakefield College School** (IB DP, private)
+- **Toronto French School** (IB DP)
+
+### AP vs IB comparison
+
+| Comparison items | AP | IB |
+|--------|----|----|
+| Course length | 1 year/1 semester | 2 years full program |
+| Examination | May every year | Unified examination after two years |
+| Credit transfer | 4 points or more | 5 points or more |
+| Comprehensive requirements | Flexible | EE+CAS+TOK |
+| Tuition | Lower | Higher |
+
+---
+
+## Course selection suggestions
+
+### Suitable for AP students
+- Strong academic ability
+- Interested in specific subjects
+- Want to exchange credits in advance
+- Don’t want to be restricted by IB’s strict framework
+
+### Suitable for IB students
+- Strong comprehensive ability
+- Pursue a comprehensive education
+- Strong English skills
+- Strong time management skills
+- Targeting top universities$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
+($md$ontario-education-introduction-to-major-education-bureaus-in-ontario$md$, $md$Introduction to major education bureaus in Ontario$md$, $md$#Introduction to major education bureaus in Ontario
+
+## Education Bureau Overview
+
+Ontario has several major school boards, each with jurisdiction over public schools in a specific area.
+
+---
+
+## York Region District School Board (YRDSB)
+
+### Basic information
+- **Full name**: York Region District School Board
+- **Jurisdiction**: York Region
+- **Number of students**: approximately 210,000
+- **Number of schools**: more than 210
+
+### Covering cities
+- Markham
+-Richmond Hill
+- Vaughan
+- Newmarket
+-Aurora
 - East Gwillimbury
-- Georgina
-- King
+-Georgina
+-King
 - Whitchurch-Stouffville
 
-### 教育特点
-- 学业成绩优异
-- 亚裔移民社区集中
-- 丰富的IB/AP课程资源
-- 著名学校：Bayview SS, Markville SS, Unionville SS
+### Educational features
+- Excellent academic performance
+-Concentrated in Asian immigrant communities
+- Rich IB/AP course resources
+- Famous schools: Bayview SS, Markville SS, Unionville SS
 
-### 评分与排名
-- 整体教育质量较高
-- 学校排名普遍较好
-- 竞争激烈
+### Ratings and Rankings
+- The overall quality of education is high
+-School rankings are generally good
+- Competition is fierce
 
 ---
 
-## 多伦多公立教育局（TDSB）
+## Toronto District School Board (TDSB)
 
-### 基本信息
-- **全称**：Toronto District School Board
-- **辖区**：多伦多市（除天主教学校外）
-- **学生人数**：约24万
-- **学校数量**：600多所
+### Basic information
+- **Full name**: Toronto District School Board
+- **Jurisdiction**: City of Toronto (except Catholic schools)
+- **Number of students**: approximately 240,000
+- **Number of schools**: more than 600
 
-### 覆盖区域
-- 多伦多市区
-- Etobicoke
-- North York
-- Scarborough
+### Coverage area
+- Downtown Toronto
+-Etobicoke
+-North York
+-Scarborough
 - East York
 
-### 教育特点
-- 加拿大最大教育局
-- 多元化程度高
-- 各类学校资源丰富
-- 著名学校：Earl Haig SS, Marc Garneau CI, Dr. Norman Bethune CI
+### Educational features
+-Canada’s largest education board
+- High degree of diversification
+- Rich resources for various schools
+- Famous schools: Earl Haig SS, Marc Garneau CI, Dr. Norman Bethune CI
 
-### 评分与排名
-- 学校差异较大
-- 优质学校竞争激烈
-- 也有一些学校需要改进
-
----
-
-## 多伦多天主教教育局（TCDSB）
-
-### 基本称**
-- **全称**：Toronto Catholic District School Board
-- **辖区**：多伦多市
-- **学生人数**：约9万
-- **学校数量**：200多所
-
-### 教育特点
-- 天主教价值观教育
-- 学术要求严格
-- 校风较好
-- 著名学校：St. Michael's College School, Mary Ward CSS
-
-### 入学要求
-- 优先录取天主教家庭学生
-- 非天主教学生也可申请
-- 需提供宗教课程
+### Ratings and Rankings
+- Schools vary greatly
+- Competition among high-quality schools is fierce
+- There are also some schools that need improvement
 
 ---
 
-## 皮尔区教育局（PDSB）
+## Toronto Catholic District School Board (TCDSB)
 
-### 基本信息
-- **全称**：Peel District School Board
-- **辖区**：皮尔区（Peel Region）
-- **学生人数**：约15万
-- **学校数量**：260多所
+### Basic name**
+- **Full name**: Toronto Catholic District School Board
+- **Jurisdiction**: City of Toronto
+- **Number of students**: approximately 90,000
+- **Number of schools**: more than 200
 
-### 覆盖城市
-- Mississauga（密西沙加）
-- Brampton（布兰普顿）
+### Educational features
+- Catholic values education
+- Strict academic requirements
+- Good school spirit
+- Famous schools: St. Michael's College School, Mary Ward CSS
+
+### Admission requirements
+- Priority will be given to students from Catholic families
+- Non-Catholic students can also apply
+- Religious courses required
+
+---
+
+## Peel District School Board (PDSB)
+
+### Basic information
+- **Full name**: Peel District School Board
+- **Jurisdiction**: Peel Region
+- **Number of students**: approximately 150,000
+- **Number of schools**: more than 260
+
+### Covering cities
+- Mississauga
+- Brampton
 - Caledon
 
-### 教育特点
-- 多元文化社区
-- 近年来学业表现提升
-- 著名学校：Port Credit SS, St. Francis Xavier SS, Glenforest SS
+### Educational features
+- Multicultural community
+- Academic performance has improved in recent years
+- Famous schools: Port Credit SS, St. Francis Xavier SS, Glenforest SS
 
-### 评分与排名
-- 部分学校表现优秀
-- 整体在提升中
-- 密西沙加学校普遍较好
-
----
-
-## 其他主要教育局
-
-### 荷顿区教育局（HDSB）
-- **辖区**：Oakville, Burlington, Milton, Halton Hills
-- **特点**：富裕社区，教育质量高
-- **著名学校**：Iroquois Ridge HS, Oakville Trafalgar HS
-
-### 杜林区教育局（DDSB）
-- **辖区**：Ajax, Pickering, Whitby, Oshawa
-- **特点**：新兴社区，发展迅速
-
-### 渥太华-卡尔顿教育局（OCDSB）
-- **辖区**：渥太华地区
-- **特点**：首都教育资源丰富
+### Ratings and Rankings
+- Some schools perform well
+- The overall situation is improving
+- Mississauga schools are generally better
 
 ---
 
-## 各教育局对比
+## Other major education bureaus
 
-| 教育局 | 学生人数 | 亚裔比例 | 教育质量 | 竞争程度 |
+### Halton District School Board (HDSB)
+- **Jurisdiction**: Oakville, Burlington, Milton, Halton Hills
+- **Features**: Wealthy community, high quality education
+- **Notable Schools**: Iroquois Ridge HS, Oakville Trafalgar HS
+
+### Doolin District School Board (DDSB)
+- **Jurisdiction**: Ajax, Pickering, Whitby, Oshawa
+- **Features**: Emerging community, developing rapidly
+
+### Ottawa-Carleton District School Board (OCDSB)
+- **Jurisdiction**: Ottawa Region
+- **Features**: The capital is rich in educational resources
+
+---
+
+## Comparison of various education bureaus
+
+| Education Bureau | Number of students | Proportion of Asians | Quality of education | Level of competition |
 |--------|----------|----------|----------|----------|
-| TDSB | ~24万 | 中等 | 差异大 | 中-高 |
-| YRDSB | ~21万 | 高 | 高 | 高 |
-| TCDSB | ~9万 | 中高 | 高 | 高 |
-| PDSB | ~15万 | 高 | 中-高 | 中 |
+| TDSB | ~240,000 | Medium | Large difference | Medium-high |
+| YRDSB | ~210,000 | High | High | High |
+| TCDSB | ~90,000 | Medium to High | High | High |
+| PDSB | ~150,000 | High | Medium-High | Medium |
 
 ---
 
-## 选校建议
+## School selection suggestions
 
-### 考虑因素
-1. **居住区域**：按学区就近入学
-2. **学校排名**：参考Fraser Institute排名
-3. **学校特色**：AP/IB课程、艺术、体育
-4. **社区环境**：邻居学生群体
-5. **宗教偏好**：天主教vs普通公立
+### Considerations
+1. **Residential area**: Enrollment based on the nearest school district
+2. **School Ranking**: Refer to Fraser Institute ranking
+3. **School Features**: AP/IB courses, art, sports
+4. **Community Environment**: Neighborhood student groups
+5. **Religious Preference**: Catholic vs. Catholic
 
-### 注意事项
-- 排名不是唯一标准
-- 适合孩子的才是最好的
-- 考虑学校氛围和文化
-- 关注特殊教育资源
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
-($md$安省教育-滑铁卢数学竞赛体系$md$, $md$滑铁卢数学竞赛体系$md$, $md$# 滑铁卢数学竞赛体系
+### Notes
+- Ranking is not the only criterion
+- What is best for children is the best
+- Consider school climate and culture
+- Pay attention to special education resources$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
+($md$ontario-education-ossd-high-school-graduation-requirements-2024-new-version$md$, $md$OSSD high school graduation requirements (2024 new version)$md$, $md$#OSSD high school graduation requirements (2024 new version)
 
-## 竞赛概述
+## General requirements
 
-滑铁卢大学（University of Waterloo）举办的数学竞赛是加拿大最权威的高中数学竞赛之一，在北美地区享有盛誉，被全球大学广泛认可。
+The Ontario Secondary School Diploma (OSSD) requires all of the following requirements to be obtained.
 
-### 竞赛特点
-- **权威性**：由滑铁卢大学数学系主办
-- **国际性**：来自全球数十个国家学生参与
-- **学术价值**：对大学申请有重要参考价值
-- **分级设置**：覆盖7-12年级
+## Credit requirements
 
----
+### Freshmen admitted after 2024 (New Requirements)
 
-## 各年级竞赛详情
+| Category | Number of credits |
+|------|--------|
+| **Required Credits** | 17 Credits |
+| **Elective Credits** | 13 Credits |
+| **Total credits** | **30 credits** |
 
-### Gauss Contest（高斯竞赛）
+### Students admitted before 2024 (Legacy Requirements)
 
-| 项目 | 内容 |
+| Category | Number of credits |
+|------|--------|
+| **Required Credits** | 18 Credits |
+| **Elective Credits** | 12 Credits |
+| **Total credits** | **30 credits** |
+
+## Compulsory credits details (17-18 credits)
+
+### 17 credits required (after 2024)
+- English: 4 credits (1 credit each for grades 9-12)
+- Mathematics: 4 credits (at least 1 credit in 11th or 12th grade)
+- Science: 2 credits
+- Canadian History: 1 credit
+- Canadian Geography: 1 credit
+- Art: 1 credit
+- Health and Physical Education: 1 credit
+- French: 1 credit
+- Vocational education: 0.5 credit
+- Civic Education: 0.5 credit
+- **STEM Comprehensive**: 1 credit (new)
+- **Financial Literacy**: Included in Grade 10 Mathematics
+
+### 18 credits required (before 2024)
+- English: 4 credits
+- Mathematics: 3 credits
+- Science: 2 credits
+- Canadian History: 1 credit
+- Canadian Geography: 1 credit
+- Art: 1 credit
+- Health and Physical Education: 1 credit
+- French: 1 credit
+- Vocational education: 0.5 credit
+- Civic Education: 0.5 credit
+- Additional compulsory courses: depending on the chosen study path
+
+## Other Graduation Requirements
+
+### Community Service
+- **Requirement**: 40 hours of community service
+- **Purpose**: To cultivate students’ sense of social responsibility and citizenship
+- **can be completed off campus**: including volunteer activities, community services, etc.
+
+### literacy test
+- **OSSLT**: Ontario Secondary School Literacy Test
+- **WHEN**: Typically conducted in Grade 10
+- **By way**:
+  - Pass the OSSLT exam
+  - Or complete OSSLC (Ontario Secondary School Literacy Course)
+
+### Online learning requirements
+- **Requirements**: 2 credits of online learning
+- **Applicable**: Students admitted after 2020
+- **Purpose**: Cultivate digital learning capabilities
+
+### STEM Credits (New Requirement)
+- **Applicable**: Grade 9 students enrolling after 2024
+- **Available through the following courses**:
+  - High school STEM courses
+  - Technical education courses
+  - Computer Science Courses
+  - STEM-related experience in cooperative education (Co-op)
+
+### Financial Literacy
+- **INCLUDED**: Integrated into the 10th grade math curriculum
+- **Topics Covered**: Budgeting, Savings, Taxes, Investing Basics, and More
+
+## Credit transfer
+
+For students transferring from other provinces or countries, their credits can be transferred, but they must meet Ontario graduation requirements.$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
+($md$ontario-education-overview-of-ontarios-primary-and-secondary-education-system$md$, $md$Overview of Ontario’s primary and secondary education system$md$, $md$# Overview of Ontario’s primary and secondary education system
+
+## Education stage division
+
+### Elementary School
+- **Grade Range**: JK (Junior Kindergarten) to Grade 8
+- **JK and SK**: equivalent to kindergarten class and small class (4-5 years old)
+- **Grade 1-8**: equivalent to primary school + junior high school in China
+
+### Secondary School
+- **Grade Range**: Grades 9 to 12
+- **equivalent to China**: high school level
+
+## Academic Year Structure
+
+| Project | Description |
 |------|------|
-| **适用年级** | 7-8年级 |
-| **比赛时间** | 每年5月 |
-| **比赛时长** | 60分钟 |
-| **题目类型** | 选择题（25道） |
-| **满分** | 150分 |
-| **特点** | 入门级竞赛，趣味性强 |
+| Start time | Early September |
+| Ending time | End of June of the following year |
+| Semester system | Semester system, 2 semesters per academic year |
+| First Semester | September to January |
+| Second Semester | February to June |
 
-**考试内容**：
-- 基础算术
-- 代数入门
-- 几何基础
-- 简单概率
-- 逻辑推理
+## Ontario Education Characteristics
+
+### Education Scale
+- Ontario is the largest province in Canada
+- The largest number of students in Canada
+- Rich educational resources and diverse school choices
+
+### Characteristics of the education system
+- Territorial management: Responsible for each school board
+- Free tuition in public schools (local residents)
+- Bilingual teaching opportunities in English and French
+- Rich extracurricular activity system
+
+## Main types of education
+
+###Public School
+- Funded by the government
+- Free education
+- Enroll according to the nearest school district
+
+### Catholic School
+- Operated by the Catholic Church
+- Also receive government funding
+- Requires religious classes
+
+###Private School
+- Independent operation, self-paying tuition
+-Higher entry requirements
+- Provide richer AP/IB courses$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
+($md$ontario-education-waterloo-mathematics-competition-system$md$, $md$Waterloo Mathematics Competition System$md$, $md$#Waterloo Mathematics Competition System
+
+## Competition Overview
+
+The mathematics competition held by the University of Waterloo is one of the most authoritative high school mathematics competitions in Canada. It enjoys a high reputation in North America and is widely recognized by universities around the world.
+
+### Contest Features
+- **Authoritative**: Sponsored by the Department of Mathematics, University of Waterloo
+- **International**: students from dozens of countries around the world participate
+- **Academic Value**: It has important reference value for university applications
+- **Grading settings**: covering grades 7-12
 
 ---
 
-### Pascal/Fermat/Cayley Contest（帕斯卡/费马/凯莱竞赛）
+## Competition details for each grade
 
-| 竞赛 | 适用年级 | 比赛时间 |
+### Gauss Contest (Gauss Competition)
+
+| Project | Content |
+|------|------|
+| **Applicable Grades** | Grades 7-8 |
+| **Competition Time** | May every year |
+| **Game Duration** | 60 minutes |
+| **Question Type** | Multiple choice questions (25 questions) |
+| **Full score** | 150 points |
+| **Features** | Entry-level competition, highly interesting |
+
+**Exam content**:
+- Basic arithmetic
+- Introduction to Algebra
+- Geometry basics
+- Simple probability
+- Logical reasoning
+
+---
+
+### Pascal/Fermat/Cayley Contest (Pascal/Fermat/Cayley Competition)
+
+| Competition | Applicable grades | Competition time |
 |------|----------|----------|
-| Pascal | 9年级 | 每年2月 |
-| Cayley | 10年级 | 每年2月 |
-| Fermat | 11年级 | 每年2月 |
+| Pascal | Grade 9 | Every February |
+| Cayley | Year 10 | Every February |
+| Fermat | Grade 11 | Every February |
 
-**比赛详情**：
-- **时长**：60分钟
-- **题型**：25道选择题
-- **满分**：150分
-- **报名费**：约$15-25加币
+**Contest Details**:
+- **Duration**: 60 minutes
+- **Question type**: 25 multiple choice questions
+- **Full score**: 150 points
+- **Registration Fee**: Approximately $15-25 Canadian dollars
 
-**考试内容**：
-- 代数与函数
-- 几何与三角
-- 概率与统计
-- 数论基础
-- 组合数学
+**Exam content**:
+- Algebra and functions
+- Geometry and Trigonometry
+- Probability and statistics
+- Basics of number theory
+- Combinatorial mathematics
 
-**获奖等级**：
-- 前25%：Certificate of Distinction
-- 前5%：Gold Medal
-- 前1%：School Champion
+**Award level**:
+- Top 25%: Certificate of Distinction
+- Top 5%: Gold Medal
+- Top 1%: School Champion
 
 ---
 
-### Euclid Contest（欧几里得竞赛）
+### Euclid Contest (Euclidean Competition)
 
-| 项目 | 内容 |
+| Project | Content |
 |------|------|
-| **适用年级** | 12年级（或优秀11年级） |
-| **比赛时间** | 每年4月 |
-| **比赛时长** | 150分钟（2.5小时） |
-| **题目类型** | 10道大题（部分需写过程） |
-| **满分** | 100分 |
+| **Applicable Grades** | Grade 12 (or outstanding Grade 11) |
+| **Competition Time** | April every year |
+| **Game Duration** | 150 minutes (2.5 hours) |
+| **Question Type** | 10 big questions (some require writing process) |
+| **Full score** | 100 points |
 
-**考试内容**：
-- 高等函数
-- 解析几何
-- 三角函数
-- 数论
-- 概率与组合
-- 欧几里得几何
+**Exam content**:
+- Advanced functions
+- Analytical geometry
+- Trigonometric functions
+- Number theory
+- Probability and combinations
+- Euclidean geometry
 
-**评分特点**：
-- 每道大题有多个小题
-- 部分题目只需答案
-- 部分题目需要完整解题过程
-- 注重逻辑推理和书写表达能力
+**Rating Features**:
+- Each big question has multiple sub-questions
+- Some questions only require answers
+- Some questions require a complete solution process
+- Focus on logical reasoning and written expression skills
 
-**获奖等级**：
-- 前25%：Certificate of Distinction
-- 前5%：Honor Roll
-- 前1%：Medals
-
----
-
-## 竞赛对大学申请的价值
-
-### 直接价值
-1. **证明数学能力**：竞赛成绩是学术能力的有力证明
-2. **增加竞争力**：尤其是申请数学、工程、计算机专业
-3. **获取奖学金**：滑铁卢大学对优秀竞赛生提供奖学金
-
-### 间接价值
-1. **提升数学思维**：竞赛训练培养深度思考能力
-2. **丰富课外活动**：体现学术探索精神
-3. **面试素材**：竞赛经历是大学面试的好话题
-
-### 认可度高的专业
-- 数学（Mathematics）
-- 计算机科学（Computer Science）
-- 工程（Engineering）
-- 物理（Physics）
-- 经济（Economics）
+**Award level**:
+- Top 25%: Certificate of Distinction
+- Top 5%: Honor Roll
+- Top 1%: Medals
 
 ---
 
-## 备考建议
+## The value of competitions to college applications
 
-### 准备时间
-- **短期**：至少1-2个月
-- **长期**：建议长期积累，每年参加
+### Direct value
+1. **Proof of Mathematical Ability**: Competition results are strong proof of academic ability
+2. **Increase competitiveness**: especially when applying for mathematics, engineering, and computer majors
+3. **Get Scholarships**: The University of Waterloo provides scholarships to outstanding competitive students.
 
-### 备考资源
-- 官方网站模拟题
-- 历年真题
-- 滑铁卢官方备考书籍
-- 数学辅导机构
+### Indirect value
+1. **Improve mathematical thinking**: Competition training cultivates deep thinking ability
+2. **Enrich extracurricular activities**: Reflect the spirit of academic exploration
+3. **Interview material**: Competition experience is a good topic for college interviews
 
-### 考试技巧
-1. 先易后难，合理分配时间
-2. 注重基础概念的理解
-3. 多做历年真题
-4. 学会写清晰的解题过程（Euclid）
-5. 掌握计算器使用技巧
+### Highly recognized majors
+- Mathematics
+- Computer Science
+- Engineering
+- Physics
+-Economics
 
 ---
 
-## 其他滑铁卢竞赛
+## Exam preparation suggestions
+
+### Preparation time
+- **Short term**: at least 1-2 months
+- **Long-term**: It is recommended to accumulate for a long time and participate every year
+
+### Exam preparation resources
+-Official website simulation questions
+- Past questions
+- Waterloo's official exam preparation book
+- Mathematics tutoring agency
+
+### Exam Tips
+1. Put the easy things first and then the difficult ones, and allocate time reasonably.
+2. Focus on understanding basic concepts
+3. Do more past papers
+4. Learn to write a clear problem-solving process (Euclid)
+5. Master the skills of using calculator
+
+---
+
+## Other Waterloo competitions
 
 ### Canadian Computing Competition (CCC)
-- **级别**：初级/高级
-- **内容**：计算机编程
-- **时间**：2月
-- **价值**：计算机专业申请重要参考
+- **Level**: Junior/Advanced
+- **Content**: Computer Programming
+- **Time**: February
+- **Value**: Important reference for computer major applications
 
 ### Canadian Senior/Intermediate Mathematics Contest (CSMC/CMC)
-- **时间**：11月
-- **对象**：11-12年级
-- **特点**：更偏向学术竞赛
+- **Time**: November
+- **Target**: Grades 11-12
+- **Features**: More inclined towards academic competitions
 
 ### Fryer/Galois/Hypatia Contest
-- **对象**：9/10/11年级
-- **时间**：4月
-- **特点**：需要完整解题过程
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
-($md$安省教育-高中选课指南$md$, $md$高中选课指南$md$, $md$# 高中选课指南
+- **Target**: Grade 9/10/11
+- **Time**: April
+- **Features**: Requires complete problem solving process$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
+($md$success-stories-admission-cases$md$, $md$Admission to Higher Education Cases$md$, $md$#Admission to Higher Education Cases
 
-## 9-10年级课程类型
-
-### Academic（学术型）
-- **难度**：较高
-- **特点**：理论性强，为大学预科做准备
-- **适合**：学术能力强、准备申请大学的学生
-- **课程代码**：以"D"结尾（如ENG2D, MFM2D）
-
-### Applied（应用型）
-- **难度**：较低
-- **特点**：更注重实践应用
-- **适合**：偏好实践学习的学生
-- **课程代码**：以"P"结尾（如 ENG2P, MFM2P）
-
-### 转换机制
-- 9-10年级可以在Academic和Applied之间转换
-- 11-12年级分为：University, College, Mixed, Open四种类型
-
-## 11-12年级课程类型
-
-### University（大学预科）
-- **代码**：以"U"结尾
-- **目标**：申请大学
-- **难度**：最高
-- **示例**：ENG4U, MHF4U
-
-### College（学院预科）
-- **代码**：以"C"结尾
-- **目标**：申请College（大专）
-- **难度**：适中
-- **示例**：ENG4C, MBF4C
-
-### Mixed（混合型）
-- **代码**：以"M"结尾
-- **特点**：可同时申请大学和College
-- **难度**：中等
-
-### Open（开放型）
-- **代码**：以"O"结尾
-- **特点**：任何学生都可以选
-- **用途**：满足毕业学分要求或兴趣拓展
-
-## 选课对大学申请的影响
-
-### 关键原则
-1. **目标导向**：根据大学专业要求选课
-2. **提前规划**：11年级课程影响12年级可选课程
-3. **学分修读顺序**：有些课程有前置要求
-
-### 常见专业选课要求
-
-| 专业方向 | 必修课程 |
-|----------|----------|
-| 工程 | 高等函数(MHF4U), 微积分(MCV4U), 物理, 化学 |
-| 计算机科学 | 高等函数, 微积分, 计算机科学(ICS4U) |
-| 商科 | 高等函数, 微积分(建议), 会计 |
-| 生命科学 | 高等函数, 生物, 化学 |
-| 社会科学 | 英语, 数学(建议) |
-| 艺术设计 | 英语, 作品集 |
-
-## 常见选课误区
-
-### ❌ 误区一：9年级随意选课
-- 9年级成绩会影响高中GPA
-- 影响10年级可选课程类型
-
-### ❌ 误区二：拖延数学课程
-- 大学很多专业要求12年级数学
-- 建议11年级就开始修读高级数学
-
-### ❌ 误区三：只看兴趣不看要求
-- 必须满足大学专业的先修课程要求
-- 提前查阅大学申请要求
-
-### ❌ 误区四：必修课分数低没关系
-- 大学看的是Top 6平均分
-- 必修课往往在Top 6中
-
-### ❌ 误区五：选课越难越好
-- 要根据自己的学术能力
-- 挂科会影响毕业和大学申请
-
-## 选课建议
-
-### 9年级
-- 尝试不同类型课程，了解自己的优势
-- 保持好成绩，为未来打好基础
-
-### 10年级
-- 开始考虑未来职业方向
-- 了解大学专业对课程的要求
-
-### 11-12年级
-- 严格按照大学专业要求选课
-- 合理安排课程难度梯度
-- 注意课程之间的前置关系
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$ONTARIO_EDU$md$),
-($md$成功案例-升学录取案例$md$, $md$升学录取案例$md$, $md$# 升学录取案例
-
-展示学生在大学申请中取得的优异成绩。
+Showcase students' outstanding achievements in college applications.
 
 ---
 
-## 2024年录取榜单
+## 2024 admission list
 
-### 顶尖大学录取
+### Admission to top universities
 
-| 大学 | 录取专业 | 录取人数 |
+| University | Admission majors | Number of admissions |
 |------|----------|----------|
-| 滑铁卢大学 | 工程系 | 8人 |
-| 多伦多大学 | 工程系 | 6人 |
-| 麦克马斯特大学 | 工程系 | 4人 |
-| 女王大学 | 工程系 | 3人 |
+| University of Waterloo | Department of Engineering | 8 people |
+| University of Toronto | Department of Engineering | 6 people |
+| McMaster University | Department of Engineering | 4 people |
+| Queen's University | Department of Engineering | 3 people |
 
-### 入学奖学金
+### Entrance Scholarship
 
-- 获得入学奖学金（$2,000-$5,000）共计 **12人**
-- 获得校长奖学金（$5,000以上）共计 **4人**
-
----
-
-## 典型案例：从9年级开始的规划之路
-
-### 学生档案
-
-**学生姓名：** 陈同学（化名）
-
-**入读时间：** 9年级
-
-**毕业年份：** 2024年
-
-### 升学规划历程
-
-**9年级：奠定基础**
-
-- 评估学术能力，识别优势学科和需要加强的领域
-- 培养良好的学习习惯和时间管理能力
-- 鼓励参与课外活动，探索兴趣爱好
-
-**10年级：明确方向**
-
-- 确定工程专业方向，开始针对性准备
-- 参加数学和科学竞赛，培养学术竞争力
-- 保持优异的校内成绩（GPA 95+）
-
-**11年级：强化背景**
-
-- 深入参与科研项目和竞赛
-- Euclid数学竞赛获得全球前25%
-- 开始准备SAT/ACT考试
-
-**12年级：冲刺申请**
-
-- 最终成绩：GPA 96.5，SAT 1480
-- 获得滑铁卢大学工程系录取并附带$3,000入学奖学金
-- 获得多伦多大学工程系录取
-
-### 成功关键
-
-1. **早规划：** 从9年级开始就有明确的升学目标
-2. **持续努力：** 保持四年如一日的学习动力
-3. **全面发展：** 学术、竞赛、课外活动均衡发展
-4. **专业指导：** 获得有经验的升学顾问全程指导
+- A total of **12 people** received entrance scholarships ($2,000-$5,000)
+- A total of **4 people** received principal scholarships (above $5,000)
 
 ---
 
-*注：具体数据为2024年录取结果，案例已脱敏处理。*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SUCCESS_STORIES$md$),
-($md$成功案例-学生进步案例$md$, $md$学生进步案例$md$, $md$# 学生进步案例
+## Typical case: planning path starting from grade 9
 
-以下为脱敏后的真实案例，展示学生在学业上的进步历程。
+### Student Profile
 
----
+**Student’s name:** Student Chen (pseudonym)
 
-## S同学：数学从62分到88分的突破
+**Enrollment date:** Grade 9
 
-**入学年级：** 9年级
+**Graduation Year:** 2024
 
-**初始情况：** 入学时数学成绩62分，对数学缺乏信心课堂上注意力难以集中，作业完成质量不高。
+### Higher education planning process
 
-**辅导方案：**
+**Grade 9: Laying the Foundation**
 
-- 建立扎实的数学基础，重点突破代数和几何核心知识点
-- 培养良好的学习习惯，包括错题整理和定期复习
-- 采用循序渐进的教学方式，帮助学生重建信心
+- Assess academic abilities and identify areas of strength and areas for improvement
+- Develop good study habits and time management skills
+- Encourage participation in extracurricular activities and explore interests and hobbies
 
-**辅导成果：** 经过一个学期的系统辅导，期末数学成绩提升至88分，整整提升了26分。学生现在对数学学习充满兴趣，主动性明显增强。
+**Grade 10: Clear Direction**
 
----
+- Determine the direction of your engineering major and start targeted preparations
+- Participate in math and science competitions to develop academic competitiveness
+- Maintain excellent academic performance (GPA 95+)
 
-## L同学：ESL学生的英语读写能力提升
+**Grade 11: Enhancing Background**
 
-**入学年级：** 10年级
+- In-depth participation in scientific research projects and competitions
+- Ranked among the top 25% in the world in Euclid mathematics competition
+- Start preparing for SAT/ACT exams
 
-**初始情况：** ESL（英语作为第二语言）学生，阅读理解和写作能力较弱，对英语考试存在焦虑情绪。
+**Grade 12: Sprint Application**
 
-**辅导方案：**
+- Final scores: GPA 96.5, SAT 1480
+- Admitted to the Department of Engineering at the University of Waterloo with a $3,000 entrance scholarship
+- Obtained admission to the Department of Engineering at the University of Toronto
 
-- 系统训练阅读理解技巧，包括主旨大意、细节推断等
-- 加强学术写作训练，从句子结构到篇章组织
-- 针对性备考OSSLT（安省中学读写测试）
+### Key to success
 
-**辅导成果：** 经过一年的努力，L同学成功通过OSSLT测试，英语读写能力显著提升，现在能够自信地应对各类英语学术任务。
-
----
-
-## W同学：11年级开始的竞赛之路
-
-**入学年级：** 11年级
-
-**初始情况：** 对数学有浓厚兴趣，但从未参加过数学竞赛，希望挑战自我。
-
-**辅导方案：**
-
-- 系统学习Euclid竞赛涉及的知识点，包括数论、几何、组合数学等
-- 大量练习历年真题，培养竞赛思维和解题技巧
-- 参加模拟竞赛，熟悉比赛节奏和氛围
-
-**辅导成果：** W同学在Euclid竞赛中获得全球前25%的优异成绩，为大学申请增添了有力的竞争优势。
+1. **Early planning:** Have clear goals for further education starting from grade 9
+2. **Continuous efforts:** Maintain the motivation to study every day for four years
+3. **Comprehensive development:** Balanced development of academics, competitions, and extracurricular activities
+4. **Professional Guidance:** Get full guidance from experienced college counselors
 
 ---
 
-*注：以上案例均已脱敏处理，仅供展示教学成果。*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SUCCESS_STORIES$md$),
-($md$成功案例-家长学生评价$md$, $md$家长学生评价$md$, $md$# 家长学生评价
+*Note: The specific data is the admission results in 2024, and the cases have been desensitized. *$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SUCCESS_STORIES$md$),
+($md$success-stories-competition-winning-records$md$, $md$Contest winning records$md$, $md$# Contest winning records
 
-真实反馈，见证成长。
-
----
-
-## 家长评价
-
-> "老师很负责，每次课后都会在微信群里反馈孩子的表现。孩子在老师的指导下，数学成绩从70多分提高到了90多分，真的很感谢老师的耐心指导。"
-
-—— S同学家长
+Record the outstanding results achieved by students in various mathematics competitions.
 
 ---
 
-> "作为家长，最关心的就是孩子的学习效果。这里的老师不仅教学水平高，而且非常注重与家长的沟通，让我们随时了解孩子的学习进度和状态。"
+## 2024 Competition Winners
 
-—— 张同学家长
+### Euclid Mathematics Competition (sponsored by University of Waterloo)
 
----
+**Competition Introduction:** The Euclid Mathematics Competition is a global high school mathematics competition hosted by the University of Waterloo. It attracts tens of thousands of students from all over the world to participate every year. It is an important reference for applying to the Department of Mathematics and the School of Engineering at the University of Waterloo.
 
-> "孩子的英语一直是弱项，特别是写作。经过一年的辅导，OSSLT终于通过了，老师的方法很有效，孩子现在对英语学习也更有信心了。"
+**Awards:**
 
-—— L同学家长
-
----
-
-> "老师会根据孩子的实际情况制定个性化的学习计划，不是那种一刀切的教学。孩子在这里学习，我们做家长的很放心。"
-
-—— 王同学家长
-
----
-
-## 学生评价
-
-> "以前觉得数学很枯燥，现在觉得解题很有成就感。老师讲得很清晰，很多以前不懂的知识点现在都能理解了。"
-
-—— 学生反馈
-
----
-
-> "老师上课很有意思，不会觉得无聊。课后有问题问老师，老师都会耐心解答，还会给我拓展一些课外的知识。"
-
-—— 学生反馈
-
----
-
-> "一开始对数学竞赛很抵触，觉得自己肯定不行。在老师的鼓励下，我慢慢找到了窍门，Euclid竞赛居然拿到了好成绩！"
-
-—— W同学
-
----
-
-> "这里的老师像朋友一样，有什么问题都可以聊。学习压力很大的时候，老师会帮我调整心态，教我一些缓解压力的方法。"
-
-—— 学生反馈
-
----
-
-> "之前在别的机构学过，但效果不好。这里的老师更了解我的问题在哪里，针对性很强，成绩提高很明显。"
-
-—— 学生反馈
-
----
-
-*注：以上评价均来自真实家长和学生反馈，已获得授权使用。*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SUCCESS_STORIES$md$),
-($md$成功案例-竞赛获奖记录$md$, $md$竞赛获奖记录$md$, $md$# 竞赛获奖记录
-
-记录学生在各类数学竞赛中取得的优异成绩。
-
----
-
-## 2024年竞赛获奖
-
-### Euclid数学竞赛（滑铁卢大学主办）
-
-**竞赛简介：** Euclid数学竞赛是滑铁卢大学主办的全球性高中数学竞赛，每年吸引来自世界各地的数万名学生参加，是申请滑铁卢大学数学系和工程学院的重要参考。
-
-**获奖情况：**
-
-| 奖项等级 | 获奖人数 | 全球排名 |
+| Award level | Number of winners | Global ranking |
 |----------|----------|----------|
-| 全球前25%（Certificate of Distinction） | 5人 | Top 25% |
-| 优秀证书 | 8人 | Top 50% |
+| Top 25% in the world (Certificate of Distinction) | 5 people | Top 25% |
+| Certificate of Excellence | 8 people | Top 50% |
 
-**获奖学生：** 5名学生获得全球前25%的优异成绩
+**Winning Students:** 5 students achieved outstanding results in the top 25% of the world
 
 ---
 
-### Pascal数学竞赛（滑铁卢大学主办）
+### Pascal Mathematics Competition (sponsored by University of Waterloo)
 
-**竞赛简介：** Pascal竞赛是针对9年级及以下学生的数学竞赛，旨在培养学生对数学的兴趣和自信心。
+**Competition Introduction:** The Pascal Competition is a mathematics competition for students in grade 9 and below, aiming to cultivate students' interest and self-confidence in mathematics.
 
-**获奖情况：**
+**Awards:**
 
-| 奖项等级 | 获奖人数 | 全球排名 |
+| Award level | Number of winners | Global ranking |
 |----------|----------|----------|
-| Certificate of Distinction | 3人 | Top 25% |
-| 优秀证书 | 6人 | Top 50% |
+| Certificate of Distinction | 3 people | Top 25% |
+| Certificate of Excellence | 6 people | Top 50% |
 
-**获奖学生：** 3名学生获得Certificate of Distinction
+**Winning Students:** 3 students received Certificate of Distinction
 
 ---
 
-### 竞赛成果汇总（2024年）
+### Summary of competition results (2024)
 
-| 竞赛名称 | Certificate of Distinction | 优秀证书 | 总获奖人次 |
+| Competition name | Certificate of Distinction | Certificate of Excellence | Total number of winners |
 |----------|---------------------------|----------|------------|
-| Euclid | 5人 | 8人 | 13人 |
-| Pascal | 3人 | 6人 | 9人 |
-| **合计** | **8人** | **14人** | **22人** |
+| Euclid | 5 people | 8 people | 13 people |
+| Pascal | 3 people | 6 people | 9 people |
+| **Total** | **8 people** | **14 people** | **22 people** |
 
 ---
 
-## 竞赛培训优势
+## Competition Training Advantages
 
-### 系统化教学
+### Systematic teaching
 
-- 针对不同竞赛类型设计专项课程
-- 覆盖竞赛所需的核心知识点和解题技巧
+- Design special courses for different competition types
+- Covers the core knowledge points and problem-solving skills required for the competition
 
-### 历年真题训练
+### Training on real questions over the years
 
-- 大量练习历年真题，熟悉出题风格
-- 培养竞赛思维和快速解题能力
+- Practice a lot of past papers and become familiar with the style of questions
+- Cultivate competitive thinking and quick problem-solving skills
 
-### 个性化指导
+### Personalized Guidance
 
-- 根据学生水平制定个性化学习计划
-- 薄弱环节针对性强化训练
+- Develop personalized learning plans based on student level
+- Targeted strengthening training of weak links
 
-### 考试技巧培训
+### Exam skills training
 
-- 时间管理策略
-- 答题顺序安排
-- 心理调适方法
-
----
-
-*注：以上数据为2024年竞赛获奖记录，获奖学生信息已脱敏处理。*$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SUCCESS_STORIES$md$),
-($md$安全合规-保险保障$md$, $md$保险保障$md$, $md$# 保险保障
-
-## 保险类型
-
-- 购买商业责任保险
-
-## 保障范围
-
-- 教学活动中可能发生的意外
-- 覆盖学员安全保障
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SAFETY_COMPLIANCE$md$),
-($md$安全合规-教师背景审查$md$, $md$教师背景审查$md$, $md$# 教师背景审查
-
-## 背景调查要求
-
-所有教师入职前需通过 **Criminal Background Check**（犯罪背景调查）
-
-## 资质要求
-
-- 持有无犯罪记录证明
-- 定期更新审查
-
-## 审查周期
-
-- 入职前完成审查
-- 定期进行更新复查
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SAFETY_COMPLIANCE$md$),
-($md$安全合规-校区安全措施$md$, $md$校区安全措施$md$, $md$# 校区安全措施
-
-## 门禁系统
-
-- 上课期间对外封闭
-- 严格控制人员进出
-
-## 监控摄像
-
-- 校区全覆盖
-- 实时监控确保安全
-
-## 消防设施
-
-- 符合安省消防规范
-- 定期检查维护
-
-## 急救药箱
-
-- 每校区配备
-- 常用急救药品和器材齐全
-
-## 家长等候区
-
-- 安全舒适
-- 提供便利的等待空间
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SAFETY_COMPLIANCE$md$),
-($md$安全合规-特殊需求学生$md$, $md$特殊需求学生$md$, $md$# 特殊需求学生
-
-## 食物过敏
-
-- 记录在案
-- 紧急处理预案
-- 饮食安全专人负责
-
-## 学习障碍
-
-- 配合家长制定个性化方案
-- 提供针对性教学支持
-
-## 特殊需求
-
-- 与专业机构合作提供支持
-- 综合评估学生需求
-- 制定专属教育计划
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SAFETY_COMPLIANCE$md$),
-($md$安全合规-隐私政策$md$, $md$隐私政策$md$, $md$# 隐私政策
-
-## 信息保护
-
-- 学生信息严格保密
-- 仅用于教学管理必要用途
-
-## 法规合规
-
-- 符合 **PIPEDA** 加拿大联邦隐私法
-- 遵守相关数据保护规定
-
-## 媒体使用
-
-- 照片、视频使用需家长授权
-- 未经授权不得使用学生影像
-
-## 用户权利
-
-- 可随时申请删除个人信息
-- 尊重学生和家长的隐私权
-$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SAFETY_COMPLIANCE$md$),
-($md$行业研究-加拿大教育体系与国内对比$md$, $md$加拿大教育体系与国内教育对比$md$, $md$# 加拿大教育体系与国内教育对比
-
-## 一、教育理念差异
-
-### 1.1 加拿大教育核心特点
-
-| 特点 | 具体表现 |
-|------|----------|
-| **批判性思维** | 鼓励学生提问、质疑、分析问题，而非被动接受 |
-| **综合素质** | 看重学生的表达能力、创新能力、团队协作 |
-| **个性发展** | 尊重学生兴趣，提供多样化的课程选择 |
-| **实践导向** | 注重将知识应用于实际问题的能力 |
-
-### 1.2 与国内教育的核心差异
-
-| 维度 | 加拿大 | 国内 |
-|------|--------|------|
-| 应试压力 | 相对较小 | 高考竞争激烈 |
-| 评价体系 | 多元（成绩+活动+申请文书） | 相对单一（以考试分数为主） |
-| 课堂氛围 | 互动多、讨论多 | 讲授为主 |
-| 作业量 | 适量，强调理解应用 | 相对较多，强调熟练度 |
-| 升学路径 | 申请制，综合评估 | 考试制，一考定音 |
+- Time management strategies
+- Arrangement of the order of answering questions
+- Psychological adjustment methods
 
 ---
 
-## 二、高中教育体系
+*Note: The above data is the winning record of the 2024 competition, and the information of the winning students has been desensitized. *$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SUCCESS_STORIES$md$),
+($md$success-stories-parent-and-student-reviews$md$, $md$Parent and student reviews$md$, $md$# Parent and student reviews
 
-### 2.1 加拿大高中特点
-
-#### 学制与选课
-- **学制**：4年（9-12年级），部分省份为3年
-- **选课制度**：学生自主选择课程，形成个性化课表
-- **学分制**：修满学分即可毕业，无统一升学考试
-
-#### 课程分类
-| 课程类型 | 说明 |
-|----------|------|
-| 必修课 | 英语、数学、科学等核心科目 |
-| 选修课 | 艺术、技术、商业、社会科学等 |
-| AP/IB课程 | 大学先修课程，可抵大学学分 |
-
-### 2.2 高中选课重要性
-
-**关键提醒**：加拿大高中选课直接影响大学申请
-
-| 时间节点 | 重要事项 |
-|----------|----------|
-| 9年级 | 了解毕业要求，探索兴趣领域 |
-| 10年级 | 初步确定方向，选修相关课程 |
-| 11年级 | 深入专业方向，准备竞赛/活动 |
-| 12年级 | 最后一学年，冲刺申请+保持成绩 |
-
-**常见误区**：
-- ❌ 选课越多越好
-- ✅ 选适合自己且对申请有帮助的课程
+Real feedback and witness growth.
 
 ---
 
-## 三、大学申请体系
+## Parent review
 
-### 3.1 申请材料构成
+> "The teacher is very responsible and will give feedback on the child's performance in the WeChat group after each class. Under the guidance of the teacher, the child's math score has improved from over 70 points to over 90 points. I really appreciate the teacher's patient guidance."
 
-| 材料 | 重要性 | 说明 |
-|------|--------|------|
-| 学术成绩 | ★★★★★ | 高中GPA是核心指标 |
-| 申请文书 | ★★★★☆ | 展示个人特质和动机 |
-| 推荐信 | ★★★☆☆ | 老师推荐，突出学术能力 |
-| 课外活动 | ★★★★☆ | 展示综合素质 |
-| 竞赛/奖项 | ★★★☆☆ | 专业相关竞赛有加分 |
-| 标准化考试 | ★★☆☆☆ | 部分专业需要SAT/ACT |
-
-### 3.2 与国内高考的核心区别
-
-| 维度 | 加拿大大学申请 | 国内高考 |
-|------|----------------|----------|
-| 选拔标准 | 综合评估，多元指标 | 考试分数为主 |
-| 录取批次 | 无统一批次，可多校申请 | 分一本、二本、专科 |
-| 专业选择 | 允许转专业或双专业 | 录取时确定专业 |
-| 备考周期 | 长期准备，持续积累 | 集中冲刺 |
-
-### 3.3 热门大学与专业
-
-| 大学类型 | 代表院校 | 优势专业 |
-|----------|----------|----------|
-| 医博类 | 多伦多大学、麦吉尔大学 | 医学、法学、工程 |
-| 综合类 | 滑铁卢大学、UBC | 计算机、数学、工程 |
-| 基础类 | 西安大略大学、女王大学 | 商科、文科 |
+——Parent of classmate S
 
 ---
 
-## 四、课外活动与竞赛
+> "As parents, what we care most about is our children's learning results. The teachers here not only have high teaching standards, but also attach great importance to communication with parents, allowing us to understand their children's learning progress and status at any time."
 
-### 4.1 活动类型与价值
-
-| 活动类型 | 示例 | 招生官关注点 |
-|----------|------|--------------|
-| 学术竞赛 | 数学奥赛、物理竞赛、编程比赛 | 专业兴趣与能力 |
-| 社团活动 | 学生会、辩论队、科学社 | 领导力与团队协作 |
-| 志愿服务 | 社区义工、慈善活动 | 社会责任感 |
-| 体育艺术 | 体育队、音乐团、艺术展 | 个人全面发展 |
-| 科研项目 | 大学实验室、科研机构 | 研究能力与探索精神 |
-
-### 4.2 竞赛对申请的影响
-
-**重要认知**：竞赛获奖≠必录，但能显著加分
-
-- **理工科**：数学奥赛、物理竞赛、编程竞赛
-- **商科**：商业挑战赛、模拟联合国
-- **文科**：辩论赛、写作比赛
-
-**建议**：选择与目标专业相关的竞赛，深入参与而非浅尝辄止
+——Parent of classmate Zhang
 
 ---
 
-## 五、华人家长常见误区
+> "My child's English has always been a weakness, especially writing. After a year of tutoring, I finally passed the OSSLT. The teacher's method is very effective, and my child is now more confident in learning English."
 
-### 5.1 误区一：照搬国内"鸡娃"模式
-
-| 误区表现 | 正确认识 |
-|----------|----------|
-| 大量刷题 | 加拿大作业量远少于国内，过度刷题反而影响综合素质 |
-| 盲目补课 | 课堂学习足够，重视课外活动平衡发展 |
-| 追求排名 | 综合能力比排名更重要 |
-| 过度干预 | 尊重孩子兴趣，支持自主选择 |
-
-### 5.2 误区二：忽视语言文化适应
-
-| 误区表现 | 建议 |
-|----------|------|
-| 只重视数理化 | 英语写作、公众表达同样重要 |
-| 逃避本地社交 | 鼓励参与本地活动，扩大社交圈 |
-| 过度依赖华人圈 | 适度接触多元文化，提升适应能力 |
-
-### 5.3 误区三：对申请流程误解
-
-| 误区 | 真相 |
-|------|------|
-| "成绩好就行" | 课外活动、文书、推荐信同样重要 |
-| "等12年级再准备" | 规划应从9-10年级开始 |
-| "只申请名校" | 适合的学校比排名更重要 |
-| "DIY最靠谱" | 专业指导可以提高申请质量 |
+——Parents of classmate L
 
 ---
 
-## 六、给家长的建议
+> "Teachers will develop personalized learning plans based on the actual situation of the children, not one-size-fits-all teaching. As parents, we feel at ease when our children learn here."
 
-### 6.1 心态调整
-
-1. **接纳差异**：理解加拿大的教育评价体系
-2. **尊重孩子**：支持兴趣发展，避免过度干预
-3. **长期规划**：申请是长跑，不是突击
-4. **多元成功**：不是只有上名校才是成功
-
-### 6.2 行动建议
-
-| 时间 | 行动 |
-|------|------|
-| 9年级 | 了解教育体系，建立规划意识 |
-| 10年级 | 探索兴趣方向，参与课外活动 |
-| 11年级 | 确定专业方向，准备竞赛/活动 |
-| 12年级 | 冲刺申请季，保持学业表现 |
-
-### 6.3 资源利用
-
-- **学校Counselor**：利用学校升学指导资源
-- **专业机构**：寻求专业申请指导
-- **社群网络**：与其他家长交流经验
-- **官方信息**：关注大学官网招生动态
+——Parent of classmate Wang
 
 ---
 
-## 七、总结
+## Student Reviews
 
-加拿大教育体系与国内存在显著差异，核心在于：
+> "I used to think mathematics was boring, but now I feel a sense of accomplishment in solving problems. The teacher explained it very clearly, and I can now understand many knowledge points that I didn't understand before."
 
-1. **评价多元**：不是唯分数论
-2. **路径多样**：适合不同特点的学生
-3. **规划提前**：需要长期准备而非临时冲刺
-4. **全面发展**：学术与综合素质并重
+——Student feedback
 
-对于华人家长而言，关键是在理解差异的基础上，帮助孩子找到适合自己的发展路径，而非简单照搬国内的教育模式。
+---
+
+> "The teacher's class is very interesting and you won't feel bored. If you ask the teacher any questions after class, the teacher will answer them patiently and expand some extracurricular knowledge for me."
+
+——Student feedback
+
+---
+
+> "I was very resistant to math competitions at first, thinking that I was definitely not good at it. With the teacher's encouragement, I slowly found the trick, and actually got good results in the Euclid competition!"
+
+——Classmate W
+
+---
+
+> "The teachers here are like friends. You can chat with me if I have any questions. When I am under a lot of pressure from studying, the teachers will help me adjust my mentality and teach me some ways to relieve stress."
+
+——Student feedback
+
+---
+
+> "I have studied at other institutions before, but the results were not good. The teachers here understand my problems better, are very targeted, and my grades have improved significantly."
+
+——Student feedback
+
+---
+
+*Note: The above reviews are all from real parent and student feedback and have been used with permission. *$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SUCCESS_STORIES$md$),
+($md$success-stories-student-progress-cases$md$, $md$Student Progress Case$md$, $md$#Student Progress Case
+
+The following are real cases after desensitization, showing students' academic progress.
+
+---
+
+## Student S: Breakthrough from 62 points to 88 points in mathematics
+
+**Entry grade:** Grade 9
+
+**Initial situation:** My math score was 62 when I entered school. I lacked confidence in math and had difficulty concentrating in class. The quality of homework completion was not high.
+
+**Coaching Program:**
+
+- Establish a solid mathematical foundation, focusing on breakthroughs in core knowledge points of algebra and geometry
+- Develop good study habits, including sorting out wrong questions and reviewing regularly
+- Adopt step-by-step teaching methods to help students rebuild their confidence
+
+**Counseling results:** After a semester of systematic tutoring, the final math score improved to 88 points, an increase of 26 points. Students are now full of interest in mathematics learning and their initiative has been significantly enhanced.
+
+---
+
+## Student L: Improvement of English reading and writing skills of ESL students
+
+**Entry grade:** Grade 10
+
+**Initial Situation:** ESL (English as a Second Language) students have weak reading comprehension and writing skills and are anxious about English tests.
+
+**Coaching Program:**
+
+- Systematically train reading comprehension skills, including gist, detail inference, etc.
+- Strengthen academic writing training, from sentence structure to chapter organization
+- Targeted preparation for OSSLT (Ontario Secondary School Literacy Test)
+
+**Counseling results:** After a year of hard work, student L successfully passed the OSSLT test, her English reading and writing skills have significantly improved, and she is now able to confidently handle various English academic tasks.
+
+---
+
+## Student W: The road to competition starting in 11th grade
+
+**Entry grade:** Grade 11
+
+**Initial situation:** I have a strong interest in mathematics, but I have never participated in a mathematics competition and hope to challenge myself.
+
+**Coaching Program:**
+
+- Systematically study the knowledge points involved in the Euclid competition, including number theory, geometry, combinatorial mathematics, etc.
+- Practice a lot of past papers to develop competitive thinking and problem-solving skills
+- Participate in simulated competitions and become familiar with the rhythm and atmosphere of the competition
+
+**Counseling results:** Student W achieved excellent results in the top 25% of the world in the Euclid competition, adding a strong competitive advantage to university applications.
+
+---
+
+*Note: The above cases have been desensitized and are only for display of teaching results. *$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SUCCESS_STORIES$md$),
+($md$compliance-campus-safety-measures$md$, $md$Campus Security Measures$md$, $md$# Campus Security Measures
+
+## Access control system
+
+- Closed to the public during classes
+- Strictly control personnel entry and exit
+
+## Surveillance camera
+
+- Full campus coverage
+- Real-time monitoring to ensure safety
+
+## Fire fighting facilities
+
+- Complies with Ontario Fire Code
+- Regular inspection and maintenance
+
+## First aid kit
+
+- Equipped for each campus
+- Commonly used first aid medicines and equipment are available
+
+## Parent waiting area
+
+- safe and comfortable
+- Provide convenient waiting space$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SAFETY_COMPLIANCE$md$),
+($md$compliance-insurance-protection$md$, $md$Insurance protection$md$, $md$#Insurance protection
+
+## Insurance type
+
+- Purchase business liability insurance
+
+## Coverage
+
+- Accidents that may occur during teaching activities
+- Covering student safety$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SAFETY_COMPLIANCE$md$),
+($md$compliance-privacy-policy$md$, $md$privacypolicy$md$, $md$#privacypolicy
+
+## Information Protection
+
+- Student information is strictly confidential
+- Only used for necessary purposes for teaching management
+
+## Regulatory Compliance
+
+- Complies with **PIPEDA** Canadian Federal Privacy Act
+- Comply with relevant data protection regulations
+
+## Media usage
+
+- Use of photos and videos requires parental authorization
+- No unauthorized use of student images
+
+## User Rights
+
+- You can apply to delete personal information at any time
+- Respect the privacy rights of students and parents$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SAFETY_COMPLIANCE$md$),
+($md$compliance-special-needs-students$md$, $md$Special needs students$md$, $md$#Special needs students
+
+## Food allergies
+
+- Documented
+- Emergency response plan
+- A dedicated person is responsible for food safety
+
+## Learning Disabilities
+
+- Cooperate with parents to develop personalized plans
+- Provide targeted teaching support
+
+## Special needs
+
+- Cooperate with professional organizations to provide support
+- Comprehensive assessment of student needs
+- Develop exclusive education plan$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SAFETY_COMPLIANCE$md$),
+($md$compliance-teacher-background-check$md$, $md$Teacher Background Check$md$, $md$#Teacher Background Check
+
+## Background Check Requirements
+
+All teachers are required to pass a **Criminal Background Check** before employment.
+
+## Qualification requirements
+
+- Hold a certificate of no criminal record
+- Regularly updated reviews
+
+## Review cycle
+
+- Complete pre-employment review
+- Regular review for updates$md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$SAFETY_COMPLIANCE$md$),
+($md$industry-research-ai-customer-service-design-suggestions-for-the-education-and-training-industry$md$, $md$AI Customer Service Design for Education & Training$md$, $md$# AI Customer Service Design for Education & Training
+
+## Goals
+
+- Answer course, campus, pricing, and enrollment questions 24/7  
+- Escalate account-specific queries to authenticated shop APIs  
+- Keep tone professional, warm, and aligned with brand  
+
+## Conversation design
+
+1. **Greeting & quick prompts** — common intents (courses, campuses, trial class, fees).  
+2. **RAG answers** — cite institutional knowledge; refuse when uncertain.  
+3. **Tools** — wallet, orders, enrollments only with valid JWT.  
+4. **Handoff** — contact modal for human follow-up.  
+
+## Content operations
+
+- Markdown knowledge base under version control  
+- Outbox indexing after admin uploads  
+- Review logs and traces weekly  
+
+## Metrics
+
+- Deflection rate, CSAT, time-to-first-token, cache hit rate, guardrail blocks  
+
+## Pitfalls
+
+- Mixing public FAQ with PII in the same index  
+- Over-long answers without structure  
+- Ignoring bilingual families (support English; optional Chinese user input via model, not hard-coded UI copy)
 $md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INDUSTRY_RESEARCH$md$),
-($md$行业研究-华裔家长教育关注点分析$md$, $md$华裔家长教育关注点分析$md$, $md$# 华裔家长教育关注点分析
+($md$industry-research-analysis-of-educational-concerns-of-chinese-parents$md$, $md$Educational Concerns of Chinese-Canadian Families$md$, $md$# Educational Concerns of Chinese-Canadian Families
 
-## 一、家长画像与特征
+## Context
 
-### 1.1 典型用户画像
+Families in the Greater Toronto Area often navigate **Ontario curriculum**, **university admissions**, and **heritage language** goals at the same time.
 
-| 维度 | 特征描述 |
-|------|----------|
-| 地域分布 | 主要集中在加拿大主要城市（多伦多、温哥华、蒙特利尔） |
-| 家庭背景 | 新移民或移二代，对中加教育体系都有一定了解 |
-| 学历层次 | 普遍受教育程度较高，注重教育投资 |
-| 语言能力 | 中英双语，但日常以中文交流为主 |
+## Top concerns
 
-### 1.2 决策者特点
+| Theme | What parents ask |
+|-------|------------------|
+| Academic rigor | Alignment with OSSD, AP/IB, competition math |
+| English proficiency | OSSLT, essay writing, presentation skills |
+| Path to university | Course selection, averages, extracurriculars |
+| Trust & safety | Instructor credentials, campus security, privacy |
+| Value | Transparent pricing, refund rules, make-up classes |
 
-- **信息获取能力强**：会主动搜索、比较、验证信息
-- **重视口碑推荐**：信任熟人推荐和真实评价
-- **决策理性**：会综合比较多个机构
-- **时间敏感**：工作繁忙，倾向高效沟通
+## Implications for the assistant
 
----
+- Explain policies using official knowledge-base articles only  
+- Avoid guarantees about admission outcomes  
+- Route billing and enrollment status to authenticated APIs  
+- Offer campus-specific facts (hours, parking, transit) from structured docs  
 
-## 二、关注优先级分析
+## Community expectations
 
-### 2.1 决策因素排序
-
-根据咨询数据分析，华裔家长选择培训机构时的优先级为：
-
-| 优先级 | 关注因素 | 占比 | 说明 |
-|--------|----------|------|------|
-| 1 | 师资质量 | 35% | 教师背景、教学经验、专业资质 |
-| 2 | 教学效果 | 25% | 学员进步、成绩提升、升学案例 |
-| 3 | 课程针对性 | 20% | 是否贴合孩子需求、体系是否完善 |
-| 4 | 价格 | 12% | 性价比、费用透明度 |
-| 5 | 交通便利 | 8% | 距离、接送方便程度 |
-
-### 2.2 各因素详细解读
-
-#### 师资质量（最重要）
-- 教师学历背景（是否名校毕业）
-- 教学经验（教龄、擅长领域）
-- 专业资质（持证情况、竞赛辅导经验）
-- 学员评价和口碑
-
-#### 教学效果
-- 学员提分案例
-- 竞赛获奖情况
-- 升学成果（进入理想学校）
-- 教学方法和体系
-
-#### 课程针对性
-- 是否针对加拿大教育体系
-- 与学校课程的衔接度
-- 个性化定制能力
-- 教材和教学资源
-
-#### 价格
-- 课程单价
-- 整体预算
-- 付费方式（按课时/按阶段）
-- 退费政策
-
-#### 交通便利
-- 距离家的远近
-- 停车方便程度
-- 是否提供校车（低龄段）
-
----
-
-## 三、典型话题与讨论
-
-### 3.1 学校类型对比
-
-| 话题 | 核心问题 | 家长倾向 |
-|------|----------|----------|
-| 私校vs公校 | 私校是否值得读？ | 视情况，私校资源更好但竞争也激烈 |
-| 排名重要吗？ | 如何看待学校排名 | 理性看待，排名不是唯一标准 |
-
-**常见观点**：
-- 优质私校在师资和资源上有优势
-- 公校性价比高，适合大部分家庭
-- 择校应根据孩子特点来决定
-
-### 3.2 课程体系选择
-
-| 话题 | 核心问题 | 家长倾向 |
-|------|----------|----------|
-| AP vs IB | 哪个更有利于申请？ | 各有优势，看孩子适合哪种 |
-| 公校课程 | 是否需要额外补习？ | 大多数会额外补充 |
-
-**常见观点**：
-- AP：适合单科深入，申请北美大学有优势
-- IB：体系完整，但难度较大
-- 安省高中课程(OSSD)：申请加拿大大学更有优势
-
-### 3.3 大学目标选择
-
-| 话题 | 核心问题 | 家长倾向 |
-|------|----------|----------|
-| 滑铁卢 vs 多大 | 如何选择？ | 专业优先，根据想读的专业选校 |
-| 计算机专业 | 申请难度和就业前景 | 热门但竞争激烈 |
-
-**常见观点**：
-- 滑铁卢：计算机、数学、工程强校coop机会多
-- 多大：综合实力强，资源丰富
-- 专业排名 > 学校排名
-
-### 3.4 课外安排
-
-| 话题 | 核心问题 | 家长倾向 |
-|------|----------|----------|
-| 兴趣班 vs 学科班 | 如何平衡？ | 兼顾，兴趣和学业都很重要 |
-| 竞赛参与 | 哪些竞赛有用？ | 选择与专业相关的高含金量竞赛 |
-
----
-
-## 四、决策行为分析
-
-### 4.1 决策周期
-
-| 阶段 | 时长 | 主要行为 |
-|------|------|----------|
-| 信息收集 | 1周内 | 多方比较、查看评价 |
-| 咨询了解 | 1周 | 预约试听、详细咨询 |
-| 决策确定 | 1周内 | 比较权衡、确定报名 |
-| **总周期** | **1-2周** | - |
-
-### 4.2 决策触发点
-
-| 触发条件 | 说明 |
-|----------|------|
-| 升学关键节点 | 9年级入学、11年级选课、12年级申请季 |
-| 成绩波动 | 考试不理想、需要提升 |
-| 目标明确 | 确定了申请目标和专业方向 |
-| 口碑推荐 | 身边人推荐，信任度高 |
-
-### 4.3 信息渠道
-
-| 渠道 | 信任度 | 活跃度 |
-|------|--------|--------|
-| 微信群 | ★★★★★ | 最活跃，主要信息集散地 |
-| 口碑推荐 | ★★★★★ | 熟人推荐转化率高 |
-| 公众号 | ★★★★☆ | 获取行业资讯 |
-| 论坛/小红书 | ★★★☆☆ | 经验分享，但信息参差 |
-| 机构官网 | ★★★☆☆ | 主动搜索时使用 |
-
-### 4.4 咨询时常见问题
-
-| 问题类型 | 示例 |
-|----------|------|
-| 效果类 | "孩子能提多少分？""多久能看到效果？" |
-| 师资类 | "老师是什么背景？""有带过类似学生吗？" |
-| 课程类 | "课程体系是怎么设置的？""和学校同步吗？" |
-| 价格类 | "费用多少？""有什么优惠？" |
-| 服务类 | "怎么了解孩子学习情况？""有问题怎么联系？" |
-
----
-
-## 五、沟通建议
-
-### 5.1 接待要点
-
-| 阶段 | 重点 | 技巧 |
-|------|------|------|
-| 破冰 | 建立信任 | 用家乡话/中文交流，拉近距离 |
-| 了解 | 挖掘需求 | 询问孩子年级、目标、目前学习情况 |
-| 介绍 | 展示实力 | 用案例和数据说话，突出师资和效果 |
-| 化解疑虑 | 针对性解答 | 针对价格、时间、效果等顾虑给出方案 |
-| 促成 | 推动决策 | 强调限时优惠、席位有限 |
-
-### 5.2 应对策略
-
-| 家长类型 | 特征 | 应对策略 |
-|----------|------|----------|
-| 理性型 | 注重数据、喜欢比较 | 提供详细案例和数据 |
-| 口碑型 | 信任熟人推荐 | 强调学员案例和口碑 |
-| 价格敏感型 | 关注性价比 | 强调投资回报，提供方案 |
-| 焦虑型 | 担心孩子落后 | 缓解焦虑，给出具体提升路径 |
-| 甩手掌柜型 | 委托机构全权负责 | 展示专业度和责任心 |
-
-### 5.3 注意事项
-
-| 注意事项 | 说明 |
-|----------|------|
-| 不要过度承诺 | 避免"保证提分"等无法兑现的承诺 |
-| 尊重家长判断 | 不要强行推销，给出专业建议即可 |
-| 及时跟进 | 咨询后及时跟进，保持联系 |
-| 展现专业度 | 用专业形象获取信任 |
-
----
-
-## 六、总结
-
-华裔家长是教育培训机构的重要客户群体，他们的特点是：
-
-1. **信息敏感**：会主动获取和验证信息
-2. **注重口碑**：熟人推荐影响力大
-3. **决策理性**：会综合比较再做决定
-4. **时间宝贵**：倾向高效沟通
-
-把握这些特点，提供专业、真诚、有针对性的服务，能够有效提升转化率和客户满意度。
+- Timely responses on WeChat-style channels (human handoff when needed)  
+- Bilingual communication preference varies by household—UI is English; models may answer in the user’s language if they ask in that language
 $md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INDUSTRY_RESEARCH$md$),
-($md$行业研究-教培行业ai客服设计建议$md$, $md$教培行业AI客服设计建议$md$, $md$# 教培行业AI客服设计建议
+($md$industry-research-comparison-between-canadian-education-system-and-domestic-education-system$md$, $md$Ontario vs. Mainland China K–12 Systems (Overview)$md$, $md$# Ontario vs. Mainland China K–12 Systems (Overview)
 
-## 一、系统架构设计
+## Structure
 
-### 1.1 整体架构
+| Dimension | Ontario (OSSD) | Mainland China (typical) |
+|-----------|----------------|---------------------------|
+| Governance | Provincial Ministry of Education | National + local |
+| Progression | Credit-based, 30 credits to graduate | Grade band + zhongkao/gaokao path |
+| Assessment | Mix of coursework + EQAO in Grades 3, 6, 9, 10 | High-stakes exams weigh heavily |
+| Choice | Electives increase in high school | Track/stream decisions earlier in some regions |
 
-本智能客服系统采用 **LLM驱动 + RAG知识库检索 + 多轮对话** 的混合架构，核心组件包括：
+## What transfer students need
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                      客户端接入层                            │
-│  (微信小程序、Web网页、公众号、H5页面)                        │
-└─────────────────────────────────────────────────────────────┘
-                              │
-                              ▼
-┌─────────────────────────────────────────────────────────────┐
-│                      API网关层                               │
-│  (负载均衡、限流、鉴权、路由)                                 │
-└─────────────────────────────────────────────────────────────┘
-                              │
-                              ▼
-┌─────────────────────────────────────────────────────────────┐
-│                    意图识别与路由层                           │
-│  (用户意图分类、情绪识别、转人工判定)                         │
-└─────────────────────────────────────────────────────────────┘
-                              │
-              ┌───────────────┴───────────────┐
-              ▼                               ▼
-┌─────────────────────────┐     ┌─────────────────────────┐
-│     RAG知识库检索       │     │     大语言模型(LLM)     │
-│  (向量相似度匹配)       │     │  (上下文理解与生成)     │
-└─────────────────────────┘     └─────────────────────────┘
-              │                               │
-              └───────────────┬───────────────┘
-                              ▼
-┌─────────────────────────────────────────────────────────────┐
-│                    对话管理层                                │
-│  (多轮对话上下文、session管理、状态追踪)                     │
-└─────────────────────────────────────────────────────────────┘
-                              │
-                              ▼
-┌─────────────────────────────────────────────────────────────┐
-│                    数据分析层                                │
-│  (用户画像、对话日志、满意度分析)                            │
-└─────────────────────────────────────────────────────────────┘
-```
+- Credit equivalency mapping and placement tests  
+- ESL/ELL support and OSSLT preparation  
+- Clear explanation of **MCR3U / MHF4U / MCV4U** math progression  
 
-### 1.2 技术选型建议
+## How tutoring helps
 
-| 组件 | 推荐方案 | 说明 |
-|------|----------|------|
-| LLM | Claude/GPT-4/国产大模型 | 根据成本和合规要求选择 |
-| 向量数据库 | Pinecone/Chroma/Milvus | 存储知识库向量 |
-| 对话管理 | Rasa/Dialogflow/自研 | 管理多轮对话状态 |
-| RAG框架 | LangChain/ReRank | 知识检索与排序 |
+- Fill gaps between systems without duplicating school homework  
+- Teach exam strategies for EQAO, AP, and Waterloo contests  
+- Coach parents on **course selection** and university application timelines in Ontario  
 
----
+## Assistant guidance
 
-## 二、知识库结构设计
-
-### 2.1 知识库分类
-
-知识库分为**公开信息**和**内部信息**两大类：
-
-#### 公开信息（可向所有用户开放）
-
-| 类别 | 内容示例 | 用途 |
-|------|----------|------|
-| 课程信息 | 课程大纲、课时安排、教材版本 | 课程咨询 |
-| 校区信息 | 地址、电话、营业时间、交通指南 | 到访咨询 |
-| 价格信息 | 课程定价、优惠活动、付款方式 | 费用咨询 |
-| 师资信息 | 教师背景、教学特色、学员评价 | 选师参考 |
-| 报名信息 | 报名流程、所需材料、开课时间 | 报名指导 |
-
-#### 内部信息（需权限控制）
-
-| 类别 | 内容示例 | 权限级别 |
-|------|----------|----------|
-| 定价权限 | 折扣申请、特殊定价、团体报价 | 咨询顾问/校区校长 |
-| 投诉流程 | 投诉渠道、处理时效、升级机制 | 客服主管 |
-| 学员档案 | 成绩记录、续费情况、特殊情况备注 | 班主任/课程顾问 |
-| 内部政策 | 提成规则、绩效考核、内部通知 | 员工账号 |
-
-### 2.2 知识库维护
-
-- **定期更新**：课程信息、价格调整等动态内容每周审核
-- **版本管理**：重要文档保留历史版本，支持追溯
-- **标签体系**：按学科、年龄段、难度等级多维度标签化
-
----
-
-## 三、多语言支持设计
-
-### 3.1 支持语言
-
-| 语言 | 切换方式 | 适用场景 |
-|------|----------|----------|
-| 中文(简体) | 默认 | 大陆用户 |
-| 英文 | 用户主动切换 / 系统识别 | 海外华人家庭 |
-
-### 3.2 切换机制
-
-1. **自动识别**：根据用户IP或浏览器语言自动推荐
-2. **手动切换**：提供明显的语言切换按钮
-3. **上下文保持**：切换语言时保留对话上下文
-
-### 3.3 翻译质量保障
-
-- 核心术语保持一致翻译（如AP、IB等专有名词保留英文）
-- 重要信息提供双语对照
-- 定期校准翻译准确性
-
----
-
-## 四、常见业务场景
-
-### 4.1 课程咨询
-
-**用户意图**：了解课程内容、适合年龄、上课时间
-
-**处理流程**：
-1. 引导式提问（年龄段、学习目标、偏好科目）
-2. 检索匹配课程
-3. 提供课程对比
-4. 引导预约试听
-
-**典型问答**：
-- "你们的数学课适合几年级？"
-- "有没有针对竞赛的培训班？"
-- "周末和平时晚上都有课吗？"
-
-### 4.2 报名流程
-
-**用户意图**：了解如何报名、准备材料、缴费方式
-
-**处理流程**：
-1. 确认意向课程和校区
-2. 告知报名所需材料
-3. 指导线上/线下报名
-4. 跟进报名状态
-
-**典型问答**：
-- "报名需要什么材料？"
-- "可以线上报名吗？"
-- "学费怎么支付？"
-
-### 4.3 升学规划
-
-**用户意图**：申请大学需要什么准备、选课建议、背景提升
-
-**处理流程**：
-1. 了解学生当前年级和学术背景
-2. 分析目标院校要求
-3. 提供选课和活动建议
-4. 引导咨询规划老师
-
-**典型问答**：
-- "申请加拿大大学需要准备什么？"
-- "AP和IB哪个对申请更有帮助？"
-- "有什么竞赛对申请有帮助？"
-
-### 4.4 投诉处理
-
-**用户意图**：对服务不满，需要投诉或退款
-
-**处理流程**：
-1. 倾听并记录投诉内容
-2. 表达歉意并确认问题
-3. 初步给出解决方案
-4. **立即转接人工客服**（此类问题敏感度高）
-
-**典型问答**：
-- "老师讲课不好怎么办？"
-- "可以申请退费吗？"
-- "我要投诉某个课程顾问"
-
----
-
-## 五、人机协作机制
-
-### 5.1 AI处理范围
-
-| 适用场景 | 说明 |
-|----------|------|
-| 常见问题解答 | 课程信息、价格政策等标准化问题 |
-| 资料查询 | 校区地址、课表、教师信息 |
-| 简单业务办理 | 预约试听、课程咨询 |
-| 初步问题分类 | 收集用户问题并初步分类 |
-
-### 5.2 转人工触发条件
-
-| 触发条件 | 说明 |
-|----------|------|
-| 投诉类问题 | 涉及退款、投诉、重大不满 |
-| 复杂个性化问题 | 需要了解学员具体情况的问题 |
-| 多次未能解决 | AI连续3次未能准确回答用户问题 |
-| 用户明确要求 | 用户主动要求转人工 |
-| 情绪激动 | 识别到用户情绪明显负面 |
-| 涉及隐私/敏感 | 涉及学员成绩、档案等敏感信息 |
-
-### 5.3 人机交接
-
-- AI提前收集用户问题和基本信息
-- 人工客服接手时自动展示对话历史
-- 确保用户无需重复描述问题
-
----
-
-## 六、数据分析与优化
-
-### 6.1 数据采集
-
-| 数据类型 | 采集内容 | 用途 |
-|----------|----------|------|
-| 对话日志 | 用户问题、AI回答、对话轮次 | 问题分析 |
-| 用户画像 | 咨询课程、年龄段、地域、来源 | 精准营销 |
-| 满意度评价 | 用户评分、评价内容 | 服务优化 |
-| 转化数据 | 咨询-预约-报名-续费漏斗 | 业务分析 |
-
-### 6.2 分析指标
-
-| 指标 | 定义 | 目标 |
-|------|------|------|
-| 回答准确率 | 知识库检索+LLM回答正确的比例 | ≥85% |
-| 问题解决率 | 用户未转人工且未投诉的比例 | ≥70% |
-| 用户满意度 | 对话后用户满意度评分 | ≥4.5/5 |
-| 平均响应时间 | 用户提问到AI回答的平均时长 | ≤3秒 |
-| 转化率 | 咨询用户最终报名比例 | 持续优化 |
-
-### 6.3 持续优化
-
-- **知识库迭代**：根据用户问题更新知识库
-- **模型调优**：根据bad case优化prompt
-- **FAQ补充**：高频问题优先补充到知识库
-- **用户反馈**：重视用户纠错和建议
-
----
-
-## 七、总结
-
-本智能客服系统以**提升服务效率**和**优化用户体验**为目标，通过LLM与RAG的结合实现智能问答，通过人机协作机制确保复杂问题得到专业处理。系统设计充分考虑教培行业特点，支持多语言、覆盖全业务场景，并具备持续学习优化能力。
-
-建议实施路径：
-1. 第一阶段：基础FAQ+知识库检索
-2. 第二阶段：LLM集成+多轮对话
-3. 第三阶段：人机协作+数据分析
-4. 第四阶段：持续优化+功能扩展
+Use this article for high-level comparisons only; direct detailed course questions to curriculum docs and advisors.
 $md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INDUSTRY_RESEARCH$md$),
-($md$行业研究-智能客服技术选型建议$md$, $md$智能客服技术选型建议$md$, $md$# 智能客服技术选型建议
+($md$industry-research-intelligent-customer-service-technology-selection-suggestions$md$, $md$Intelligent Customer Service Technology Selection$md$, $md$# Intelligent Customer Service Technology Selection
 
-## 一、整体架构
+## Architecture
 
-### 1.1 推荐架构：RAG+LLM
-
-智能客服系统推荐采用 **RAG（检索增强生成）** 架构，这是当前构建知识密集型问答系统的主流方案。
+Recommended stack: **RAG (retrieval-augmented generation)** for knowledge-intensive Q&A.
 
 ```
-用户输入 → 意图识别 → 向量检索 → 知识库匹配 → LLM生成 → 回答输出
-                          ↑
-                    (知识库文档)
+User input → intent routing → vector retrieval → knowledge match → LLM answer
 ```
 
-### 1.2 架构优势
+| Benefit | Description |
+|---------|-------------|
+| Controlled knowledge | Answers grounded in institutional docs |
+| Traceability | Citations back to source documents |
+| Cost | Fewer open-ended LLM calls |
+| Freshness | Update docs without retraining |
+| Access control | Per-document permissions |
 
-| 优势 | 说明 |
-|------|------|
-| 知识可控 | 答案来源于企业知识库，避免LLM幻觉 |
-| 可解释性 | 可以追溯答案来源文档 |
-| 成本优化 | 减少LLM调用次数 |
-| 实时更新 | 知识库更新无需重新训练模型 |
-| 权限控制 | 不同文档可设置不同访问权限 |
+## Core components
 
----
+### LLM
 
-## 二、核心技术组件
+| Model | Provider | Notes |
+|-------|----------|-------|
+| Claude | Anthropic | Strong reasoning; default choice |
+| GPT-4o | OpenAI | Mature ecosystem |
+| Open-weight | Self-hosted | Data residency |
 
-### 2.1 大语言模型（LLM）
+### Vector database
 
-#### 可选方案
+**Qdrant** (or equivalent) for embeddings + metadata filters (campus, grade, doc type).
 
-| 模型 | 提供商 | 特点 | 推荐场景 |
-|------|--------|------|----------|
-| Claude | Anthropic | 推理能力强，理解力好，价格适中 | 首选方案 |
-| GPT-4 | OpenAI | 通用能力强，生态完善 | 备选方案 |
-| 智谱GLM | 智谱AI | 中文能力强，国内合规 | 国内部署首选 |
-| 通义千问 | 阿里云 | 性价比高，生态丰富 | 国内部署备选 |
-| 文心一言 | 百度 | 中文理解好 | 国内部署备选 |
+### Orchestration
 
-#### 选型建议
+**LangGraph / LangChain** for routing, tools, and streaming SSE to the widget.
 
-- **首选Claude**：性价比高，英文理解准确，适合教育行业
-- **国内合规**：如需国内部署，选择智谱GLM/通义千问/文心一言
-- **成本控制**：初期可用较小模型（如Claude Haiku），复杂问题再调用大模型
+## Security
 
-### 2.2 向量数据库
+- JWT from course-shop for private data tools  
+- Input/output guards, rate limits, topic boundaries  
+- No secrets in prompts; JWKS verification  
 
-#### 可选方案
+## Deployment
 
-| 数据库 | 类型 | 特点 | 部署方式 |
-|--------|------|------|----------|
-| Pinecone | SaaS | 托管服务，免运维 | 云端 |
-| Weaviate | 开源 | 功能丰富，支持混合搜索 | 自部署/云端 |
-| Milvus | 开源 | 国产高性能 | 自部署 |
-| Chroma | 开源 | 轻量级，易上手 | 本地/云端 |
-| Qdrant | 开源 | 性能好，Rust编写 | 自部署 |
-
-#### 选型建议
-
-| 场景 | 推荐方案 |
-|------|----------|
-| 快速验证/小规模 | Chroma（轻量、免费） |
-| 生产环境/大规模 | Pinecone/Weaviate |
-| 国内/需自部署 | Milvus/Qdrant |
-
-### 2.3 对话管理
-
-#### 可选方案
-
-| 方案 | 类型 | 特点 | 适用场景 |
-|------|------|------|----------|
-| Rasa | 开源框架 | 功能完整，支持自定义 | 复杂对话流程 |
-| Dialogflow | Google | 成熟稳定，集成方便 | 快速上线 |
-| 自研 | 自定义 | 灵活可控 | 有开发能力团队 |
-
-#### 选型建议
-
-- **初期/简单场景**：无需复杂对话管理，用规则+LLM即可
-- **复杂对话流程**：使用Rasa或Dialogflow
-- **高度定制**：自研对话状态管理
-
-### 2.4 RAG框架
-
-#### 可选方案
-
-| 框架 | 特点 |
-|------|------|
-| LangChain | 生态最丰富，支持多种LLM和向量库 |
-| LlamaIndex | 专注数据处理，索引优化好 |
-| LangChain | 功能全面，上手较快 |
-| 自研 | 完全可控，按需定制 |
-
-#### 选型建议
-
-- **首选LangChain**：文档丰富，社区活跃
-- **数据密集型**：LlamaIndex
-- **简单需求**：直接调用LLM API即可
-
----
-
-## 三、技术栈推荐方案
-
-### 3.1 方案一：快速验证（低成本）
-
-| 组件 | 选择 |
-|------|------|
-| LLM | Claude Haiku / GPT-3.5 |
-| 向量库 | Chroma |
-| RAG框架 | LangChain |
-| 对话管理 | 简单规则 |
-
-**预估成本**：$500-1000/月
-**适用场景**：POC验证、小规模使用
-
-### 3.2 方案二：生产环境（推荐）
-
-| 组件 | 选择 |
-|------|------|
-| LLM | Claude Sonnet / GPT-4 |
-| 向量库 | Pinecone / Weaviate |
-| RAG框架 | LangChain |
-| 对话管理 | Rasa / 自研 |
-| 部署 | 云端（AWS/GCP/阿里云） |
-
-**预估成本**：$2000-5000/月
-**适用场景**：中大型机构生产使用
-
-### 3.3 方案三：国内合规版
-
-| 组件 | 选择 |
-|------|------|
-| LLM | 智谱GLM-4 / 通义千问 |
-| 向量库 | Milvus / Qdrant |
-| RAG框架 | LangChain |
-| 对话管理 | 自研 |
-| 部署 | 国内云（阿里云/腾讯云） |
-
-**预估成本**：¥10000-30000/月
-**适用场景**：国内部署、合规要求高
-
----
-
-## 四、评估指标体系
-
-### 4.1 核心指标
-
-| 指标 | 定义 | 目标 | 测量方式 |
-|------|------|------|----------|
-| **回答准确率** | 知识库检索+LLM回答正确的比例 | ≥85% | 人工抽样评估 |
-| **用户满意度** | 对话后用户满意度评分 | ≥4.5/5 | 对话后评价 |
-| **问题解决率** | 用户未转人工且未投诉的比例 | ≥70% | 对话日志分析 |
-| **响应时间** | 用户提问到AI回答的平均时长 | ≤3秒 | 系统埋点 |
-| **转人工率** | 需要人工介入的比例 | ≤20% | 对话日志分析 |
-
-### 4.2 辅助指标
-
-| 指标 | 说明 |
-|------|------|
-| 知识库覆盖率 | 知识库能回答的问题占比 |
-| 意图识别准确率 | 用户意图被正确分类的比例 |
-| 对话轮次 | 平均完成一个需求需要的对话轮次 |
-| 退出率 | 用户中途离开对话的比例 |
-
-### 4.3 优化方法
-
-| 指标问题 | 优化措施 |
-|----------|----------|
-| 准确率低 | 优化知识库质量、调整检索策略、改进Prompt |
-| 满意度低 | 改善回答语气、增加共情表达 |
-| 解决率低 | 补充FAQ、优化转人工逻辑 |
-| 响应慢 | 优化检索效率、增加缓存 |
-
----
-
-## 五、实施建议
-
-### 5.1 实施路径
-
-```
-第一阶段：基础搭建（1-2个月）
-├── 知识库整理与向量化
-├── LLM API接入
-├── 基础问答功能上线
-
-第二阶段：功能完善（2-3个月）
-├── 多轮对话能力
-├── 意图识别优化
-├── 数据分析看板
-
-第三阶段：智能优化（持续）
-├── Bad case分析与优化
-├── 新知识持续入库
-├── 模型调优
-```
-
-### 5.2 关键注意事项
-
-| 注意事项 | 说明 |
-|----------|------|
-| 知识库质量 | 知识库是核心，确保内容准确、结构清晰 |
-| Prompt工程 | 好的Prompt能显著提升回答质量 |
-| 持续迭代 | 上线后持续收集问题，优化知识库 |
-| 监控告警 | 建立监控体系，及时发现并解决问题 |
-| 数据安全 | 注意用户隐私保护，数据合规 |
-
-### 5.3 常见挑战与应对
-
-| 挑战 | 应对方案 |
-|------|----------|
-| LLM幻觉 | 使用RAG架构，用知识库约束回答 |
-| 知识库更新 | 建立知识库更新流程，定期维护 |
-| 多语言支持 | 使用多语言模型或分别构建知识库 |
-| 复杂对话 | 设计对话状态管理，处理上下文 |
-| 成本控制 | 使用分层策略，简单问题用小模型 |
-
----
-
-## 六、总结
-
-智能客服系统的技术选型建议：
-
-1. **架构**：采用RAG架构，结合LLM理解和知识库检索
-2. **LLM**：首选Claude，根据场景选择合适版本
-3. **向量库**：Pinecone/Weaviate（海外）、Milvus（国内）
-4. **对话管理**：初期简单规则，复杂需求再用Rasa
-5. **评估**：建立完整指标体系，持续优化
-
-建议根据实际业务规模、预算和技术能力选择合适方案，并做好持续迭代优化的准备。
+Docker Compose on a single VM for MVP; scale API and workers separately as traffic grows.
 $md$, 'PUBLIC', 1, NOW(), NOW(), NOW(), $md$INDUSTRY_RESEARCH$md$);
 
 SELECT setval(pg_get_serial_sequence('campus', 'id'), (SELECT COALESCE(MAX(id), 1) FROM campus));

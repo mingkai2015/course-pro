@@ -24,7 +24,7 @@ public interface EnrollmentRepository extends JpaRepository<Enrollment, Long> {
     @Query("SELECT e FROM Enrollment e JOIN FETCH e.courseProduct p LEFT JOIN FETCH e.cohort WHERE e.user.id = :userId ORDER BY e.createdAt DESC")
     List<Enrollment> findAllByUserIdOrderByCreatedAtDesc(@Param("userId") long userId);
 
-    /** 讲师查看某班期的所有报名（花名册） */
+    /** Instructor: all enrollments for a cohort (roster). */
     @Query("""
         SELECT e FROM Enrollment e
         JOIN FETCH e.user u

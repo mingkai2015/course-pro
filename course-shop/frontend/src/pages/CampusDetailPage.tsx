@@ -18,13 +18,13 @@ export function CampusDetailPage() {
   });
 
   if (!slug) {
-    return <Text type="secondary">缺少校区标识。</Text>;
+    return <Text type="secondary">Campus slug missing.</Text>;
   }
 
   if (isLoading) {
     return (
       <div style={{ display: 'flex', justifyContent: 'center', padding: 80 }}>
-        <Spin size="large" tip="加载中…" />
+        <Spin size="large" tip="Loading…" />
       </div>
     );
   }
@@ -32,10 +32,10 @@ export function CampusDetailPage() {
   if (error || !data) {
     return (
       <Space direction="vertical">
-        <Alert message="校区不存在或加载失败。" type="error" showIcon />
+        <Alert message="Campus not found or failed to load." type="error" showIcon />
         <Link to="/content/CAMPUS">
           <Button type="link" icon={<LeftOutlined />} style={{ paddingLeft: 0 }}>
-            返回校区列表
+            Back to campuses
           </Button>
         </Link>
       </Space>
@@ -46,7 +46,7 @@ export function CampusDetailPage() {
     <article style={{ maxWidth: 720, margin: '0 auto' }}>
       <Link to="/content/CAMPUS">
         <Button type="text" icon={<LeftOutlined />} style={{ marginBottom: 16, paddingLeft: 0, color: '#64748b' }}>
-          校区列表
+          Campus list
         </Button>
       </Link>
 

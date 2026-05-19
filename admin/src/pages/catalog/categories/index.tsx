@@ -14,7 +14,7 @@ export default function CategoriesPage() {
     setLoading(true);
     getCategories()
       .then((result) => setData(Array.isArray(result) ? result : []))
-      .catch(() => message.error('获取分类失败'))
+      .catch(() => message.error('Failed to load categories'))
       .finally(() => setLoading(false));
   };
 
@@ -38,9 +38,9 @@ export default function CategoriesPage() {
 
   const columns = [
     { title: 'ID', dataIndex: 'id', width: 60 },
-    { title: '分类名称', dataIndex: 'name' },
+    { title: 'Name', dataIndex: 'name' },
     {
-      title: '父分类',
+      title: 'Parent',
       dataIndex: 'parentId',
       render: (parentId?: number) => {
         if (!parentId) return '-';
@@ -49,7 +49,7 @@ export default function CategoriesPage() {
       },
     },
     {
-      title: '操作',
+      title: 'Actions',
       width: 140,
       render: (_: any, record: API.Category) => (
         <>
@@ -61,21 +61,21 @@ export default function CategoriesPage() {
             }}
             style={{ marginRight: 12 }}
           >
-            编辑
+            Edit
           </a>
           <Popconfirm
-            title="确认删除该分类？"
+            title="Delete this category?"
             onConfirm={async () => {
               try {
                 await deleteCategory(record.id);
-                message.success('删除成功');
+                message.success('Deleted');
                 fetchData();
               } catch {
-                message.error('删除失败');
+                message.error('Delete failed');
               }
             }}
           >
-            <a style={{ color: '#ff4d4f' }}>删除</a>
+            <a style={{ color: '#ff4d4f' }}>Delete</a>
           </Popconfirm>
         </>
       ),
@@ -87,24 +87,24 @@ export default function CategoriesPage() {
       const values = await form.validateFields();
       if (editingCategory) {
         await updateCategory(editingCategory.id, values);
-        message.success('更新成功');
+        message.success('Updated');
       } else {
         await createCategory(values);
-        message.success('创建成功');
+        message.success('Created');
       }
       setModalOpen(false);
       setEditingCategory(null);
       form.resetFields();
       fetchData();
     } catch {
-      message.error('操作失败');
+      message.error('Request failed');
     }
   };
 
   return (
     <div style={{ padding: 24 }}>
       <div style={{ marginBottom: 16, display: 'flex', justifyContent: 'space-between' }}>
-        <h3 style={{ margin: 0 }}>分类管理</h3>
+        <h3 style={{ margin: 0 }}>Categories</h3>
         <Button
           type="primary"
           icon={<PlusOutlined />}
@@ -114,7 +114,7 @@ export default function CategoriesPage() {
             setModalOpen(true);
           }}
         >
-          新建分类
+          New category
         </Button>
       </div>
 
@@ -127,7 +127,7 @@ export default function CategoriesPage() {
       />
 
       <Modal
-        title={editingCategory ? '编辑分类' : '新建分类'}
+        title={editingCategory ? 'Edit category' : 'New category'}
         open={modalOpen}
         onOk={handleSubmit}
         onCancel={() => {
@@ -137,10 +137,10 @@ export default function CategoriesPage() {
         }}
       >
         <Form form={form} layout="vertical">
-          <Form.Item name="name" label="分类名称" rules={[{ required: true }]}>
+          <Form.Item name="name" label="Category name" rules={[{ required: true }]}>
             <Input />
           </Form.Item>
-          <Form.Item name="parentId" label="父分类（可选）">
+          <Form.Item name="parentId" label="Parent category (optional)">
             <Select
               allowClear
               options={flat

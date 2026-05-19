@@ -23,30 +23,30 @@ export default function KnowledgePagesPage() {
   const columns: ProColumns<API.KnowledgePage>[] = [
     { title: 'ID', dataIndex: 'id', width: 60, search: false },
     { title: 'Slug', dataIndex: 'slug', copyable: true },
-    { title: '标题', dataIndex: 'title', ellipsis: true },
+    { title: 'Title', dataIndex: 'title', ellipsis: true },
     {
-      title: '内容模块',
+      title: 'Content module',
       dataIndex: 'contentModule',
       search: false,
     },
     {
-      title: '可见性',
+      title: 'Visibility',
       dataIndex: 'visibility',
       search: false,
       render: (_, record) => (
         <Tag color={record.visibility === 'PUBLIC' ? 'green' : 'orange'}>
-          {record.visibility === 'PUBLIC' ? '公开' : '私有'}
+          {record.visibility === 'PUBLIC' ? 'Public' : 'Private'}
         </Tag>
       ),
     },
     {
-      title: '发布时间',
+      title: 'Published',
       dataIndex: 'publishedAt',
       search: false,
       valueType: 'dateTime',
     },
     {
-      title: '操作',
+      title: 'Actions',
       valueType: 'option',
       width: 140,
       render: (_, record) => [
@@ -57,22 +57,22 @@ export default function KnowledgePagesPage() {
             setModalOpen(true);
           }}
         >
-          编辑
+          Edit
         </a>,
         <Popconfirm
           key="delete"
-          title="确认删除该页面？"
+          title="Delete this page?"
           onConfirm={async () => {
             try {
               await deleteKnowledgePage(record.id);
-              message.success('删除成功');
+              message.success('Deleted');
               actionRef.current?.reload();
             } catch {
-              message.error('删除失败');
+              message.error('Delete failed');
             }
           }}
         >
-          <a style={{ color: '#ff4d4f' }}>删除</a>
+          <a style={{ color: '#ff4d4f' }}>Delete</a>
         </Popconfirm>,
       ],
     },
@@ -103,14 +103,14 @@ export default function KnowledgePagesPage() {
               setModalOpen(true);
             }}
           >
-            新建页面
+            New page
           </Button>,
         ]}
-        headerTitle="内容页面管理"
+        headerTitle="Site pages"
       />
 
       <ModalForm
-        title={editingPage ? '编辑页面' : '新建页面'}
+        title={editingPage ? 'Edit page' : 'New page'}
         open={modalOpen}
         initialValues={editingPage ?? {}}
         onOpenChange={(open) => {
@@ -121,39 +121,39 @@ export default function KnowledgePagesPage() {
           try {
             if (editingPage) {
               await updateKnowledgePage(editingPage.id, values);
-              message.success('更新成功');
+              message.success('Updated');
             } else {
               await createKnowledgePage(values);
-              message.success('创建成功');
+              message.success('Created');
             }
             actionRef.current?.reload();
             return true;
           } catch {
-            message.error('操作失败');
+            message.error('Request failed');
             return false;
           }
         }}
       >
         <ProFormText name="slug" label="Slug" rules={[{ required: true }]} />
-        <ProFormText name="title" label="标题" rules={[{ required: true }]} />
-        <ProFormTextArea name="content" label="内容" fieldProps={{ rows: 8 }} />
+        <ProFormText name="title" label="Title" rules={[{ required: true }]} />
+        <ProFormTextArea name="content" label="Body" fieldProps={{ rows: 8 }} />
         <ProFormSelect
           name="contentModule"
-          label="内容模块"
+          label="Content module"
           options={[
-            { label: '首页', value: 'HOME' },
-            { label: '关于', value: 'ABOUT' },
+            { label: 'Home', value: 'HOME' },
+            { label: 'About', value: 'ABOUT' },
             { label: 'FAQ', value: 'FAQ' },
-            { label: '政策', value: 'POLICY' },
-            { label: '其他', value: 'OTHER' },
+            { label: 'Policy', value: 'POLICY' },
+            { label: 'Other', value: 'OTHER' },
           ]}
         />
         <ProFormSelect
           name="visibility"
-          label="可见性"
+          label="Visibility"
           options={[
-            { label: '公开', value: 'PUBLIC' },
-            { label: '私有', value: 'PRIVATE' },
+            { label: 'Public', value: 'PUBLIC' },
+            { label: 'Private', value: 'PRIVATE' },
           ]}
         />
       </ModalForm>

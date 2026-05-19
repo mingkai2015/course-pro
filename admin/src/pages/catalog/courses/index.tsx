@@ -19,15 +19,15 @@ import {
 } from '@/services/api';
 
 const difficultyMap: Record<string, { text: string; color: string }> = {
-  BEGINNER: { text: '入门', color: 'green' },
-  INTERMEDIATE: { text: '中级', color: 'orange' },
-  ADVANCED: { text: '高级', color: 'red' },
+  BEGINNER: { text: 'Intro', color: 'green' },
+  INTERMEDIATE: { text: 'Intermediate', color: 'orange' },
+  ADVANCED: { text: 'Advanced', color: 'red' },
 };
 
 const statusMap: Record<string, { text: string; color: string }> = {
-  DRAFT: { text: '草稿', color: 'default' },
-  PUBLISHED: { text: '已发布', color: 'success' },
-  ARCHIVED: { text: '已归档', color: 'warning' },
+  DRAFT: { text: 'Draft', color: 'default' },
+  PUBLISHED: { text: 'Published', color: 'success' },
+  ARCHIVED: { text: 'Archived', color: 'warning' },
 };
 
 export default function CoursesPage() {
@@ -44,11 +44,11 @@ export default function CoursesPage() {
 
   const columns: ProColumns<API.Course>[] = [
     { title: 'ID', dataIndex: 'id', width: 60, search: false },
-    { title: '课程名称', dataIndex: 'title', ellipsis: true },
-    { title: '分类', dataIndex: 'categoryName', search: false },
-    { title: '讲师', dataIndex: 'instructorName', search: false },
+    { title: 'Title', dataIndex: 'title', ellipsis: true },
+    { title: 'Category', dataIndex: 'categoryName', search: false },
+    { title: 'Instructor', dataIndex: 'instructorName', search: false },
     {
-      title: '难度',
+      title: 'Level',
       dataIndex: 'difficulty',
       search: false,
       render: (_, record) => {
@@ -57,7 +57,7 @@ export default function CoursesPage() {
       },
     },
     {
-      title: '状态',
+      title: 'Status',
       dataIndex: 'status',
       search: false,
       render: (_, record) => {
@@ -65,9 +65,9 @@ export default function CoursesPage() {
         return s ? <Tag color={s.color}>{s.text}</Tag> : '-';
       },
     },
-    { title: '创建时间', dataIndex: 'createdAt', search: false, valueType: 'dateTime' },
+    { title: 'Created', dataIndex: 'createdAt', search: false, valueType: 'dateTime' },
     {
-      title: '操作',
+      title: 'Actions',
       valueType: 'option',
       width: 140,
       render: (_, record) => [
@@ -78,22 +78,22 @@ export default function CoursesPage() {
             setModalOpen(true);
           }}
         >
-          编辑
+          Edit
         </a>,
         <Popconfirm
           key="delete"
-          title="确认删除该课程？"
+          title="Delete this course?"
           onConfirm={async () => {
             try {
               await deleteCourse(record.id);
-              message.success('删除成功');
+              message.success('Deleted');
               actionRef.current?.reload();
             } catch {
-              message.error('删除失败');
+              message.error('Delete failed');
             }
           }}
         >
-          <a style={{ color: '#ff4d4f' }}>删除</a>
+          <a style={{ color: '#ff4d4f' }}>Delete</a>
         </Popconfirm>,
       ],
     },
@@ -124,14 +124,14 @@ export default function CoursesPage() {
               setModalOpen(true);
             }}
           >
-            新建课程
+            New course
           </Button>,
         ]}
-        headerTitle="课程管理"
+        headerTitle="Courses"
       />
 
       <ModalForm
-        title={editingCourse ? '编辑课程' : '新建课程'}
+        title={editingCourse ? 'Edit course' : 'New course'}
         open={modalOpen}
         initialValues={editingCourse ?? {}}
         onOpenChange={(open) => {
@@ -142,49 +142,49 @@ export default function CoursesPage() {
           try {
             if (editingCourse) {
               await updateCourse(editingCourse.id, values);
-              message.success('更新成功');
+              message.success('Updated');
             } else {
               await createCourse(values);
-              message.success('创建成功');
+              message.success('Created');
             }
             actionRef.current?.reload();
             return true;
           } catch {
-            message.error('操作失败');
+            message.error('Request failed');
             return false;
           }
         }}
       >
-        <ProFormText name="title" label="课程名称" rules={[{ required: true }]} />
-        <ProFormText name="subtitle" label="副标题" />
-        <ProFormTextArea name="description" label="课程描述" />
+        <ProFormText name="title" label="Title" rules={[{ required: true }]} />
+        <ProFormText name="subtitle" label="Subtitle" />
+        <ProFormTextArea name="description" label="Description" />
         <ProFormSelect
           name="categoryId"
-          label="分类"
+          label="Category"
           options={categories.map((c) => ({ label: c.name, value: c.id }))}
         />
         <ProFormSelect
           name="instructorId"
-          label="讲师"
+          label="Instructor"
           options={instructors.map((i) => ({ label: i.name, value: i.id }))}
         />
         <ProFormSelect
           name="difficulty"
-          label="难度"
+          label="Level"
           options={[
-            { label: '入门', value: 'BEGINNER' },
-            { label: '中级', value: 'INTERMEDIATE' },
-            { label: '高级', value: 'ADVANCED' },
+            { label: 'Intro', value: 'BEGINNER' },
+            { label: 'Intermediate', value: 'INTERMEDIATE' },
+            { label: 'Advanced', value: 'ADVANCED' },
           ]}
         />
-        <ProFormDigit name="durationHours" label="课时（小时）" min={0} />
+        <ProFormDigit name="durationHours" label="Duration (hours)" min={0} />
         <ProFormSelect
           name="status"
-          label="状态"
+          label="Status"
           options={[
-            { label: '草稿', value: 'DRAFT' },
-            { label: '已发布', value: 'PUBLISHED' },
-            { label: '已归档', value: 'ARCHIVED' },
+            { label: 'Draft', value: 'DRAFT' },
+            { label: 'Published', value: 'PUBLISHED' },
+            { label: 'Archived', value: 'ARCHIVED' },
           ]}
         />
       </ModalForm>

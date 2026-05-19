@@ -53,9 +53,9 @@ export function WalletPage() {
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     if (params.get('recharge') === 'ok') {
-      setNotice({ type: 'success', msg: '充值成功！预存学费已到账，可用于课程报名。' });
+      setNotice({ type: 'success', msg: 'Top-up complete. Funds are in your wallet and ready for enrollment.' });
     } else if (params.get('recharge') === 'cancel') {
-      setNotice({ type: 'info', msg: '已取消充值，账户余额未变动。' });
+      setNotice({ type: 'info', msg: 'Top-up cancelled. Your balance is unchanged.' });
     }
   }, []);
 
@@ -72,21 +72,21 @@ export function WalletPage() {
   if (walletQuery.isLoading) {
     return (
       <div style={{ display: 'flex', justifyContent: 'center', padding: 80 }}>
-        <Spin size="large" tip="加载账户中…" />
+        <Spin size="large" tip="Loading wallet…" />
       </div>
     );
   }
 
   if (walletQuery.error || !walletQuery.data) {
-    return <Alert message="账户加载失败，请确认已登录后重试" type="error" showIcon />;
+    return <Alert message="Could not load your wallet. Make sure you are signed in." type="error" showIcon />;
   }
 
   const w = walletQuery.data;
 
   return (
     <div style={{ maxWidth: 720, margin: '0 auto' }}>
-      <Title level={4} style={{ marginBottom: 4 }}>我的账户</Title>
-      <Text type="secondary">用于缴纳卓越未来教育课程学费</Text>
+      <Title level={4} style={{ marginBottom: 4 }}>My wallet</Title>
+      <Text type="secondary">Prepaid tuition for Future Excellence Academy courses</Text>
 
       {notice && (
         <Alert
@@ -112,7 +112,7 @@ export function WalletPage() {
       >
         <Space align="center" style={{ marginBottom: 8 }}>
           <WalletOutlined style={{ color: '#1677ff', fontSize: 20 }} />
-          <Text style={{ color: '#1677ff', fontWeight: 500 }}>账户余额</Text>
+          <Text style={{ color: '#1677ff', fontWeight: 500 }}>Balance</Text>
         </Space>
         <Statistic
           value={w.balanceMinor / 100}
@@ -120,14 +120,14 @@ export function WalletPage() {
           prefix="CAD"
           valueStyle={{ fontSize: 36, fontWeight: 700, color: '#0f172a' }}
         />
-        <Text type="secondary" style={{ fontSize: 12 }}>加拿大元（CAD）</Text>
+        <Text type="secondary" style={{ fontSize: 12 }}>Canadian dollars (CAD)</Text>
       </Card>
 
       <Row gutter={16} style={{ marginTop: 16 }}>
         {/* Recharge */}
         <Col xs={24} sm={14}>
           <Card style={{ borderRadius: 12 }} styles={{ body: { padding: 20 } }}>
-            <Title level={5} style={{ marginBottom: 16 }}>充值学费</Title>
+            <Title level={5} style={{ marginBottom: 16 }}>Add funds</Title>
             <Space.Compact style={{ width: '100%', marginBottom: 8 }}>
               <InputNumber
                 style={{ flex: 1 }}
@@ -144,7 +144,7 @@ export function WalletPage() {
                 loading={recharge.isPending}
                 onClick={() => recharge.mutate()}
               >
-                {recharge.isPending ? '跳转中…' : '去充值'}
+                {recharge.isPending ? 'Redirecting…' : 'Checkout'}
               </Button>
             </Space.Compact>
             <Space>
@@ -161,10 +161,10 @@ export function WalletPage() {
             </Space>
             <div style={{ marginTop: 10, display: 'flex', alignItems: 'center', gap: 6 }}>
               <SafetyCertificateOutlined style={{ color: '#94a3b8', fontSize: 12 }} />
-              <Text type="secondary" style={{ fontSize: 12 }}>Stripe 安全支付，支持 Visa / Mastercard</Text>
+              <Text type="secondary" style={{ fontSize: 12 }}>Secure checkout via Stripe (Visa / Mastercard)</Text>
             </div>
             {recharge.isError && (
-              <Alert message="无法连接支付系统，请稍后重试" type="error" style={{ marginTop: 10 }} showIcon />
+              <Alert message="Could not reach the payment provider. Try again shortly." type="error" style={{ marginTop: 10 }} showIcon />
             )}
           </Card>
         </Col>
@@ -172,11 +172,11 @@ export function WalletPage() {
         {/* Notes */}
         <Col xs={24} sm={10}>
           <Card style={{ borderRadius: 12, background: '#fafafa' }} styles={{ body: { padding: 20 } }}>
-            <Title level={5} style={{ marginBottom: 12 }}>账户说明</Title>
+            <Title level={5} style={{ marginBottom: 12 }}>How this works</Title>
             <ul style={{ paddingLeft: 16, color: '#64748b', fontSize: 13, lineHeight: 2 }}>
-              <li>账户余额用于缴纳课程学费</li>
-              <li>充值金额即时到账</li>
-              <li>支持退费（联系教务）</li>
+              <li>Your balance pays course tuition</li>
+              <li>Top-ups post immediately after payment</li>
+              <li>Refunds available through the registrar</li>
             </ul>
           </Card>
         </Col>
@@ -188,14 +188,14 @@ export function WalletPage() {
         title={
           <Space>
             <TransactionOutlined />
-            <span>账户流水</span>
+            <span>Activity</span>
           </Space>
         }
         styles={{ body: { padding: '0 20px 20px' } }}
       >
         {w.recentLedger.length === 0 ? (
           <div style={{ textAlign: 'center', padding: 32 }}>
-            <Text type="secondary">暂无流水记录</Text>
+            <Text type="secondary">No transactions yet</Text>
           </div>
         ) : (
           <List
@@ -219,7 +219,7 @@ export function WalletPage() {
                   title={<Text style={{ fontSize: 14 }}>{ledgerTypeLabel(e.type)}</Text>}
                   description={
                     <Text type="secondary" style={{ fontSize: 12 }}>
-                      {new Date(e.createdAt).toLocaleDateString('zh-CN', {
+                      {new Date(e.createdAt).toLocaleDateString('en-US', {
                         year: 'numeric', month: 'long', day: 'numeric',
                       })}
                     </Text>

@@ -5,7 +5,7 @@
   var serverUrl = (script && script.getAttribute("data-server")) || "";
   var position = (script && script.getAttribute("data-position")) || "right";
   var color = (script && script.getAttribute("data-color")) || "#1f7753";
-  var title = (script && script.getAttribute("data-title")) || "AI 助手";
+  var title = (script && script.getAttribute("data-title")) || "AI Assistant";
 
   if (serverUrl.endsWith("/")) {
     serverUrl = serverUrl.slice(0, -1);

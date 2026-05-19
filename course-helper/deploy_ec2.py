@@ -110,7 +110,7 @@ RSYNC_EXCLUDES = [
     "__pycache__",
     "*.pyc",
     ".env",
-    "改造方案.md",
+    "REFACTOR_PLAN.md",
 ]
 
 
@@ -401,7 +401,7 @@ def build_production_compose(cfg: dict) -> str:
             build: ./backend
             restart: unless-stopped
             volumes:
-              - ./文档:/app/docs
+              - ./docs:/app/docs
               - backend_data:/app/data
             env_file:
               - .env

@@ -42,7 +42,7 @@ export default function ChatInput({ onSend, disabled }: Props) {
           onChange={(e) => setValue(e.target.value)}
           onKeyDown={handleKeyDown}
           onInput={handleInput}
-          placeholder="输入您的问题…"
+          placeholder="Type your question…"
           rows={1}
           disabled={disabled}
           className="flex-1 resize-none bg-transparent outline-none text-sm text-gray-800 placeholder-gray-400 max-h-[120px] py-1 leading-relaxed"
@@ -59,7 +59,7 @@ export default function ChatInput({ onSend, disabled }: Props) {
         </button>
       </div>
       <p className="text-center text-xs text-gray-400 mt-2">
-        AI 回答仅供参考，具体信息请以校区为准
+        AI answers are for reference; confirm details with campus staff.
       </p>
     </div>
   );

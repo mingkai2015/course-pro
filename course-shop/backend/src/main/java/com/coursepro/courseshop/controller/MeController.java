@@ -61,7 +61,7 @@ public class MeController {
         return meEnrollmentService.list(userId);
     }
 
-    // ── 请假 ──────────────────────────────────────────────────
+    // ── Leave requests ────────────────────────────────────────
 
     @GetMapping("/leaves")
     public List<LeaveRequestDto> listLeaves(Authentication authentication) {

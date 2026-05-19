@@ -1,38 +1,38 @@
-/** UI labels for API enums / codes (Chinese). */
+/** UI labels for API enums / codes. */
 
-/** 与后端 MajorSubject 枚举一致，用于课程列表标签栏顺序 */
-export const MAJOR_SUBJECT_LABEL_ORDER = ['数学', '英语', '科学', '历史', '法语', '计算机'] as const;
+/** Matches backend MajorSubject enum; order used for catalog filter tabs */
+export const MAJOR_SUBJECT_LABEL_ORDER = ['Math', 'English', 'Science', 'History', 'French', 'Computer Science'] as const;
 
 export const MAJOR_SUBJECT_CODE_TO_LABEL: Record<string, string> = {
-  MATH: '数学',
-  ENGLISH: '英语',
-  SCIENCE: '科学',
-  HISTORY: '历史',
-  FRENCH: '法语',
-  COMPUTER: '计算机',
+  MATH: 'Math',
+  ENGLISH: 'English',
+  SCIENCE: 'Science',
+  HISTORY: 'History',
+  FRENCH: 'French',
+  COMPUTER: 'Computer Science',
 };
 
-/** 卡片/详情上的学科展示：优先 API 给的 label，其次由 code 映射，最后用课程类目名 */
+/** Prefer English labels from codes; fall back to API label then category name */
 export function courseSubjectTag(course: {
   majorSubjectLabel?: string | null;
   majorSubject?: string | null;
   categoryName?: string | null;
 }): string | undefined {
-  if (course.majorSubjectLabel) return course.majorSubjectLabel;
   if (course.majorSubject && MAJOR_SUBJECT_CODE_TO_LABEL[course.majorSubject]) {
     return MAJOR_SUBJECT_CODE_TO_LABEL[course.majorSubject];
   }
+  if (course.majorSubjectLabel) return course.majorSubjectLabel;
   return course.categoryName ?? undefined;
 }
 
 export function ledgerTypeLabel(type: string): string {
   switch (type) {
     case 'RECHARGE':
-      return '预缴入账';
+      return 'Deposit';
     case 'PURCHASE_DEBIT':
-      return '报名学费扣款';
+      return 'Enrollment debit';
     case 'ADJUSTMENT':
-      return '账务调整';
+      return 'Adjustment';
     default:
       return type;
   }
@@ -42,11 +42,11 @@ export function difficultyLabel(code: string | null | undefined): string | undef
   if (!code) return undefined;
   switch (code.toUpperCase()) {
     case 'BEGINNER':
-      return '初级';
+      return 'Introductory';
     case 'INTERMEDIATE':
-      return '中级';
+      return 'Intermediate';
     case 'ADVANCED':
-      return '高级';
+      return 'Advanced';
     default:
       return code;
   }

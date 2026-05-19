@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 /**
- * 讲师端 API — 需要 INSTRUCTOR 或 ADMIN 角色（SecurityConfig 已配置）
+ * Instructor portal API — requires INSTRUCTOR or ADMIN (see SecurityConfig).
  */
 @RestController
 @RequestMapping("/api/instructor")
@@ -21,7 +21,7 @@ public class InstructorPortalController {
 
     private final InstructorPortalService instructorPortalService;
 
-    // ─── 今日课节 ──────────────────────────────────────────────────────────
+    // ─── Today's lessons ─────────────────────────────────────────────────────
 
     /** GET /api/instructor/lessons/today */
     @GetMapping("/lessons/today")
@@ -30,11 +30,11 @@ public class InstructorPortalController {
         return ResponseEntity.ok(instructorPortalService.getTodayLessons(userId));
     }
 
-    // ─── 花名册 ────────────────────────────────────────────────────────────
+    // ─── Roster ──────────────────────────────────────────────────────────────
 
     /**
      * GET /api/instructor/cohorts/{cohortId}/roster
-     * 可选 ?lessonId=  若提供则附带每位学员在该课节的出勤状态
+     * Optional ?lessonId= — if set, each student's attendance for that lesson is included.
      */
     @GetMapping("/cohorts/{cohortId}/roster")
     public ResponseEntity<List<RosterStudentDto>> getRoster(
@@ -44,9 +44,9 @@ public class InstructorPortalController {
         return ResponseEntity.ok(instructorPortalService.getRoster(cohortId, lessonId));
     }
 
-    // ─── 打卡 ──────────────────────────────────────────────────────────────
+    // ─── Attendance ──────────────────────────────────────────────────────────
 
-    /** POST /api/instructor/lessons/{lessonId}/attendance  单条打卡 */
+    /** POST /api/instructor/lessons/{lessonId}/attendance — single attendance update */
     @PostMapping("/lessons/{lessonId}/attendance")
     public ResponseEntity<Void> markAttendance(
             @PathVariable long lessonId,
@@ -58,7 +58,7 @@ public class InstructorPortalController {
         return ResponseEntity.ok().build();
     }
 
-    /** POST /api/instructor/lessons/{lessonId}/attendance/batch  批量打卡 */
+    /** POST /api/instructor/lessons/{lessonId}/attendance/batch — batch attendance */
     @PostMapping("/lessons/{lessonId}/attendance/batch")
     public ResponseEntity<Void> markAttendanceBatch(
             @PathVariable long lessonId,
@@ -70,11 +70,11 @@ public class InstructorPortalController {
         return ResponseEntity.ok().build();
     }
 
-    // ─── 请假审批 ──────────────────────────────────────────────────────────
+    // ─── Leave approvals ─────────────────────────────────────────────────────
 
     /**
      * GET /api/instructor/leaves
-     * 可选 ?status=PENDING|APPROVED|REJECTED
+     * Optional ?status=PENDING|APPROVED|REJECTED
      */
     @GetMapping("/leaves")
     public ResponseEntity<List<InstructorLeaveDto>> getLeaves(

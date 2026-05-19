@@ -18,13 +18,13 @@ export function InstructorDetailPage() {
   });
 
   if (!Number.isFinite(id) || id <= 0) {
-    return <Text type="secondary">无效的师资 ID。</Text>;
+    return <Text type="secondary">Invalid instructor ID.</Text>;
   }
 
   if (isLoading) {
     return (
       <div style={{ display: 'flex', justifyContent: 'center', padding: 80 }}>
-        <Spin size="large" tip="加载中…" />
+        <Spin size="large" tip="Loading…" />
       </div>
     );
   }
@@ -32,10 +32,10 @@ export function InstructorDetailPage() {
   if (error || !data) {
     return (
       <Space direction="vertical">
-        <Alert message="未找到该师资介绍。" type="error" showIcon />
+        <Alert message="Instructor bio not found." type="error" showIcon />
         <Link to="/content/FACULTY">
           <Button type="link" icon={<LeftOutlined />} style={{ paddingLeft: 0 }}>
-            返回师资团队
+            Back to faculty directory
           </Button>
         </Link>
       </Space>
@@ -46,7 +46,7 @@ export function InstructorDetailPage() {
     <article style={{ maxWidth: 720, margin: '0 auto' }}>
       <Link to="/content/FACULTY">
         <Button type="text" icon={<LeftOutlined />} style={{ marginBottom: 16, paddingLeft: 0, color: '#64748b' }}>
-          师资团队
+          Faculty directory
         </Button>
       </Link>
 

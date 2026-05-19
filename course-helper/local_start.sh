@@ -92,7 +92,7 @@ QDRANT_API_KEY=
 VECTOR_COLLECTION_NAME=education_kb
 
 # === Document Indexing ===
-DOCS_BASE_PATH=${DOCS_BASE_PATH:-./data/docs}
+DOCS_BASE_PATH=${DOCS_BASE_PATH:-../docs}
 CHUNK_SIZE=800
 CHUNK_OVERLAP=150
 
@@ -205,15 +205,15 @@ run_health_checks() {
         if curl -sf "http://127.0.0.1:8000/api/health" >/dev/null; then
             echo -e "  ${GREEN}✓${NC} GET /api/health → OK"
         else
-            echo -e "  ${RED}✗${NC} GET /api/health 失败，请查看后端终端日志"
+            echo -e "  ${RED}✗${NC} GET /api/health failed — check backend logs"
         fi
         if curl -sf -o /dev/null "http://127.0.0.1:5174/" || curl -sf -o /dev/null "http://127.0.0.1:5174/widget"; then
-            echo -e "  ${GREEN}✓${NC} 前端 5174 可访问"
+            echo -e "  ${GREEN}✓${NC} Frontend :5174 is up"
         else
-            echo -e "  ${YELLOW}!${NC} 前端 5174 暂未响应（可能仍在编译，稍等再试）"
+            echo -e "  ${YELLOW}!${NC} Frontend :5174 not ready yet (may still be compiling)"
         fi
     else
-        echo -e "  ${YELLOW}!${NC} 未安装 curl，跳过自检；可执行: (cd frontend && npm run verify:dev)"
+        echo -e "  ${YELLOW}!${NC} curl not found — skipped health check"
     fi
 }
 

@@ -41,7 +41,7 @@ public class LeaveRequest {
     @Column(name = "admin_note", columnDefinition = "TEXT")
     private String adminNote;
 
-    // V14: 审批人
+    // V14: reviewer
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "reviewed_by")
     private User reviewedBy;

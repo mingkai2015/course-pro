@@ -10,7 +10,7 @@ import java.util.Optional;
 
 public interface LessonAttendanceRepository extends JpaRepository<LessonAttendance, Long> {
 
-    /** 某课节的所有出勤记录（包含学员信息） */
+    /** All attendance records for a lesson (with student info). */
     @Query("""
         SELECT a FROM LessonAttendance a
         JOIN FETCH a.enrollment e
@@ -22,7 +22,7 @@ public interface LessonAttendanceRepository extends JpaRepository<LessonAttendan
 
     Optional<LessonAttendance> findByLessonIdAndEnrollmentId(Long lessonId, Long enrollmentId);
 
-    /** 某班期某学员的所有出勤记录（学员端"我的课程"用） */
+    /** All attendance for a student in a cohort (My Courses on student side). */
     @Query("""
         SELECT a FROM LessonAttendance a
         JOIN FETCH a.lesson l

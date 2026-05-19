@@ -41,9 +41,9 @@ const statusColors: Record<string, string> = {
 };
 
 const statusLabels: Record<string, string> = {
-  PENDING: '待审批',
-  APPROVED: '已批准',
-  REJECTED: '已拒绝',
+  PENDING: 'Pending',
+  APPROVED: 'Approved',
+  REJECTED: 'Rejected',
 };
 
 export function LeavesPage() {
@@ -79,22 +79,22 @@ export function LeavesPage() {
         action: values.action,
         note: values.note ?? '',
       });
-      messageApi.success(values.action === 'APPROVED' ? '已批准请假' : '已拒绝请假');
+      messageApi.success(values.action === 'APPROVED' ? 'Leave approved' : 'Leave denied');
       setReviewTarget(null);
       form.resetFields();
     } catch {
-      messageApi.error('操作失败，请重试');
+      messageApi.error('Something went wrong. Try again.');
     }
   };
 
   const columns = [
     {
-      title: '学员',
+      title: 'Student',
       dataIndex: 'studentEmail',
       render: (email: string) => <Text>{email}</Text>,
     },
     {
-      title: '课程 / 班期',
+      title: 'Course / cohort',
       render: (_: unknown, r: LeaveDto) => (
         <div>
           <Text>{r.courseTitle}</Text>
@@ -110,18 +110,18 @@ export function LeavesPage() {
       ),
     },
     {
-      title: '请假日期',
+      title: 'Leave date',
       dataIndex: 'leaveDate',
       width: 120,
     },
     {
-      title: '原因',
+      title: 'Reason',
       dataIndex: 'reason',
       ellipsis: true,
       width: 200,
     },
     {
-      title: '状态',
+      title: 'Status',
       dataIndex: 'status',
       width: 100,
       render: (s: string) => (
@@ -131,7 +131,7 @@ export function LeavesPage() {
       ),
     },
     {
-      title: '操作',
+      title: 'Actions',
       width: 140,
       render: (_: unknown, r: LeaveDto) =>
         r.status === 'PENDING' ? (
@@ -145,7 +145,7 @@ export function LeavesPage() {
                 form.setFieldValue('action', 'APPROVED');
               }}
             >
-              批准
+              Approve
             </Button>
             <Button
               danger
@@ -156,7 +156,7 @@ export function LeavesPage() {
                 form.setFieldValue('action', 'REJECTED');
               }}
             >
-              拒绝
+              Deny
             </Button>
           </Space>
         ) : (
@@ -179,17 +179,17 @@ export function LeavesPage() {
         }}
       >
         <Title level={4} style={{ margin: 0 }}>
-          请假审批
+          Leave approvals
         </Title>
         <Select
           style={{ width: 140 }}
           value={statusFilter || 'all'}
           onChange={(v) => setStatusFilter(v === 'all' ? '' : v)}
           options={[
-            { value: 'all', label: '全部状态' },
-            { value: 'PENDING', label: '待审批' },
-            { value: 'APPROVED', label: '已批准' },
-            { value: 'REJECTED', label: '已拒绝' },
+            { value: 'all', label: 'All statuses' },
+            { value: 'PENDING', label: 'Pending' },
+            { value: 'APPROVED', label: 'Approved' },
+            { value: 'REJECTED', label: 'Rejected' },
           ]}
         />
       </div>
@@ -205,7 +205,7 @@ export function LeavesPage() {
             columns={columns}
             rowKey="id"
             pagination={{ pageSize: 20 }}
-            locale={{ emptyText: '暂无请假申请' }}
+            locale={{ emptyText: 'No leave requests' }}
           />
         )}
       </Card>
@@ -213,7 +213,7 @@ export function LeavesPage() {
       <Modal
         title={
           reviewTarget
-            ? `审批请假 — ${reviewTarget.studentEmail} (${reviewTarget.leaveDate})`
+            ? `Review leave — ${reviewTarget.studentEmail} (${reviewTarget.leaveDate})`
             : ''
         }
         open={!!reviewTarget}
@@ -226,21 +226,21 @@ export function LeavesPage() {
       >
         {reviewTarget && (
           <div style={{ marginBottom: 16, padding: '12px 16px', background: '#f9f9f9', borderRadius: 8 }}>
-            <Text type="secondary">请假原因：</Text>
+            <Text type="secondary">Reason: </Text>
             <Text>{reviewTarget.reason}</Text>
           </div>
         )}
 
         <Form form={form} layout="vertical" onFinish={handleReview}>
-          <Form.Item name="action" label="审批结果" rules={[{ required: true }]}>
+          <Form.Item name="action" label="Decision" rules={[{ required: true }]}>
             <Radio.Group>
-              <Radio.Button value="APPROVED">批准</Radio.Button>
-              <Radio.Button value="REJECTED">拒绝</Radio.Button>
+              <Radio.Button value="APPROVED">Approve</Radio.Button>
+              <Radio.Button value="REJECTED">Deny</Radio.Button>
             </Radio.Group>
           </Form.Item>
 
-          <Form.Item name="note" label="审批备注（可选）">
-            <Input.TextArea rows={3} placeholder="如有说明，请填写" />
+          <Form.Item name="note" label="Note to student (optional)">
+            <Input.TextArea rows={3} placeholder="Add context if helpful" />
           </Form.Item>
 
           <Form.Item style={{ marginBottom: 0, textAlign: 'right' }}>
@@ -251,14 +251,14 @@ export function LeavesPage() {
                   form.resetFields();
                 }}
               >
-                取消
+                Cancel
               </Button>
               <Button
                 type="primary"
                 htmlType="submit"
                 loading={reviewMutation.isPending}
               >
-                确认提交
+                Submit
               </Button>
             </Space>
           </Form.Item>

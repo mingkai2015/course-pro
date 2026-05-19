@@ -27,7 +27,7 @@ public class InstructorPortalService {
     private final LeaveRequestRepository leaveRequestRepository;
     private final UserRepository userRepository;
 
-    // ─── 今日课节 ──────────────────────────────────────────────────────────
+    // ─── Today's lessons ─────────────────────────────────────────────────────
 
     public List<InstructorLessonDto> getTodayLessons(long instructorUserId) {
         return lessonRepository
@@ -37,12 +37,12 @@ public class InstructorPortalService {
                 .toList();
     }
 
-    // ─── 花名册（某班期所有学员 + 某课节出勤状态） ─────────────────────────
+    // ─── Roster (all students in cohort + optional lesson attendance) ────────
 
     public List<RosterStudentDto> getRoster(long cohortId, Long lessonId) {
         List<Enrollment> enrollments = enrollmentRepository.findActiveByCohortId(cohortId);
 
-        // 如果指定了课节，拿出勤记录做 map
+        // When lessonId is set, map attendance rows by enrollment
         Map<Long, LessonAttendance> attendanceMap = lessonId == null
                 ? Map.of()
                 : attendanceRepository.findByLessonIdWithEnrollment(lessonId)
@@ -63,18 +63,18 @@ public class InstructorPortalService {
         }).toList();
     }
 
-    // ─── 打卡（标记某课节某学员的出勤） ────────────────────────────────────
+    // ─── Attendance (mark attendance for a student in a lesson) ──────────────
 
     @Transactional
     public void markAttendance(long lessonId, long markerUserId, MarkAttendanceRequest req) {
         Lesson lesson = lessonRepository.findById(lessonId)
-                .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND, "课节不存在"));
+                .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND, "Lesson not found"));
 
         Enrollment enrollment = enrollmentRepository.findById(req.enrollmentId())
-                .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND, "报名记录不存在"));
+                .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND, "Enrollment not found"));
 
         User marker = userRepository.findById(markerUserId)
-                .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND, "用户不存在"));
+                .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND, "User not found"));
 
         AttendanceStatus status = AttendanceStatus.valueOf(req.status());
 
@@ -92,11 +92,11 @@ public class InstructorPortalService {
         attendance.setMarkedAt(Instant.now());
         attendanceRepository.save(attendance);
 
-        // 同步更新 enrollment.attended_lessons
+        // Keep enrollment.attended_lessons in sync
         updateAttendedCount(enrollment, prevStatus, status);
     }
 
-    /** 批量打卡（一次提交整个班级） */
+    /** Batch attendance (submit the whole class at once). */
     @Transactional
     public void markAttendanceBatch(long lessonId, long markerUserId, List<MarkAttendanceRequest> reqs) {
         for (MarkAttendanceRequest req : reqs) {
@@ -104,7 +104,7 @@ public class InstructorPortalService {
         }
     }
 
-    // ─── 请假审批 ──────────────────────────────────────────────────────────
+    // ─── Leave approvals ─────────────────────────────────────────────────────
 
     public List<InstructorLeaveDto> getLeaves(long instructorUserId, String statusFilter) {
         if (statusFilter != null && !statusFilter.isBlank()) {
@@ -121,14 +121,14 @@ public class InstructorPortalService {
     @Transactional
     public void reviewLeave(long leaveId, long reviewerUserId, ReviewLeaveRequest req) {
         LeaveRequest leave = leaveRequestRepository.findById(leaveId)
-                .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND, "请假申请不存在"));
+                .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND, "Leave request not found"));
 
         if (leave.getStatus() != LeaveRequestStatus.PENDING) {
-            throw new BusinessException(ErrorCode.VALIDATION_ERROR, "该申请已审批，无法重复操作");
+            throw new BusinessException(ErrorCode.VALIDATION_ERROR, "This request has already been reviewed");
         }
 
         User reviewer = userRepository.findById(reviewerUserId)
-                .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND, "用户不存在"));
+                .orElseThrow(() -> new BusinessException(ErrorCode.NOT_FOUND, "User not found"));
 
         LeaveRequestStatus newStatus = "APPROVED".equalsIgnoreCase(req.action())
                 ? LeaveRequestStatus.APPROVED
@@ -142,7 +142,7 @@ public class InstructorPortalService {
         leaveRequestRepository.save(leave);
     }
 
-    // ─── 私有辅助 ──────────────────────────────────────────────────────────
+    // ─── Private helpers ─────────────────────────────────────────────────────
 
     private int countEnrollments(long cohortId) {
         return enrollmentRepository.findActiveByCohortId(cohortId).size();

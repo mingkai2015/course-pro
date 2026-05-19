@@ -18,13 +18,13 @@ export function ContentPageDetailPage() {
   });
 
   if (!slug) {
-    return <Text type="secondary">缺少页面标识。</Text>;
+    return <Text type="secondary">Page slug missing.</Text>;
   }
 
   if (isLoading) {
     return (
       <div style={{ display: 'flex', justifyContent: 'center', padding: 80 }}>
-        <Spin size="large" tip="加载中…" />
+        <Spin size="large" tip="Loading…" />
       </div>
     );
   }
@@ -32,10 +32,10 @@ export function ContentPageDetailPage() {
   if (error || !data) {
     return (
       <Space direction="vertical">
-        <Alert message="页面不存在或加载失败。" type="error" showIcon />
+        <Alert message="Page not available or failed to load." type="error" showIcon />
         <Link to="/content">
           <Button type="link" icon={<LeftOutlined />} style={{ paddingLeft: 0 }}>
-            返回内容目录
+            Back to content hubs
           </Button>
         </Link>
       </Space>
@@ -46,7 +46,7 @@ export function ContentPageDetailPage() {
     <article style={{ maxWidth: 720, margin: '0 auto' }}>
       <Link to="/content">
         <Button type="text" icon={<LeftOutlined />} style={{ marginBottom: 16, paddingLeft: 0, color: '#64748b' }}>
-          内容目录
+          Content hubs
         </Button>
       </Link>
 
@@ -54,7 +54,7 @@ export function ContentPageDetailPage() {
       {data.publishedAt && (
         <Space style={{ marginBottom: 8 }}>
           <ClockCircleOutlined style={{ color: '#94a3b8', fontSize: 13 }} />
-          <Text type="secondary" style={{ fontSize: 13 }}>发布于 {data.publishedAt}</Text>
+          <Text type="secondary" style={{ fontSize: 13 }}>Published {data.publishedAt}</Text>
         </Space>
       )}
       <Divider />

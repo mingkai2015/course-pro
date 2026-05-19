@@ -45,9 +45,9 @@ const statusColors: Record<string, string> = {
 };
 
 const statusLabels: Record<string, string> = {
-  SCHEDULED: '待上课',
-  COMPLETED: '已完成',
-  CANCELLED: '已取消',
+  SCHEDULED: 'Scheduled',
+  COMPLETED: 'Completed',
+  CANCELLED: 'Cancelled',
 };
 
 export function TodayLessonsPage() {
@@ -70,10 +70,10 @@ export function TodayLessonsPage() {
     <div>
       <div style={{ marginBottom: 24 }}>
         <Title level={4} style={{ margin: 0 }}>
-          今日课节
+          Today&apos;s lessons
         </Title>
         <Text type="secondary">
-          {new Date().toLocaleDateString('zh-CN', {
+          {new Date().toLocaleDateString('en-US', {
             year: 'numeric',
             month: 'long',
             day: 'numeric',
@@ -86,7 +86,7 @@ export function TodayLessonsPage() {
         <Card>
           <Empty
             image={Empty.PRESENTED_IMAGE_SIMPLE}
-            description="今天没有安排课节"
+            description="No lessons scheduled for today"
           />
         </Card>
       ) : (
@@ -101,7 +101,7 @@ export function TodayLessonsPage() {
                     <Tag color={statusColors[lesson.status] ?? 'default'}>
                       {statusLabels[lesson.status] ?? lesson.status}
                     </Tag>
-                    <Text strong>第{lesson.lessonNumber}课</Text>
+                    <Text strong>Lesson {lesson.lessonNumber}</Text>
                   </Space>
                 }
                 extra={
@@ -111,7 +111,7 @@ export function TodayLessonsPage() {
                     icon={<CheckCircleOutlined />}
                     onClick={() => setRosterLesson(lesson)}
                   >
-                    打卡
+                    Attendance
                   </Button>
                 }
               >
@@ -144,7 +144,7 @@ export function TodayLessonsPage() {
 
                   <Space size={4}>
                     <TeamOutlined style={{ color: '#1677ff' }} />
-                    <Text>{lesson.enrollmentCount} 位学员</Text>
+                    <Text>{lesson.enrollmentCount} students</Text>
                   </Space>
                 </Space>
               </Card>

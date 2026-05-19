@@ -1,13 +1,13 @@
 package com.coursepro.courseshop.enums;
 
-/** 大学科（公开展示与筛选），与 course_category 的课程体系类目独立。 */
+/** Broad subject area for public display and filtering; independent of course catalog categories. */
 public enum MajorSubject {
-    MATH("数学"),
-    ENGLISH("英语"),
-    SCIENCE("科学"),
-    HISTORY("历史"),
-    FRENCH("法语"),
-    COMPUTER("计算机");
+    MATH("Math"),
+    ENGLISH("English"),
+    SCIENCE("Science"),
+    HISTORY("History"),
+    FRENCH("French"),
+    COMPUTER("Computer Science");
 
     private final String displayName;
 

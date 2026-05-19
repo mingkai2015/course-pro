@@ -44,7 +44,7 @@ export default function ConversationDetailPage() {
         setMessages(convResult?.messages ?? []);
         setTraces(Array.isArray(tracesResult) ? tracesResult : []);
       })
-      .catch(() => message.error('获取对话详情失败'))
+      .catch(() => message.error('Failed to load conversation'))
       .finally(() => setLoading(false));
   }, [conversationId]);
 
@@ -86,7 +86,7 @@ export default function ConversationDetailPage() {
           </div>
         ))}
         {(!trace.steps || trace.steps.length === 0) && (
-          <Text type="secondary">无步骤数据</Text>
+          <Text type="secondary">No step data</Text>
         )}
       </div>
     ),
@@ -99,10 +99,10 @@ export default function ConversationDetailPage() {
         items={[
           {
             title: (
-              <a onClick={() => history.push('/ai/conversations')}>对话记录</a>
+              <a onClick={() => history.push('/ai/conversations')}>Conversations</a>
             ),
           },
-          { title: `对话 #${conversationId}` },
+          { title: `Conversation #${conversationId}` },
         ]}
       />
 
@@ -111,18 +111,18 @@ export default function ConversationDetailPage() {
         onClick={() => history.push('/ai/conversations')}
         style={{ marginBottom: 16 }}
       >
-        返回列表
+        Back to list
       </Button>
 
       <Row gutter={16}>
-        {/* 左栏：消息列表 */}
+        {/* Left: messages */}
         <Col span={showTraces ? 14 : 24}>
           <Card
-            title="对话消息"
+            title="Messages"
             style={{ height: 'calc(100vh - 200px)', overflow: 'auto' }}
           >
             {messages.length === 0 && (
-              <Typography.Text type="secondary">暂无消息</Typography.Text>
+              <Typography.Text type="secondary">No messages yet</Typography.Text>
             )}
             {messages.map((msg) => {
               const isUser = msg.role === 'user';
@@ -168,18 +168,18 @@ export default function ConversationDetailPage() {
           </Card>
         </Col>
 
-        {/* 右栏：Agent Traces */}
+        {/* Right: agent traces */}
         {showTraces && (
           <Col span={10}>
             <Card
               title="Agent Traces"
               style={{ height: 'calc(100vh - 200px)', overflow: 'auto' }}
               extra={
-                <a onClick={() => setShowTraces(false)}>收起</a>
+                <a onClick={() => setShowTraces(false)}>Collapse</a>
               }
             >
               {traces.length === 0 ? (
-                <Typography.Text type="secondary">暂无 Trace 数据</Typography.Text>
+                <Typography.Text type="secondary">No trace data yet</Typography.Text>
               ) : (
                 <Collapse
                   expandIcon={({ isActive }) => (
@@ -195,7 +195,7 @@ export default function ConversationDetailPage() {
         {!showTraces && (
           <Col span={24} style={{ textAlign: 'right', marginTop: -8 }}>
             <Button size="small" onClick={() => setShowTraces(true)}>
-              展开 Traces
+              Show traces
             </Button>
           </Col>
         )}

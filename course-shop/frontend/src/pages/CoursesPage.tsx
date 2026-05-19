@@ -27,21 +27,23 @@ import { MAJOR_SUBJECT_LABEL_ORDER, courseSubjectTag } from '../lib/labels';
 const { Title, Text, Paragraph } = Typography;
 
 const GRADE_LABELS: Record<string, string> = {
-  BEGINNER: '入门',
-  INTERMEDIATE: '进阶',
-  ADVANCED: '高级',
-  COMPETITION: '竞赛',
-  SUBJECT_PROGRAM: '课程',
+  BEGINNER: 'Introductory',
+  INTERMEDIATE: 'Intermediate',
+  ADVANCED: 'Advanced',
+  COMPETITION: 'Competition',
+  SUBJECT_PROGRAM: 'Subject program',
 };
 
 const SUBJECT_COLORS: Record<string, string> = {
-  数学: 'blue',
-  英语: 'purple',
-  科学: 'cyan',
-  历史: 'orange',
-  法语: 'geekblue',
-  计算机: 'green',
+  Math: 'blue',
+  English: 'purple',
+  Science: 'cyan',
+  History: 'orange',
+  French: 'geekblue',
+  'Computer Science': 'green',
 };
+
+const FILTER_ALL = 'All';
 
 export function CoursesPage() {
   const { data, isLoading, error } = useQuery({
@@ -66,7 +68,7 @@ export function CoursesPage() {
   }, [data]);
 
   const [searchQuery, setSearchQuery] = useState('');
-  const [selectedCategory, setSelectedCategory] = useState('全部');
+  const [selectedCategory, setSelectedCategory] = useState(FILTER_ALL);
 
   const filteredCourses = (data ?? []).filter((course) => {
     const matchesSearch =
@@ -74,7 +76,7 @@ export function CoursesPage() {
       (course.subtitle?.toLowerCase().includes(searchQuery.toLowerCase()) ?? false);
     const tag = courseSubjectTag(course);
     const matchesCategory =
-      selectedCategory === '全部' ||
+      selectedCategory === FILTER_ALL ||
       course.categoryName === selectedCategory ||
       tag === selectedCategory;
     return matchesSearch && matchesCategory;
@@ -83,7 +85,7 @@ export function CoursesPage() {
   if (isLoading) {
     return (
       <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: 400 }}>
-        <Spin size="large" tip="正在加载课程…" />
+        <Spin size="large" tip="Loading courses…" />
       </div>
     );
   }
@@ -91,10 +93,10 @@ export function CoursesPage() {
   if (error) {
     return (
       <Empty
-        description="加载失败"
+        description="Something went wrong"
         image={Empty.PRESENTED_IMAGE_SIMPLE}
       >
-        <Button onClick={() => window.location.reload()}>重试</Button>
+        <Button onClick={() => window.location.reload()}>Try again</Button>
       </Empty>
     );
   }
@@ -127,16 +129,16 @@ export function CoursesPage() {
             <TrophyOutlined style={{ fontSize: 24, color: '#fff' }} />
           </div>
           <div>
-            <Title level={3} style={{ color: '#fff', margin: 0 }}>卓越未来教育</Title>
-            <Text style={{ color: 'rgba(255,255,255,0.7)', fontSize: 13 }}>安省正规补习机构</Text>
+            <Title level={3} style={{ color: '#fff', margin: 0 }}>Future Excellence Academy</Title>
+            <Text style={{ color: 'rgba(255,255,255,0.7)', fontSize: 13 }}>Licensed supplementary school in Ontario</Text>
           </div>
         </Space>
         <Paragraph style={{ color: 'rgba(255,255,255,0.8)', marginBottom: 20, maxWidth: 480 }}>
-          专注高中数学、英语、科学课程辅导，紧扣安省教学大纲
+          High school tutoring in math, English, and science—aligned with the Ontario curriculum
         </Paragraph>
         <Input
           size="large"
-          placeholder="搜索课程…"
+          placeholder="Search courses…"
           prefix={<SearchOutlined style={{ color: '#9ca3af' }} />}
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
@@ -147,7 +149,7 @@ export function CoursesPage() {
 
       {/* Category filters */}
       <Space wrap style={{ marginBottom: 20 }}>
-        {['全部', ...categoryTabs].map((cat) => (
+        {[FILTER_ALL, ...categoryTabs].map((cat) => (
           <Tag.CheckableTag
             key={cat}
             checked={selectedCategory === cat}
@@ -170,15 +172,15 @@ export function CoursesPage() {
       {/* Result count */}
       <Text type="secondary" style={{ display: 'block', marginBottom: 16 }}>
         {filteredCourses.length === (data ?? []).length
-          ? `共 ${filteredCourses.length} 个课程`
-          : `找到 ${filteredCourses.length} 个`}
+          ? `${filteredCourses.length} course${filteredCourses.length === 1 ? '' : 's'}`
+          : `${filteredCourses.length} match${filteredCourses.length === 1 ? '' : 'es'}`}
       </Text>
 
       {/* Course grid */}
       {filteredCourses.length === 0 ? (
-        <Empty description="未找到匹配的课程" image={Empty.PRESENTED_IMAGE_SIMPLE}>
-          <Button onClick={() => { setSearchQuery(''); setSelectedCategory('全部'); }}>
-            清除筛选
+        <Empty description="No courses match your filters" image={Empty.PRESENTED_IMAGE_SIMPLE}>
+          <Button onClick={() => { setSearchQuery(''); setSelectedCategory(FILTER_ALL); }}>
+            Clear filters
           </Button>
         </Empty>
       ) : (
@@ -248,14 +250,14 @@ export function CoursesPage() {
                     >
                       <Space size={12}>
                         <Text type="secondary" style={{ fontSize: 12 }}>
-                          <TeamOutlined /> 小班授课
+                          <TeamOutlined /> Small classes
                         </Text>
                         {c.durationHours && (
-                          <Text type="secondary" style={{ fontSize: 12 }}>{c.durationHours} 课时</Text>
+                          <Text type="secondary" style={{ fontSize: 12 }}>{c.durationHours} hours</Text>
                         )}
                       </Space>
                       <Text style={{ color: '#1677ff', fontSize: 13, fontWeight: 500 }}>
-                        了解详情 <RightOutlined style={{ fontSize: 11 }} />
+                        Details <RightOutlined style={{ fontSize: 11 }} />
                       </Text>
                     </div>
                   </Card>
@@ -268,11 +270,11 @@ export function CoursesPage() {
 
       {/* Footer info */}
       <Card style={{ marginTop: 32, background: '#f8fafc', border: 'none' }} styles={{ body: { padding: '16px 20px' } }}>
-        <Text strong>关于卓越未来教育</Text>
+        <Text strong>About Future Excellence Academy</Text>
         <Paragraph type="secondary" style={{ marginBottom: 4 }}>
-          成立于2018年，专注安省高中数学、英语、科学课程辅导。
+          Established in 2018. We tutor Ontario high school math, English, and science.
         </Paragraph>
-        <Text type="secondary" style={{ fontSize: 12 }}>校区：万锦 · 北约克 · 士嘉堡 · 密西沙加</Text>
+        <Text type="secondary" style={{ fontSize: 12 }}>Locations: Markham · North York · Scarborough · Mississauga</Text>
       </Card>
     </div>
   );

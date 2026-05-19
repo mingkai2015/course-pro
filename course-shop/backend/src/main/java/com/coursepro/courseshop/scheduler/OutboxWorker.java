@@ -9,13 +9,13 @@ import org.springframework.stereotype.Component;
 import java.util.List;
 
 /**
- * Outbox 事件调度器。
+ * Outbox event dispatcher.
  *
- * <p>每 5 秒轮询一次，每批最多处理 20 条。
- * 事务操作委托给 {@link OutboxEventProcessor}（独立 Bean）以避免 Spring AOP 自调用问题，
- * 确保 @Transactional 在 fetchBatch / processSingle 上正确生效。
+ * <p>Polls every 5 seconds and processes up to 20 events per batch.
+ * Transactional work is delegated to {@link OutboxEventProcessor} (separate bean) to avoid Spring AOP self-invocation
+ * so {@code @Transactional} applies correctly on {@code fetchBatch} / {@code processSingle}.
  *
- * <p>FOR UPDATE SKIP LOCKED 保证多实例部署时不重复处理同一条事件。
+ * <p>{@code FOR UPDATE SKIP LOCKED} ensures the same event is not processed twice across multiple instances.
  */
 @Slf4j
 @Component

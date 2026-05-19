@@ -36,7 +36,7 @@ export const layout: RunTimeLayoutConfig = ({ initialState }) => {
           {
             key: 'logout',
             icon: <LogoutOutlined />,
-            label: '退出登录',
+            label: 'Log out',
             onClick: () => {
               localStorage.removeItem(ACCESS_TOKEN_KEY);
               localStorage.removeItem(REFRESH_TOKEN_KEY);
@@ -52,7 +52,7 @@ export const layout: RunTimeLayoutConfig = ({ initialState }) => {
               ) : (
                 <Avatar icon={<UserOutlined />} />
               )}
-              <span style={{ color: 'rgba(0,0,0,0.65)' }}>{user?.email ?? '管理员'}</span>
+              <span style={{ color: 'rgba(0,0,0,0.65)' }}>{user?.email ?? 'Admin'}</span>
             </div>
           </Dropdown>
         );
@@ -129,7 +129,7 @@ export const request: RequestConfig = {
         } catch {
           localStorage.removeItem(ACCESS_TOKEN_KEY);
           localStorage.removeItem(REFRESH_TOKEN_KEY);
-          message.error('登录已过期，请重新登录');
+          message.error('Your session expired. Please sign in again.');
           history.push('/login');
         } finally {
           isRefreshing = false;
