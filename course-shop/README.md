@@ -1,8 +1,32 @@
+<div align="center">
+
 # course-shop
 
-Course enrollment, **Stripe wallet top-up**, and **wallet checkout**. Issues RS256 JWTs (`/api/auth/jwks`) used by **course-helper** to verify user identity and call private shop APIs.
+**Course enrollment platform with Stripe wallet and RS256 JWT**
+
+[![Java](https://img.shields.io/badge/Java-17-orange?logo=openjdk&logoColor=white)](backend/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2-brightgreen?logo=springboot&logoColor=white)](backend/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](frontend/)
+[![Stripe](https://img.shields.io/badge/Stripe-wallet_checkout-635BFF?logo=stripe&logoColor=white)](backend/)
+[![License](https://img.shields.io/badge/License-BSD_3--Clause-blue)](../LICENSE)
 
 Monorepo: [../README.md](../README.md)
+
+</div>
+
+---
+
+Handles the full commerce lifecycle: catalog browsing, Stripe wallet top-up, wallet checkout, enrollment, instructor scheduling, and student leave. Issues RS256 JWTs at `/api/auth/jwks` — verified by **course-helper** to authenticate private API calls during AI conversations.
+
+## Highlights
+
+- Stripe Checkout wallet top-up with idempotent webhook handling
+- `preview → orders` purchase flow with `request_id` deduplication
+- RS256 JWT authentication; JWKS endpoint consumed by course-helper
+- Async document indexing via Outbox — uploads trigger automatic Qdrant vectorization
+- Resilience4j circuit breaker on course-helper HTTP calls
+- Flyway-managed schema migrations
+- Full Swagger UI at `/swagger-ui.html`
 
 ---
 
@@ -16,7 +40,7 @@ Monorepo: [../README.md](../README.md)
 ```bash
 cp .env.example .env        # fill in JWT_SECRET, DB_PASSWORD, Stripe keys
 
-# option A — docker compose (all services)
+# option A — docker compose (recommended)
 docker compose up -d
 
 # option B — bare metal
@@ -64,7 +88,7 @@ sequenceDiagram
 
 ---
 
-## Deploy (docker compose)
+## Deploy
 
 ```mermaid
 flowchart TB
@@ -89,14 +113,25 @@ flowchart TB
   ST[Stripe] -.->|webhook| CS
 ```
 
-Production checklist: set DNS → EIP; open SSH and app ports; put secrets in root `.env` (do not commit); point Stripe webhook to `:8081`; set `APP_CORS_ALLOWED_ORIGINS` to all frontend origins.
+<details>
+<summary>Production checklist</summary>
+
+- DNS → EIP; open SSH and app ports
+- Secrets in root `.env` (never commit)
+- Stripe webhook endpoint → `:8081`
+- `APP_CORS_ALLOWED_ORIGINS` must include all frontend origins
+- Optional: host Nginx/Caddy on port 443 as reverse proxy
+
+</details>
 
 ---
 
 ## Stack
 
-- **Backend:** Java 17 · Spring Boot 3.2 · PostgreSQL · Flyway · Stripe · springdoc · Resilience4j
-- **Frontend:** React 19 · Vite 6 · Ant Design 5 · TanStack Query · Zustand · React Router 7
+| Layer | Stack |
+|-------|-------|
+| Backend | Java 17 · Spring Boot 3.2 · PostgreSQL · Flyway · Stripe · springdoc · Resilience4j |
+| Frontend | React 19 · Vite 6 · Ant Design 5 · TanStack Query · Zustand · React Router 7 |
 
 ```
 course-shop/
